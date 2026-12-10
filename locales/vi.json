@@ -367,7 +367,7 @@
         "inAppLink": "Thông báo trong ứng dụng: liên kết đến chính sách này sẽ được thêm vào màn hình cài đặt của ứng dụng.",
         "stats": {
           "title": "RoboEscape app usage statistics (Android)",
-          "dates": "Posted: December 10, 2026 · Applies from the app version that includes these statistics",
+          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
           "p1": "To understand how each version is used, RoboEscape sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
           "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
           "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
@@ -390,7 +390,7 @@
         "inAppLink": "Thông báo trong ứng dụng: màn hình cài đặt của ứng dụng liên kết đến mục này (https://purpleship.io/privacy/#squadronrush). Có thể gửi thắc mắc đến địa chỉ liên hệ ở mục 9 (captain@purpleship.io).",
         "stats": {
           "title": "Squadron Rush app usage statistics (Android and iOS)",
-          "dates": "Posted: December 10, 2026 · Applies from the app version that includes these statistics",
+          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
           "p1": "To understand how each version is used, Squadron Rush sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
           "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
           "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
@@ -413,7 +413,7 @@
         "inAppLink": "Thông báo trong ứng dụng: màn hình cài đặt của ứng dụng liên kết đến mục này (https://purpleship.io/privacy/#muralmeow). Thông tin hỗ trợ có tại https://purpleship.io/support/, và có thể gửi thắc mắc đến địa chỉ liên hệ ở mục 9 (captain@purpleship.io).",
         "stats": {
           "title": "Mural Meow app usage statistics (Android and iOS)",
-          "dates": "Posted: December 10, 2026 · Applies from the app version that includes these statistics",
+          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
           "p1": "To understand how each version is used, Mural Meow sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
           "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
           "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
@@ -444,7 +444,7 @@
       "li5": "Có hiệu lực từ ngày 10 tháng 11 năm 2026: chính sách hiện hành",
       "li6": "Đăng ngày 14 tháng 11 năm 2026: thêm mục Squadron Rush",
       "li7": "Đăng ngày 27 tháng 11 năm 2026: thêm mục Mural Meow",
-      "li8": "Đăng 2026-XX-XX: thông báo bổ sung về thống kê sử dụng ứng dụng Mural Meow, Squadron Rush và RoboEscape"
+      "li8": "Đăng ngày 11 tháng 12 năm 2026: thông báo bổ sung về thống kê sử dụng ứng dụng Mural Meow, Squadron Rush và RoboEscape"
     }
   },
   "termsPage": {
