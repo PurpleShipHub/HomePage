@@ -353,7 +353,7 @@
       },
       "roboescape": {
         "title": "RoboEscape（ステルス脱出ゲーム）",
-        "summary": "ロボットの脱獄ステルスゲームです。ゲームの進行状況と購入確認情報は端末内にのみ保存され、Purpleshipのサーバーには送信されません。アプリにはGoogle AdMob広告（インタースティシャル・リワード）とGoogle Play決済が含まれます。",
+        "summary": "ロボットの脱獄ステルスゲームです。ゲームの進行状況と購入確認情報は端末内にのみ保存され、Purpleshipのサーバーには送信されません。ただし、下記のアプリ利用統計は1日1回Purpleshipの統計サーバーに送信されます。アプリにはGoogle AdMob広告（インタースティシャル・リワード）とGoogle Play決済が含まれます。",
         "ads": "広告：ステージクリア画面から次へ進むときにインタースティシャル広告が表示されることがあり、リワード広告は利用者が希望したときのみ再生されます。「広告削除」またはスターターパックを購入すると、インタースティシャル広告は表示されません。広告コンテンツの最大レーティングはGを適用する予定です。",
         "iap": "アプリ内購入：「広告削除」とスターターパック（広告削除＋専用カラー）をGoogle Play決済（Play Billing）で販売します。支払い方法の情報はGoogleが直接収集し、会社は受け取りません。購入確認のため、アプリは商品ID、付与時刻、購入トークンのハッシュ値のみを端末に保存します。",
         "transfer": "国外移転（広告）：移転先はGoogle LLC（米国、プライバシーに関するお問い合わせ：https://support.google.com/policies/contact/general_privacy_form）です。移転項目は、広告ID・アプリセットIDなどの端末識別子と端末情報（モバイルネットワークの種類・通信事業者情報を含む）、IPアドレス（おおよその位置の推定に使われる場合があります）、広告への操作情報（アプリ起動、タップ、広告視聴）、アプリ・広告SDKの診断情報です。目的は広告配信、分析（広告効果測定を含む）、不正利用防止で、アプリの利用中にネットワーク経由で送信されます（TLS暗号化）。保有期間はGoogleのポリシーに従います（https://policies.google.com/technologies/retention）。会社はこれらの事項を本ポリシーで公開する方法で移転します（「개인정보 보호법」（個人情報保護法）第28条の8第1項第3号）。",
@@ -361,14 +361,21 @@
         "consent": "同意管理：アプリはGoogle User Messaging Platform（UMP）で同意の要否を確認し、同意が必要な地域（例：欧州経済領域）でのみ同意画面を表示します。同意しない場合、広告をリクエストしません。",
         "sources": "根拠資料：Google GMA Next-Gen SDKのデータ開示（https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure）、Googleのサービスを使用するサイトやアプリから収集した情報のGoogleによる使用（https://policies.google.com/technologies/partner-sites）、Google Play 広告IDの案内（https://support.google.com/googleplay/android-developer/answer/6048248）。Googleによるデータ処理はGoogleプライバシーポリシー（https://policies.google.com/privacy）に従います。",
         "age": "対象：16歳以上を対象としており、子どもを対象としていません。14歳未満の子どもの個人情報を故意に収集することはなく、処理された事実を知った場合は、会社が保有する情報（お問い合わせメールなど）を遅滞なく破棄し、端末とGoogleに残る情報の削除方法をご案内します。",
-        "permissions": "権限とSDK：インターネット、ネットワーク状態、広告ID（AD_ID）、基本的な電話の状態（READ_BASIC_PHONE_STATE）、Google Play決済（BILLING）、スリープ防止（WAKE_LOCK）、フォアグラウンドサービス、アプリ内部用のレシーバー保護権限を使用します。READ_BASIC_PHONE_STATEはGoogleの広告SDKが宣言する通常（危険でない）権限です。Googleの広告SDKは広告配信のためにモバイルネットワークの種類と通信事業者情報を読み取ることがありますが、アプリとSDKは電話番号や通話の内容・状態を読み取りません。この情報は上記の国外移転項目の「端末情報」に含まれます。位置情報・連絡先・カメラ・マイクの権限はありません。SDKはGoogle Mobile Ads（GMA Next-Gen）1.4.0、Google UMP 4.0.0、Google Play Billing 9.1.0で、分析・クラッシュSDKはありません。",
+        "permissions": "権限とSDK：インターネット、ネットワーク状態、広告ID（AD_ID）、基本的な電話の状態（READ_BASIC_PHONE_STATE）、Google Play決済（BILLING）、スリープ防止（WAKE_LOCK）、フォアグラウンドサービス、アプリ内部用のレシーバー保護権限を使用します。READ_BASIC_PHONE_STATEはGoogleの広告SDKが宣言する通常（危険でない）権限です。Googleの広告SDKは広告配信のためにモバイルネットワークの種類と通信事業者情報を読み取ることがありますが、アプリとSDKは電話番号や通話の内容・状態を読み取りません。この情報は上記の国外移転項目の「端末情報」に含まれます。位置情報・連絡先・カメラ・マイクの権限はありません。SDKはGoogle Mobile Ads（GMA Next-Gen）1.4.0、Google UMP 4.0.0、Google Play Billing 9.1.0で、サードパーティの分析・クラッシュSDKはありません。",
         "retention": "保管：ゲームの進行状況・設定・購入確認情報は端末内にのみ保存され、アプリを削除すると一緒に消去されます（Androidの自動バックアップはオフ）。お問い合わせメールは消費者の苦情・紛争処理の記録として3年間保管した後に破棄します（「전자상거래 등에서의 소비자보호에 관한 법률 시행령」（電子商取引等における消費者保護に関する法律施行令）第6条第1項第4号）。決済・注文の記録はGoogle Playが保管します。",
-        "analytics": "分析ツール：2.1のGoogle Analyticsなどのサイト分析はウェブサイトに適用され、RoboEscapeアプリには適用されません。アプリのプレイ記録は端末内にのみ残り、送信されません。",
-        "inAppLink": "アプリ内の案内：アプリの設定画面に本ポリシーへのリンクを追加する予定です。"
+        "analytics": "分析ツール：2.1のGoogle Analyticsなどのサイト分析はウェブサイトに適用され、RoboEscapeアプリには適用されません。アプリのプレイ記録は端末内にのみ残り、送信されません。Purpleshipの統計サーバーに送信するアプリ利用統計については下記で説明します。",
+        "inAppLink": "アプリ内の案内：アプリの設定画面に本ポリシーへのリンクを追加する予定です。",
+        "stats": {
+          "title": "RoboEscape app usage statistics (Android)",
+          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
+          "p1": "To understand how each version is used, RoboEscape sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
+          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
+          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+        }
       },
       "squadronrush": {
         "title": "Squadron Rush（シューティングゲーム）",
-        "summary": "縦スクロールのシューティングゲームです。アカウントやログインはありません。ゲームの進行状況は端末内にのみ保存され、Purpleshipのサーバーには送信されません。アプリにはGoogle AdMob広告（バナー・インタースティシャル・リワード）とアプリ内購入（AndroidではGoogle Play決済、iOSではApple App Storeのアプリ内購入）が含まれます。",
+        "summary": "縦スクロールのシューティングゲームです。アカウントやログインはありません。ゲームの進行状況は端末内にのみ保存され、Purpleshipのサーバーには送信されません。ただし、下記のアプリ利用統計は1日1回Purpleshipの統計サーバーに送信されます。アプリにはGoogle AdMob広告（バナー・インタースティシャル・リワード）とアプリ内購入（AndroidではGoogle Play決済、iOSではApple App Storeのアプリ内購入）が含まれます。",
         "ads": "広告：アプリはGoogle Mobile Ads Unityプラグインを通じてGoogle AdMob広告を表示します。バナー広告はメニュー、ステージ選択、ショップ、リザルト画面に表示され、ゲームプレイ中や一時停止・設定画面には表示されません。ステージのリザルト画面から離れるときにインタースティシャル広告が表示されることがあり、リワード広告は利用者が選択したとき（失敗後の復活、コイン報酬の2倍化）のみ再生されます。「広告削除」（remove_ads）またはスターターパック（starter_pack）を購入すると、バナー広告とインタースティシャル広告は表示されなくなり、リワード広告は引き続き任意です。アプリは広告コンテンツの最大レーティングをGに設定しています。アプリは広告リクエストに「非パーソナライズ広告」のフラグを別途追加しておらず、広告がパーソナライズされるかどうかは、UMPでの同意の選択、端末の広告ID設定、Googleのポリシーによって決まります。iOSでは、アプリはAppleのApp Tracking Transparency（ATT）の許可ダイアログを表示しないため、広告識別子（IDFA）はGoogleに提供されません。Googleの広告SDKは広告のアトリビューションにAppleのSKAdNetworkを使用します。",
         "iap": "アプリ内購入：「広告削除」（remove_ads）とスターターパック（starter_pack、広告削除＋スタータースキン2種）をUnity IAPを通じて販売し、AndroidではGoogle Play決済（Play Billing）、iOSではApple App Storeのアプリ内購入を利用します。いずれも非消耗型で、復元できます。支払い方法の情報はGoogleまたはAppleが直接収集し、会社は受け取りません。アプリのセーブファイルには各商品を所有しているかどうか（true/false）のみが保存され、ストアで購入を復元するとこの値が上書きされます。決済・注文の記録はGoogle PlayまたはAppleが保管します。",
         "transfer": "国外移転（広告）：移転先はGoogle LLC（米国、プライバシーに関するお問い合わせ：https://support.google.com/policies/contact/general_privacy_form）です。Androidでの移転項目は、広告ID・アプリセットIDなどの端末識別子、端末情報、IPアドレス（おおよその位置の推定に使われる場合があります）、広告への操作情報、アプリ・広告SDKの診断情報です。目的は広告配信、分析（広告効果測定を含む）、不正利用防止で、アプリの利用中に広告をリクエストする際にネットワーク経由で送信されます。保有期間はGoogleのポリシーに従います（https://policies.google.com/technologies/retention）。会社はこれらの事項を本ポリシーで公開する方法で移転します（「개인정보 보호법」（個人情報保護法）第28条の8第1項第3号）。",
@@ -377,14 +384,21 @@
         "consent": "同意管理：アプリはGoogle User Messaging Platform（UMP）で同意の要否を確認し、同意が必要な地域（例：欧州経済領域、英国）でのみ同意画面を表示します。広告は、UMPが広告リクエストを許可した後にのみリクエストします。UMPがプライバシーオプションの入口を求める場合、設定画面にそれを再度開くボタンが表示されます。広告削除を購入した利用者には同意画面を表示しません。",
         "sources": "根拠資料：Google Mobile Ads SDKのデータ開示（https://developers.google.com/admob/android/privacy/play-data-disclosure）、Googleのサービスを使用するサイトやアプリから収集した情報のGoogleによる使用（https://policies.google.com/technologies/partner-sites）、Google Play 広告IDの案内（https://support.google.com/googleplay/android-developer/answer/6048248）。Googleによるデータ処理はGoogleプライバシーポリシー（https://policies.google.com/privacy）に従います。",
         "age": "対象：一般の利用者を対象としており、子どもを対象としていません（広告コンテンツの最大レーティングはG）。14歳未満の子どもの個人情報を故意に収集することはなく、処理された事実を知った場合は、会社が保有する情報（お問い合わせメールなど）を遅滞なく破棄し、端末とGoogleに残る情報の削除方法をご案内します。",
-        "permissions": "権限とSDK：Androidでは、インターネット（INTERNET）、ネットワーク状態（ACCESS_NETWORK_STATE）、広告ID（AD_ID）、Googleの広告SDKが宣言するAndroidプライバシーサンドボックスの広告関連権限（ACCESS_ADSERVICES_AD_ID、ACCESS_ADSERVICES_ATTRIBUTION、ACCESS_ADSERVICES_TOPICS）、Google Play決済（BILLING）、スリープ防止（WAKE_LOCK）、フォアグラウンドサービス（FOREGROUND_SERVICE）、アプリ内部用のレシーバー保護権限を使用します。位置情報・連絡先・カメラ・マイク・電話の権限はなく、iOSでもカメラ・位置情報・マイク・トラッキングの許可を求めません。SDKはGoogle Mobile Ads Unityプラグイン11.6.0（Android版Google Mobile Ads SDK 25.5.0）、Google UMP 4.0.0、Unity IAP 5.5.0です。分析・クラッシュレポートSDKはなく、プロジェクトではUnity Analytics、クラッシュレポート、パフォーマンスレポートをオフにしています。",
+        "permissions": "権限とSDK：Androidでは、インターネット（INTERNET）、ネットワーク状態（ACCESS_NETWORK_STATE）、広告ID（AD_ID）、Googleの広告SDKが宣言するAndroidプライバシーサンドボックスの広告関連権限（ACCESS_ADSERVICES_AD_ID、ACCESS_ADSERVICES_ATTRIBUTION、ACCESS_ADSERVICES_TOPICS）、Google Play決済（BILLING）、スリープ防止（WAKE_LOCK）、フォアグラウンドサービス（FOREGROUND_SERVICE）、アプリ内部用のレシーバー保護権限を使用します。位置情報・連絡先・カメラ・マイク・電話の権限はなく、iOSでもカメラ・位置情報・マイク・トラッキングの許可を求めません。SDKはGoogle Mobile Ads Unityプラグイン11.6.0（Android版Google Mobile Ads SDK 25.5.0）、Google UMP 4.0.0、Unity IAP 5.5.0です。サードパーティの分析・クラッシュレポートSDKはなく、プロジェクトではUnity Analytics、クラッシュレポート、パフォーマンスレポートをオフにしています。",
         "retention": "保管：セーブデータ（ステージの進行状況とスター、コイン、エンドレスの最高スコア、所有・装備中のスキン、購入フラグ、サウンド設定）は端末内のアプリのストレージに保存され、アプリを削除すると一緒に消去されます。このアプリではAndroidの自動バックアップをオフにしていないため、利用者の端末設定によっては、セーブファイルが利用者自身のGoogleアカウントのバックアップに含まれる場合があります（Googleが管理し、Purpleshipには送信されません）。お問い合わせメールは消費者の苦情・紛争処理の記録として3年間保管した後に破棄します（「전자상거래 등에서의 소비자보호에 관한 법률 시행령」（電子商取引等における消費者保護に関する法律施行令）第6条第1項第4号）。決済・注文の記録はGoogle PlayまたはAppleが保管します。",
-        "analytics": "分析ツール：2.1のGoogle Analyticsなどのサイト分析はウェブサイトに適用され、Squadron Rushアプリには適用されません。アプリには分析サービスが接続されておらず、プレイデータを送信しません。",
-        "inAppLink": "アプリ内の案内：アプリの設定画面は本欄（https://purpleship.io/privacy/#squadronrush）にリンクしています。お問い合わせは下記9の連絡先（captain@purpleship.io）にお送りいただけます。"
+        "analytics": "分析ツール：2.1のGoogle Analyticsなどのサイト分析はウェブサイトに適用され、Squadron Rushアプリには適用されません。アプリにはサードパーティの分析サービスが接続されておらず、プレイデータを送信しません。Purpleshipの統計サーバーに送信するアプリ利用統計については下記で説明します。",
+        "inAppLink": "アプリ内の案内：アプリの設定画面は本欄（https://purpleship.io/privacy/#squadronrush）にリンクしています。お問い合わせは下記9の連絡先（captain@purpleship.io）にお送りいただけます。",
+        "stats": {
+          "title": "Squadron Rush app usage statistics (Android and iOS)",
+          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
+          "p1": "To understand how each version is used, Squadron Rush sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
+          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
+          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+        }
       },
       "muralmeow": {
         "title": "Mural Meow（パズルゲーム）",
-        "summary": "画家のネコが壁画を修復する縦画面のパズルゲームです。アカウントやログインはありません。ゲームの進行状況は端末内にのみ保存され、Purpleshipのサーバーには送信されません。アプリにはGoogle AdMob広告（インタースティシャル・リワード）とアプリ内購入（AndroidではGoogle Play決済、iOSではApple App Storeのアプリ内購入）が含まれます。",
+        "summary": "画家のネコが壁画を修復する縦画面のパズルゲームです。アカウントやログインはありません。ゲームの進行状況は端末内にのみ保存され、Purpleshipのサーバーには送信されません。ただし、下記のアプリ利用統計は1日1回Purpleshipの統計サーバーに送信されます。アプリにはGoogle AdMob広告（インタースティシャル・リワード）とアプリ内購入（AndroidではGoogle Play決済、iOSではApple App Storeのアプリ内購入）が含まれます。",
         "ads": "広告：アプリはGoogle Mobile Ads Unityプラグインを通じてGoogle AdMob広告を表示します。バナー広告はありません。インタースティシャル広告は、レベル11以降、利用者がクリア画面をタップして次のステージへ進む直前に表示されることがあり、表示頻度には上限があります。リワード広告を視聴した直後や失敗画面では、インタースティシャル広告を表示しません。リワード広告は利用者が選択したときのみ再生され、失敗後のコンティニュー（クッションがいっぱいになって失敗した場合を含む）とブースターの補充に使われます。「広告削除」（remove_ads）を購入すると、インタースティシャル広告は表示されなくなり、リワード広告は引き続き任意です。アプリは広告コンテンツの最大レーティングをGに設定しています。アプリは子どもを対象としておらず、広告リクエストに子ども向け（TagForChildDirectedTreatment）や同意年齢未満（TagForUnderAgeOfConsent）の指定をしていません（どちらもfalse）。アプリはすべての広告リクエストに「非パーソナライズ広告」のフラグ（npa=1）を付けるため、パーソナライズ広告をリクエストしません。iOSでは、アプリはAppleのApp Tracking Transparency（ATT）の許可ダイアログを表示しないため、広告識別子（IDFA）はGoogleに提供されません。Googleの広告SDKは広告のアトリビューションにAppleのSKAdNetworkを使用します。",
         "iap": "アプリ内購入：「広告削除」（remove_ads）をUnity IAPを通じて販売し、AndroidではGoogle Play決済（Play Billing）、iOSではApple App Storeのアプリ内購入を利用します。この商品は非消耗型で、復元できます。支払い方法の情報はGoogleまたはAppleが直接収集し、会社は受け取りません。アプリのセーブファイルには所有しているかどうか（true/false）のみが保存され、ストアで購入を復元するとこの値が上書きされます。決済・注文の記録はGoogle PlayまたはAppleが保管します。",
         "transfer": "国外移転（広告）：移転先はGoogle LLC（米国、プライバシーに関するお問い合わせ：https://support.google.com/policies/contact/general_privacy_form）です。Androidでの移転項目は、広告ID・アプリセットIDなどの端末識別子、端末情報、IPアドレス（おおよその位置の推定に使われる場合があります）、広告への操作情報、アプリ・広告SDKの診断情報です。目的は広告配信、分析（広告効果測定を含む）、不正利用防止で、アプリの利用中に広告をリクエストする際にネットワーク経由で送信されます。保有期間はGoogleのポリシーに従います（https://policies.google.com/technologies/retention）。会社はこれらの事項を本ポリシーで公開する方法で移転します（「개인정보 보호법」（個人情報保護法）第28条の8第1項第3号）。",
@@ -395,8 +409,15 @@
         "age": "対象：一般の利用者を対象としており、子どもを対象としていません（広告コンテンツの最大レーティングはG）。14歳未満の子どもの個人情報を故意に収集することはなく、処理された事実を知った場合は、会社が保有する情報（お問い合わせメールなど）を遅滞なく破棄し、端末とGoogleに残る情報の削除方法をご案内します。",
         "permissions": "権限とSDK：Androidでは、インターネット（INTERNET）、ネットワーク状態（ACCESS_NETWORK_STATE）、広告ID（AD_ID）、Googleの広告SDKが宣言するAndroidプライバシーサンドボックスの広告関連権限（ACCESS_ADSERVICES_AD_ID、ACCESS_ADSERVICES_ATTRIBUTION、ACCESS_ADSERVICES_TOPICS）、Google Play決済（BILLING）、スリープ防止（WAKE_LOCK）、フォアグラウンドサービス（FOREGROUND_SERVICE）を使用します。位置情報・連絡先・カメラ・マイク・電話の権限はなく、iOSでもカメラ・位置情報・マイク・トラッキングの許可を求めません。SDKはGoogle Mobile Ads（Unityプラグイン11.6.0、Android版SDK 25.5.0、iOS版SDK 13.13.0）、Google UMP（Android版4.0.0、iOS版3.1.0）、Unity IAP 5.5.0（Google Play Billing 9.0.0）です。",
         "retention": "保管：セーブデータ（ステージの進行状況、サウンド設定、言語設定、広告削除の購入フラグ）は端末内のアプリのストレージに保存されます。Androidでは、ステージの進行状況と広告削除の購入状況がGoogleアカウントのバックアップに含まれ、新しい端末に移行される（またはアプリを再インストールしたときに復元される）場合があります。iOSでは、iCloudまたはコンピュータのバックアップに含まれる場合があります。アプリを削除すると端末からは消去され、バックアップは利用者のGoogle・Appleのバックアップ設定に従います。お問い合わせメールは消費者の苦情・紛争処理の記録として3年間保管した後に破棄します（「전자상거래 등에서의 소비자보호에 관한 법률 시행령」（電子商取引等における消費者保護に関する法律施行令）第6条第1項第4号）。決済・注文の記録はGoogle PlayまたはAppleが保管します。",
-        "analytics": "分析ツール：2.1のGoogle Analyticsなどのサイト分析はウェブサイトに適用され、Mural Meowアプリには適用されません。アプリには分析・クラッシュレポートSDKがなく、プロジェクトではUnity Analytics、クラッシュレポート、パフォーマンスレポートをオフにしています。",
-        "inAppLink": "アプリ内の案内：アプリの設定画面は本欄（https://purpleship.io/privacy/#muralmeow）にリンクしています。サポート情報は https://purpleship.io/support/ でご覧いただけます。お問い合わせは下記9の連絡先（captain@purpleship.io）にお送りいただけます。"
+        "analytics": "分析ツール：2.1のGoogle Analyticsなどのサイト分析はウェブサイトに適用され、Mural Meowアプリには適用されません。アプリにはサードパーティの分析・クラッシュレポートSDKがなく、プロジェクトではUnity Analytics、クラッシュレポート、パフォーマンスレポートをオフにしています。Purpleshipの統計サーバーに送信するアプリ利用統計については下記で説明します。",
+        "inAppLink": "アプリ内の案内：アプリの設定画面は本欄（https://purpleship.io/privacy/#muralmeow）にリンクしています。サポート情報は https://purpleship.io/support/ でご覧いただけます。お問い合わせは下記9の連絡先（captain@purpleship.io）にお送りいただけます。",
+        "stats": {
+          "title": "Mural Meow app usage statistics (Android and iOS)",
+          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
+          "p1": "To understand how each version is used, Mural Meow sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
+          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
+          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+        }
       }
     },
     "section9": {
@@ -422,7 +443,8 @@
       "li4": "2026-10-26 / 10-29 掲載：RoboEscape欄を追加",
       "li5": "2026年11月10日施行：現行ポリシー",
       "li6": "2026年11月14日掲載：Squadron Rush欄を追加",
-      "li7": "2026年11月27日掲載：Mural Meow欄を追加"
+      "li7": "2026年11月27日掲載：Mural Meow欄を追加",
+      "li8": "2026年12月11日掲載：Mural Meow、Squadron Rush、RoboEscapeアプリ利用統計の追加告知"
     }
   },
   "termsPage": {
