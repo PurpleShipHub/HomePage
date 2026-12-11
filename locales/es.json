@@ -308,8 +308,15 @@
         "title": "Stampit (Gestión de Membresías)",
         "summary": "Una aplicación para gestionar membresías y uso de cupones. Los datos se almacenan localmente en el dispositivo por defecto.",
         "li1": "Información recopilada: Nombre de tienda/membresía, registros de sellos/visitas, configuración de notificaciones",
-        "li2": "Ubicación de almacenamiento: Almacenado localmente en el dispositivo del usuario y no transmitido a servidores de la Compañía.",
-        "li3": "Respaldo/Sincronización: Si el usuario lo selecciona, se respalda en formato de archivo a iCloud/Google Drive personal."
+        "li2": "Ubicación de almacenamiento: Almacenado localmente en el dispositivo del usuario y no transmitido a servidores de la Compañía. No obstante, las estadísticas de uso de la app descritas más abajo se envían una vez al día al servidor de estadísticas de Purpleship.",
+        "li3": "Respaldo/Sincronización: Si el usuario lo selecciona, se respalda en formato de archivo a iCloud/Google Drive personal.",
+        "stats": {
+          "title": "Stampit app usage statistics (Android and iOS)",
+          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
+          "p1": "To understand how each version is used, Stampit sends once per day (by UTC date) on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and its version, the platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Test builds that are not production releases also send a build-environment label. Store and membership names, stamp and visit records, notification settings, advertising identifiers and account information are not sent.",
+          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
+          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+        }
       },
       "movit": {
         "title": "Movit (Registros de Movimiento)",
@@ -444,7 +451,8 @@
       "li5": "Vigente desde el 10 de noviembre de 2026: política actual",
       "li6": "Publicado el 14 de noviembre de 2026: se añadió la sección Squadron Rush",
       "li7": "Publicado el 27 de noviembre de 2026: se añadió la sección Mural Meow",
-      "li8": "Publicado el 11 de diciembre de 2026: aviso adicional sobre las estadísticas de uso de las apps Mural Meow, Squadron Rush y RoboEscape"
+      "li8": "Publicado el 11 de diciembre de 2026: aviso adicional sobre las estadísticas de uso de las apps Mural Meow, Squadron Rush y RoboEscape",
+      "li9": "Publicado el 11 de diciembre de 2026: aviso adicional sobre las estadísticas de uso de la app Stampit"
     }
   },
   "termsPage": {
