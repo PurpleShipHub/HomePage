@@ -208,9 +208,16 @@
           <div class="service-details">
             <ul>
               <li data-i18n="privacyPage.section8.stampit.li1">수집 항목: 매장/회원권 이름, 스탬프·방문 기록, 알림 설정</li>
-              <li data-i18n="privacyPage.section8.stampit.li2">저장 위치: 사용자의 기기 내에 로컬 저장하며 회사 서버로 전송하지 않습니다.</li>
+              <li data-i18n="privacyPage.section8.stampit.li2">저장 위치: 사용자의 기기 내에 로컬 저장하며 회사 서버로 전송하지 않습니다. 다만 아래에 적은 앱 사용 통계는 하루 한 번 Purpleship 통계 서버로 전송됩니다.</li>
               <li data-i18n="privacyPage.section8.stampit.li3">백업/동기화: 사용자가 선택한 경우 개인 iCloud/Google Drive 등에 파일 형태로 백업됩니다.</li>
             </ul>
+            <div class="ios-notice" id="stampitUsageStats">
+              <h3 data-i18n="privacyPage.section8.stampit.stats.title">Stampit 앱 사용 통계 (Android·iOS)</h3>
+              <p class="service-summary" data-i18n="privacyPage.section8.stampit.stats.dates">게시일: 2026년 12월 11일 · 이 통계 전송이 포함된 앱 버전부터 적용</p>
+              <p data-i18n="privacyPage.section8.stampit.stats.p1">Stampit은 버전별 이용 현황을 파악하기 위해 앱을 실행한 날 하루 한 번(UTC 날짜 기준), 앱이 처음 실행될 때 무작위로 만든 설치 식별자(기기·계정 정보에서 만들지 않은 값), 앱 버전, 운영체제와 운영체제 버전, 플랫폼(Android/iOS), 데이터 형식 버전을 Purpleship 통계 서버로 전송합니다. 정식 출시 빌드가 아닌 테스트 빌드는 빌드 환경 구분값도 함께 전송합니다. 매장·회원권 이름, 스탬프·방문 기록, 알림 설정, 광고 식별자, 계정 정보는 전송하지 않습니다.</p>
+              <p data-i18n="privacyPage.section8.stampit.stats.p2">통계 서버는 접속 IP 주소를 저장하지 않으며, 접속 IP 주소로 판별한 국가 코드와 앱이 보내는 고정 식별 문자열로 분류한 기기 유형을 설치 식별자별 일별 기록과 함께 저장합니다. 통계 서버는 Cloudflare의 인프라에서 운영됩니다.</p>
+              <p data-i18n="privacyPage.section8.stampit.stats.p3">설치 식별자는 앱을 삭제하거나 앱 데이터를 지우면 기기에서 삭제되지만, 백업에서 기기를 복원하면 새 기기로 이어질 수 있습니다. 서버의 일별 기록은 통계 목적이 유지되는 동안 보관하며, 서비스 종료 등 목적이 달성되면 지체 없이 파기합니다.</p>
+            </div>
           </div>
         </div>
 
@@ -404,6 +411,7 @@
           <li data-i18n="privacyPage.history.li6">2026년 11월 14일 게시: Squadron Rush 칸 추가</li>
           <li data-i18n="privacyPage.history.li7">2026년 11월 27일 게시: Mural Meow 칸 추가</li>
           <li data-i18n="privacyPage.history.li8">2026년 12월 11일 게시: Mural Meow, Squadron Rush, RoboEscape 앱 사용 통계 추가 고지</li>
+          <li data-i18n="privacyPage.history.li9">2026년 12월 11일 게시: Stampit 앱 사용 통계 추가 고지</li>
         </ul>
       </div>
     </div>

@@ -285,8 +285,15 @@
         "title": "Stampit (Membership Management)",
         "summary": "An app for managing membership and coupon usage. Data is stored locally on the device by default.",
         "li1": "Information collected: Store/membership name, stamp/visit records, notification settings",
-        "li2": "Storage location: Stored locally on the user's device and not transmitted to Company servers.",
-        "li3": "Backup/Sync: If selected by the user, backed up in file format to personal iCloud/Google Drive."
+        "li2": "Storage location: Stored locally on the user's device and not transmitted to Company servers. However, the app usage statistics described below are sent to Purpleship's statistics server once a day.",
+        "li3": "Backup/Sync: If selected by the user, backed up in file format to personal iCloud/Google Drive.",
+        "stats": {
+          "title": "Stampit app usage statistics (Android and iOS)",
+          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
+          "p1": "To understand how each version is used, Stampit sends once per day (by UTC date) on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and its version, the platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Test builds that are not production releases also send a build-environment label. Store and membership names, stamp and visit records, notification settings, advertising identifiers and account information are not sent.",
+          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
+          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+        }
       },
       "movit": {
         "title": "Movit (Movement Records)",
@@ -421,7 +428,8 @@
       "li5": "Effective November 10, 2026: current policy",
       "li6": "Posted November 14, 2026: Squadron Rush section added",
       "li7": "Posted November 27, 2026: Mural Meow section added",
-      "li8": "Posted December 11, 2026: additional notice on Mural Meow, Squadron Rush and RoboEscape app usage statistics"
+      "li8": "Posted December 11, 2026: additional notice on Mural Meow, Squadron Rush and RoboEscape app usage statistics",
+      "li9": "Posted December 11, 2026: additional notice on Stampit app usage statistics"
     }
   },
   "termsPage": {

@@ -308,8 +308,15 @@
         "title": "Stampit（会員権管理）",
         "summary": "会員権とクーポンの使用を管理するアプリです。データはデフォルトでデバイスにローカル保存されます。",
         "li1": "収集項目：店舗/会員権名、スタンプ/訪問記録、通知設定",
-        "li2": "保存場所：ユーザーのデバイスにローカル保存され、会社サーバーには送信されません。",
-        "li3": "バックアップ/同期：ユーザーが選択した場合、個人のiCloud/Google Driveにファイル形式でバックアップされます。"
+        "li2": "保存場所：ユーザーのデバイスにローカル保存され、会社サーバーには送信されません。ただし、下記のアプリ利用統計は1日1回Purpleshipの統計サーバーに送信されます。",
+        "li3": "バックアップ/同期：ユーザーが選択した場合、個人のiCloud/Google Driveにファイル形式でバックアップされます。",
+        "stats": {
+          "title": "Stampit app usage statistics (Android and iOS)",
+          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
+          "p1": "To understand how each version is used, Stampit sends once per day (by UTC date) on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and its version, the platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Test builds that are not production releases also send a build-environment label. Store and membership names, stamp and visit records, notification settings, advertising identifiers and account information are not sent.",
+          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
+          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+        }
       },
       "movit": {
         "title": "Movit（移動記録）",
@@ -444,7 +451,8 @@
       "li5": "2026年11月10日施行：現行ポリシー",
       "li6": "2026年11月14日掲載：Squadron Rush欄を追加",
       "li7": "2026年11月27日掲載：Mural Meow欄を追加",
-      "li8": "2026年12月11日掲載：Mural Meow、Squadron Rush、RoboEscapeアプリ利用統計の追加告知"
+      "li8": "2026年12月11日掲載：Mural Meow、Squadron Rush、RoboEscapeアプリ利用統計の追加告知",
+      "li9": "2026年12月11日掲載：Stampitアプリ利用統計の追加告知"
     }
   },
   "termsPage": {

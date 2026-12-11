@@ -308,8 +308,15 @@
         "title": "Stampit（会员管理）",
         "summary": "用于管理会员和优惠券使用的应用。数据默认存储在设备本地。",
         "li1": "收集的信息：商店/会员名称、印章/访问记录、通知设置",
-        "li2": "存储位置：存储在用户设备本地，不传输到公司服务器。",
-        "li3": "备份/同步：如用户选择，以文件形式备份到个人iCloud/Google Drive。"
+        "li2": "存储位置：存储在用户设备本地，不传输到公司服务器。但下文所述的应用使用统计每天会发送一次到Purpleship统计服务器。",
+        "li3": "备份/同步：如用户选择，以文件形式备份到个人iCloud/Google Drive。",
+        "stats": {
+          "title": "Stampit app usage statistics (Android and iOS)",
+          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
+          "p1": "To understand how each version is used, Stampit sends once per day (by UTC date) on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and its version, the platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Test builds that are not production releases also send a build-environment label. Store and membership names, stamp and visit records, notification settings, advertising identifiers and account information are not sent.",
+          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
+          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+        }
       },
       "movit": {
         "title": "Movit（移动记录）",
@@ -444,7 +451,8 @@
       "li5": "2026年11月10日生效：现行政策",
       "li6": "2026年11月14日发布：新增Squadron Rush栏",
       "li7": "2026年11月27日发布：新增Mural Meow栏",
-      "li8": "2026年12月11日发布：Mural Meow、Squadron Rush、RoboEscape应用使用统计补充说明"
+      "li8": "2026年12月11日发布：Mural Meow、Squadron Rush、RoboEscape应用使用统计补充说明",
+      "li9": "2026年12月11日发布：Stampit应用使用统计补充说明"
     }
   },
   "termsPage": {

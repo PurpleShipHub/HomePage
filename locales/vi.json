@@ -308,8 +308,15 @@
         "title": "Stampit (Quản Lý Thành Viên)",
         "summary": "Ứng dụng quản lý thành viên và sử dụng phiếu giảm giá. Dữ liệu được lưu trữ cục bộ trên thiết bị theo mặc định.",
         "li1": "Thông tin thu thập: Tên cửa hàng/thành viên, hồ sơ tem/lượt ghé thăm, cài đặt thông báo",
-        "li2": "Vị trí lưu trữ: Được lưu trữ cục bộ trên thiết bị của người dùng và không được truyền đến máy chủ Công ty.",
-        "li3": "Sao lưu/Đồng bộ: Nếu người dùng chọn, được sao lưu dưới dạng tệp vào iCloud/Google Drive cá nhân."
+        "li2": "Vị trí lưu trữ: Được lưu trữ cục bộ trên thiết bị của người dùng và không được truyền đến máy chủ Công ty. Tuy nhiên, số liệu thống kê sử dụng ứng dụng mô tả bên dưới được gửi đến máy chủ thống kê của Purpleship mỗi ngày một lần.",
+        "li3": "Sao lưu/Đồng bộ: Nếu người dùng chọn, được sao lưu dưới dạng tệp vào iCloud/Google Drive cá nhân.",
+        "stats": {
+          "title": "Stampit app usage statistics (Android and iOS)",
+          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
+          "p1": "To understand how each version is used, Stampit sends once per day (by UTC date) on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and its version, the platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Test builds that are not production releases also send a build-environment label. Store and membership names, stamp and visit records, notification settings, advertising identifiers and account information are not sent.",
+          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
+          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+        }
       },
       "movit": {
         "title": "Movit (Hồ Sơ Di Chuyển)",
@@ -444,7 +451,8 @@
       "li5": "Có hiệu lực từ ngày 10 tháng 11 năm 2026: chính sách hiện hành",
       "li6": "Đăng ngày 14 tháng 11 năm 2026: thêm mục Squadron Rush",
       "li7": "Đăng ngày 27 tháng 11 năm 2026: thêm mục Mural Meow",
-      "li8": "Đăng ngày 11 tháng 12 năm 2026: thông báo bổ sung về thống kê sử dụng ứng dụng Mural Meow, Squadron Rush và RoboEscape"
+      "li8": "Đăng ngày 11 tháng 12 năm 2026: thông báo bổ sung về thống kê sử dụng ứng dụng Mural Meow, Squadron Rush và RoboEscape",
+      "li9": "Đăng ngày 11 tháng 12 năm 2026: thông báo bổ sung về thống kê sử dụng ứng dụng Stampit"
     }
   },
   "termsPage": {
