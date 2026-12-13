@@ -169,9 +169,9 @@
       },
       "ads": {
         "title": "2.3 广告（Google AdMob 和 UMP）",
-        "p1": "显示广告的应用（见第8条的表格）通过Google LLC的Google Mobile Ads SDK（AdMob）显示广告，并通过Google User Messaging Platform（UMP）管理广告同意。广告形式（横幅、插页式、激励式）因应用而异，列于第8条。激励广告仅在用户选择观看时播放；在销售移除广告商品的应用中，购买后将不再显示横幅广告和插页式广告。",
+        "p1": "显示广告的应用（见第8条的表格）通过Google LLC的Google Mobile Ads SDK（AdMob）显示广告，并通过Google User Messaging Platform（UMP）管理广告同意（不使用UMP的Movit Android应用除外，见第8条的Movit例外事项）。广告形式（横幅、插页式、激励式）因应用而异，列于第8条。激励广告仅在用户选择观看时播放；在销售移除广告商品的应用中，购买后将不再显示横幅广告和插页式广告。",
         "p2": "请求广告时，以下信息会发送给Google：广告ID（Android）、应用集ID等应用或开发者范围的设备标识符；设备信息（可能包括移动网络类型和运营商信息）；IP地址（可能用于估算大致位置）；广告展示、视频观看和点按等广告互动信息；以及应用和广告SDK的错误、性能等诊断信息。在iOS上，仅当您在App Tracking Transparency（ATT）提示中允许跟踪时，才会额外提供广告标识符（IDFA）；不显示ATT提示的应用不会提供IDFA。处理目的为广告投放、广告效果的衡量和分析、防止欺诈，以及广告SDK的诊断和改进。各项目的处理取决于设备设置、同意状态以及Google的广告处理方式。公司不会将这些广告数据用于自身营销或推广其他应用。",
-        "p3": "应用通过UMP确认是否需要同意；在需要同意的地区（例如欧洲经济区或英国），会显示同意表单，并仅在UMP允许请求广告后才请求广告。当UMP要求提供隐私选项入口时，您可以在应用的设置画面或菜单中重新打开该入口来更改选择。已购买移除广告的用户可能不会看到同意表单。",
+        "p3": "应用通过UMP确认是否需要同意；在需要同意的地区（例如欧洲经济区或英国），会显示同意表单，并仅在UMP允许请求广告后才请求广告（Movit Android应用除外，见第8条的Movit例外事项）。当UMP要求提供隐私选项入口时，您可以在应用的设置画面或菜单中重新打开该入口来更改选择。已购买移除广告的用户可能不会看到同意表单。",
         "refuse": "拒绝方法及影响：①在Android上，在设备设置中重置或删除广告ID，个性化广告将受到限制（删除后，应用将收到全为0的值代替广告ID）。②在iOS上，在ATT提示中选择“要求App不跟踪”，或在设置＞隐私与安全性＞跟踪中关闭该应用的跟踪许可，将不再提供IDFA。③在适用同意的地区，您可以拒绝同意，或在隐私选项中更改选择。即便如此，IP地址、设备信息、诊断信息等部分信息在请求广告时仍可能继续传输，应用仍可正常使用。④删除应用后，所有传输都将停止。",
         "sources": "跨境传输见第4条。依据文件：Google Mobile Ads SDK数据披露（https://developers.google.com/admob/android/privacy/play-data-disclosure）；GMA Next-Gen SDK数据披露（https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure）；Google如何使用来自使用其服务的网站或应用的信息（https://policies.google.com/technologies/partner-sites）；Google Play广告ID说明（https://support.google.com/googleplay/android-developer/answer/6048248）。Google的数据处理遵循Google隐私权政策（https://policies.google.com/privacy）。"
       },
@@ -197,6 +197,7 @@
       "li1": "仅按法律或内部政策要求的最短期限保留数据，之后立即销毁。",
       "li2": "法律规定须在一定期限内保存的信息，按该法律规定的期限保存，之后销毁。",
       "inquiry": "客户咨询记录：作为消费者投诉或纠纷处理记录，在处理完毕后保存3年再销毁（「전자상거래 등에서의 소비자보호에 관한 법률 시행령」（电子商务等消费者保护法施行令）第6条第1款第4项）。",
+      "purchase": "购买确认和退款处理记录（2.4）：关于合同或订单撤回以及价款支付和商品供应的记录保存5年，关于消费者投诉或纠纷处理的记录保存3年，之后销毁（「전자상거래 등에서의 소비자보호에 관한 법률 시행령」（电子商务等消费者保护法施行令）第6条第1款第2项至第4项）。",
       "device": "存储在设备上的服务数据：公司不持有；删除应用或清除应用数据时，将从设备中删除。备份遵循您的备份设置（2.1）。",
       "stats": "使用统计记录（2.2和2.5）：在统计目的存续期间保存，在服务终止等目的实现后立即销毁。",
       "external": "外部提供方保存的信息：广告数据由Google依据其保存政策（https://policies.google.com/technologies/retention）保存，崩溃报告依据Firebase的政策保存，支付和订单记录由Apple或Google依据各自政策保存。"
@@ -206,11 +207,11 @@
       "p1": "原则上，公司不向第三方提供用户的个人信息。但在以下情况下可能例外提供：",
       "li1": "用户事先明确同意时",
       "li2": "有法律依据或执法机关合法要求时",
-      "transferIntro": "公司按下列方式将个人信息传输至境外进行处理和保存。因提供服务所必需（履行与您之间的合同）而委托的处理和保存，即Cloudflare、Firebase Crashlytics、Google Analytics、MapTiler以及通过Google AdMob投放广告，通过在本政策中公开传输详情的方式进行传输（「개인정보 보호법」（个人信息保护法）第28条之8第1款第3项）。向Google AdMob传输信息以投放个性化广告，在需要同意的地区（例如欧洲经济区和英国），仅在您于UMP同意表单中表示同意时进行；如您不同意，则仅请求非个性化广告。在iOS上，仅当您在ATT提示中允许跟踪时，才会提供广告标识符（IDFA）。各应用的例外事项见第8条。数据在您使用服务期间通过网络传输。如不希望传输，可使用各项所列的拒绝方法；此时可能无法使用相应功能。",
+      "transferIntro": "公司按下列方式将个人信息传输至境外进行处理和保存。因提供服务所必需（履行与您之间的合同）而委托的处理和保存，即Cloudflare、Firebase Crashlytics、Google Analytics、MapTiler以及通过Google AdMob投放广告，通过在本政策中公开传输详情的方式进行传输（「개인정보 보호법」（个人信息保护法）第28条之8第1款第3项）。向Google AdMob传输信息以投放个性化广告，在需要同意的地区（例如欧洲经济区和英国），仅在您于UMP同意表单中表示同意时进行；如您不同意，则仅请求非个性化广告（不使用UMP的Movit Android应用除外，见第8条的Movit例外事项）。在iOS上，仅当您在ATT提示中允许跟踪时，才会提供广告标识符（IDFA）。各应用的例外事项见第8条。数据在您使用服务期间通过网络传输。如不希望传输，可使用各项所列的拒绝方法；此时可能无法使用相应功能。",
       "google": "Google LLC（美国，隐私咨询：https://support.google.com/policies/contact/general_privacy_form）——广告（2.3）：传输项目为2.3所列的广告请求数据（设备标识符、设备信息、IP地址、广告互动信息、诊断信息，以及iOS上在用户允许跟踪时的IDFA）；目的为广告投放、衡量和分析、防止欺诈，以及广告SDK的诊断和改进。在使用显示广告的应用期间请求广告时传输，保存期限遵循Google的政策（https://policies.google.com/technologies/retention）。拒绝方法及影响见2.3。",
       "googleAnalytics": "Google LLC（美国，隐私咨询：https://support.google.com/policies/contact/general_privacy_form）——网站分析（2.5，Google Analytics 4）：传输项目为Google Analytics的Cookie标识符、页面浏览等使用情况、浏览器和操作系统信息，以及连接IP地址（已做假名化处理）；目的为网站使用统计和服务改进。在访问网站时传输，保存期限遵循Google Analytics的数据保存设置及Google的政策。拒绝方法见2.5。",
       "firebase": "Google LLC（美国，隐私咨询：https://support.google.com/policies/contact/general_privacy_form）——应用崩溃报告（2.6，Firebase Crashlytics，适用于第8条中标明的应用）：传输项目为错误详情和时间、设备型号、操作系统版本、应用版本以及崩溃报告安装标识符；目的为分析应用错误并提高稳定性。在应用崩溃或发生错误后传输，保存期限遵循Firebase的政策（https://firebase.google.com/support/privacy）。删除应用后，传输即停止，但此后您将无法再使用该应用。",
-      "cloudflare": "Cloudflare, Inc.（美国，隐私咨询：privacyquestions@cloudflare.com；隐私政策：https://www.cloudflare.com/privacypolicy/）——使用统计服务器的运营（2.2和2.5，Cloudflare Workers 和 D1）：传输项目为2.2和2.5所列的统计数据（安装标识符或网站标识符、应用或网站的固定区分值、应用或网站版本、操作系统类型、平台、数据格式版本，以及测试版本的构建环境区分值）、服务器保存的国家/地区代码和设备类型（网站另包括浏览器类型以及是否在应用内WebView中打开），以及用于判定国家/地区代码的连接IP地址（不予保存）；目的为运营Purpleship应用和网站的使用统计服务器。在应用被打开或网站被访问的当天每天最多传输一次，并在靠近您的Cloudflare全球网络边缘节点处理，保存在Cloudflare D1数据库的主要位置（由Cloudflare的配置决定，例如美国）。在统计目的存续期间保存，在服务终止等目的实现后立即销毁。删除应用将停止该应用的使用统计，但此后您将无法再使用该应用。在网站上，在浏览器中阻止保存网站数据（localStorage）将停止网站统计，您仍可继续使用网站。",
+      "cloudflare": "Cloudflare, Inc.（美国，隐私咨询：privacyquestions@cloudflare.com；隐私政策：https://www.cloudflare.com/privacypolicy/）——使用统计服务器的运营（2.2和2.5，Cloudflare Workers 和 D1）：传输项目为2.2和2.5所列的统计数据（安装标识符或网站标识符、应用或网站的固定区分值、应用或网站版本、操作系统类型、平台、数据格式版本，以及测试版本的构建环境区分值）、服务器保存的国家/地区代码和设备类型（网站另包括浏览器类型以及是否在应用内WebView中打开），以及用于判定国家/地区代码的连接IP地址（不予保存）；目的为运营Purpleship应用和网站的使用统计服务器。在应用被打开或网站被访问的当天每天最多传输一次，并在靠近您的Cloudflare全球网络边缘节点处理，保存在位于亚太（APAC）地区的Cloudflare D1数据库中。在统计目的存续期间保存，在服务终止等目的实现后立即销毁。删除应用将停止该应用的使用统计，但此后您将无法再使用该应用。在网站上，在浏览器中阻止保存网站数据（localStorage）将停止网站统计，您仍可继续使用网站。",
       "maptiler": "MapTiler AG（Zugerstrasse 22, 6314 Unterägeri，瑞士；隐私咨询：support@maptiler.com；隐私政策：https://www.maptiler.com/privacy-policy/）——Movit地图显示（第8条中的Movit例外事项）：传输项目为所显示地图区域的瓦片坐标和缩放级别（可能与您当前的位置对应）、您的IP地址以及应用识别字符串；目的为提供所请求的地图图像。在Movit显示地图时传输，保存期限遵循MapTiler的政策。如不希望此项传输，您需要删除Movit；此时将无法使用地图功能。",
       "userBackup": "您自行选择的备份（如Movit的Google Drive备份）以及设备备份会发送到您自己的账号；公司不会接收或传输这些信息（2.1）。"
     },
@@ -267,7 +268,7 @@
       },
       "movit": {
         "name": "Movit（移动记录）",
-        "ads": "是（横幅、激励式）",
+        "ads": "是（横幅、激励式 · Android不使用UMP）",
         "notes": "位置信息、可选的Google Drive备份、MapTiler地图和广告：见下方“Movit例外事项”。不使用Android自动备份。在iOS上，应用数据可能包含在iCloud或电脑备份中。崩溃报告：Firebase Crashlytics（2.6）。"
       },
       "qnote": {
@@ -318,7 +319,7 @@
       "title": "10. 隐私政策变更和通知",
       "p1": "当法律、服务内容或内部政策发生变更时，我们将在实施前7天通过网站通知或服务内通知告知变更内容。",
       "p2": "本政策生效后，如进行对用户权利有重要影响的变更（如新增收集项目、变更使用目的、新增向第三方提供或跨境传输等），将在该变更生效前30天告知。",
-      "correction": "但是，如修订不新增任何处理项目或目的，也不新增向第三方提供或跨境传输，而仅是补充或更正已在进行的处理的说明，或对本政策进行整理，则自发布之日起生效，其内容将记载于修订记录。"
+      "correction": "尽管有前两款规定，如修订不新增任何处理项目或目的，也不新增向第三方提供或跨境传输，而仅是补充或更正已在进行的处理的说明，或对本政策进行整理，则自发布之日起生效，其内容将记载于修订记录。"
     },
     "history": {
       "title": "11. 修订记录",
@@ -332,7 +333,7 @@
       "li8": "2026年12月11日发布：Mural Meow、Squadron Rush、RoboEscape应用使用统计补充说明",
       "li9": "2026年12月11日发布：Stampit应用使用统计补充说明",
       "li10": "2026年12月13日发布：新增网站使用统计（purpleship.io）说明，并更新适用范围段落",
-      "li11": "2026年12月13日生效：整合修订。将各服务单独的说明整理为第2条的通用条款和第8条的表格，并补充、更正了对已在进行的处理的披露（未新增任何收集项目、目的或跨境传输）：标明Stampit和Movit的崩溃报告（Firebase Crashlytics）；在第4条中将Cloudflare、Google Analytics、Firebase Crashlytics和MapTiler连同其联系方式列为跨境传输；在第5条的受托方中新增MapTiler；更正Movit的广告和备份说明；更正使用统计项目"
+      "li11": "2026年12月13日生效：整合修订。将各服务单独的说明整理为第2条的通用条款和第8条的表格，并补充、更正了对已在进行的处理的披露（未新增任何收集项目、目的或跨境传输）：标明Stampit和Movit的崩溃报告（Firebase Crashlytics）；在第4条中将Cloudflare、Google Analytics、Firebase Crashlytics和MapTiler连同其联系方式列为跨境传输；在第5条的受托方中新增MapTiler；更正Movit的广告和备份说明；更正使用统计项目；补充应用内购买处理信息"
     }
   },
   "termsPage": {
@@ -386,7 +387,7 @@
       "li1": "Apple App Store购买（iOS应用内购买）：App Store的购买只有Apple可以退款，公司无法自行办理退款。请通过Apple的“报告问题”页面（https://reportaproblem.apple.com）申请退款。是否退款以及所需时间，遵循Apple的政策。",
       "li2": "Google Play购买（Android应用内购买）：请先按照Google Play的退款政策，通过Google Play帮助中心（https://support.google.com/googleplay/answer/2479637）申请退款。公司也可以通过Google Play Console对Google Play的购买办理退款，因此如您直接向公司提出申请，公司将核对订单信息，并审查和处理该申请。",
       "note": "建议您首先向购买时所用的商店申请退款。如商店的流程无法解决问题，或您希望直接请公司对Google Play的购买办理退款，请附上订单信息联系captain@purpleship.io。公司无法获取银行卡号等支付方式信息。",
-      "transition": "2026年12月13日之前在网站上支付的购买，适用购买时有效的退款政策。"
+      "transition": "2026年12月13日之前在网站上支付的购买，适用购买时有效的退款政策（包括自购买之日起14日内无需说明理由即可申请退款），详情请联系captain@purpleship.io。"
     },
     "criteria": {
       "title": "2. 退款标准",
