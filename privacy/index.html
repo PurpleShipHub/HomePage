@@ -59,27 +59,45 @@
     .legal-section p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; margin-bottom: var(--space-sm); }
     .legal-section ul { padding-inline-start: 20px; margin: var(--space-sm) 0; }
     .legal-section li { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.7; margin: var(--space-xs) 0; }
-    .service-block { background: rgba(139, 92, 246, 0.03); border: 1px solid var(--surface-glass-border); border-radius: var(--radius-md); padding: var(--space-lg); margin: var(--space-md) 0; }
-    .service-header { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-md); }
-    .service-header > div { min-width: 0; }
-    :lang(ja) .service-header h3, :lang(ja) .service-header .service-summary, :lang(zh) .service-header h3, :lang(zh) .service-header .service-summary { word-break: normal; }
-    @media (max-width: 600px) {
-      .service-header { flex-direction: column; align-items: flex-start; gap: var(--space-sm); }
-    }
-    .service-block h3 { margin: 0 0 var(--space-xs); color: var(--brand-purple-light); font-size: 0.95rem; }
-    .service-summary { color: var(--text-muted); font-size: 0.85rem; margin: 0; }
-    .toggle-service { background: rgba(167, 139, 250, 0.08); color: var(--text-secondary); border: 1px solid var(--surface-glass-border); border-radius: var(--radius-sm); padding: 6px 14px; font-size: 0.8rem; cursor: pointer; white-space: nowrap; transition: var(--transition-smooth); font-family: inherit; }
-    .toggle-service:hover { background: rgba(167, 139, 250, 0.15); color: var(--text-primary); }
-    .service-details { display: none; margin-top: var(--space-md); padding-top: var(--space-md); border-top: 1px solid var(--surface-glass-border); }
-    .service-block.open .service-details { display: block; }
-    .ios-notice { margin-top: var(--space-md); padding-top: var(--space-md); border-top: 1px dashed var(--surface-glass-border); }
-    .ios-notice h3 { margin: 0 0 var(--space-xs); }
+    /* 2조 공통 항목: 소제목 단위 묶음 */
+    .legal-sub { margin-top: var(--space-lg); }
+    .legal-section .legal-sub > h3 { margin-top: 0; }
+    .legal-section .meta-note { color: var(--text-muted); font-size: 0.85rem; margin: 0 0 var(--space-sm); }
+    .legal-section .transfer-list li { margin: var(--space-sm) 0; }
+    /* 예전 앱별 앵커(외부 링크 호환): 높이 없는 블록으로 두어 화면·스크린리더에 드러나지 않음 */
+    .anchor-alias { display: block; height: 0; overflow: hidden; }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+    /* 8조 서비스별 적용 현황 표 */
+    .service-table { width: 100%; border-collapse: collapse; margin: var(--space-md) 0; font-size: 0.8rem; line-height: 1.6; }
+    .service-table th, .service-table td { padding: 10px 12px; text-align: start; vertical-align: top; border-bottom: 1px solid var(--surface-glass-border); overflow-wrap: break-word; }
+    .service-table thead th { color: var(--text-primary); font-weight: 600; font-size: 0.75rem; background: rgba(139, 92, 246, 0.06); }
+    .service-table tbody th { color: var(--brand-purple-light); font-weight: 600; }
+    .service-table td { color: var(--text-secondary); }
+    .service-table .cell-label { display: none; }
+    .service-table tr:has(> :target) { background: rgba(167, 139, 250, 0.08); }
+    /* 띄어쓰기가 없는 일본어·중국어는 keep-all이면 칸이 넘치므로 일반 줄바꿈 */
+    :lang(ja) .service-table, :lang(zh) .service-table { word-break: normal; }
+    .exception-block { background: rgba(139, 92, 246, 0.03); border: 1px solid var(--surface-glass-border); border-radius: var(--radius-md); padding: var(--space-lg); margin: var(--space-md) 0; }
+    .legal-section .exception-block h3 { margin: 0 0 var(--space-sm); color: var(--brand-purple-light); }
+    .exception-block li:target { background: rgba(167, 139, 250, 0.08); border-radius: var(--radius-sm); }
     .contact-info { background: rgba(167, 139, 250, 0.05); border-inline-start: 3px solid var(--brand-purple-light); padding: var(--space-lg); border-radius: var(--radius-sm); margin: var(--space-md) 0; }
     .contact-info p { margin: var(--space-xs) 0; color: var(--text-secondary); font-size: 0.9rem; }
     .legal-footer { margin-top: var(--space-2xl); text-align: center; }
     .legal-footer a { color: var(--brand-purple-light); text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: var(--transition-smooth); }
     .legal-footer a:hover { color: var(--text-primary); }
-    @media (max-width: 768px) { main { padding: 100px 16px 40px; } .legal-card { padding: var(--space-xl) var(--space-lg); } }
+    /* 태블릿 이하: 표의 각 행을 카드로 쌓고 칸 이름을 보여 줌.
+       6열 표는 961px 이상에서만 사용하며, 이때 카드 안쪽 폭은 최대 약 730px(main 900 − 좌우 패딩 56 − 카드 테두리 2 − 카드 패딩 112)입니다.
+       READ_BASIC_PHONE_STATE 같은 긴 단어가 칸을 넘지 않도록 셀에 overflow-wrap: break-word를 둡니다
+       (anywhere와 달리 min-content를 줄이지 않아 짧은 칸에서 단어 중간 줄바꿈이 생기지 않음). */
+    @media (max-width: 960px) {
+      .service-table, .service-table tbody, .service-table tr, .service-table th, .service-table td { display: block; width: 100%; }
+      .service-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+      .service-table tr { border: 1px solid var(--surface-glass-border); border-radius: var(--radius-md); background: rgba(139, 92, 246, 0.03); padding: var(--space-sm) var(--space-md); margin-block-end: var(--space-md); }
+      .service-table th, .service-table td { border-bottom: none; padding: 6px 0; }
+      .service-table tbody th { font-size: 0.9rem; padding-block-end: var(--space-sm); border-bottom: 1px solid var(--surface-glass-border); }
+      .service-table .cell-label { display: block; color: var(--text-muted); font-size: 0.72rem; font-weight: 600; }
+    }
+    @media (max-width: 768px) { main { padding: 100px 16px 40px; } .legal-card { padding: var(--space-xl) var(--space-lg); } .exception-block { padding: var(--space-md); } }
   </style>
 </head>
 <body>
@@ -129,47 +147,89 @@
     <div class="page-header">
       <h1 data-i18n="privacyPage.title">Purpleship 개인정보처리방침</h1>
       <p class="subtitle" data-i18n="privacyPage.subtitle">Purpleship 서비스의 개인정보 수집, 이용, 관리에 대한 정책입니다.</p>
-      <p class="meta" data-i18n="privacyPage.effectiveDate">시행일: 2026년 11월 10일</p>
+      <p class="meta" data-i18n="privacyPage.effectiveDate">시행일: 2026년 12월 13일 (게시일·최종 수정일 동일)</p>
     </div>
 
     <div class="legal-card">
-      <!-- Section 1 -->
+      <!-- 1. 적용 범위 -->
       <div class="legal-section" style="margin-top:0; padding-top:0; border-top:none;">
         <h2 data-i18n="privacyPage.section1.title">1. 적용 범위 및 기본 원칙</h2>
-        <p data-i18n="privacyPage.section1.p1">본 방침은 Purpleship(이하 “회사”라 함)이 운영하는 purpleship.io 웹사이트와 Movit, Stampit, Qnote, RoboEscape, Squadron Rush, Mural Meow 앱에 공통으로 적용되는 개인정보 처리 기준을 안내합니다.</p>
-        <p data-i18n="privacyPage.section1.p2">회사는 서비스 제공에 필요한 최소한의 개인정보만을 수집하며, 서비스 특성상 추가로 필요한 사항은 「서비스별 추가 고지」에 별도로 명시하여 본 방침과 함께 적용합니다.</p>
+        <p data-i18n="privacyPage.section1.scope">이 개인정보처리방침은 Purpleship(이하 “회사”)이 제공하는 모든 모바일 앱·게임과 웹 서비스(purpleship.io 웹사이트)에 공통으로 적용됩니다. 현재 적용되는 서비스와 서비스별 적용 내용은 8조의 표에서 확인할 수 있습니다.</p>
+        <p data-i18n="privacyPage.section1.principle">회사는 서비스 제공에 필요한 최소한의 정보만 처리합니다. 2조~7조는 모든 서비스에 공통으로 적용되며, 서비스마다 다른 점(광고·인앱 결제·사용 통계 적용 여부와 서비스별 예외)은 8조의 표와 예외 항목에만 적습니다. 8조에 따로 적지 않은 사항은 공통 조항을 따릅니다.</p>
+        <p data-i18n="privacyPage.section1.children">회사는 만 14세 미만 아동의 개인정보를 알면서 수집하지 않습니다. 처리된 사실을 알게 되면 회사가 보유한 정보(문의 메일 등)를 지체 없이 파기하고, 기기와 Google 등에 남은 정보의 삭제 방법을 안내합니다. 이용 대상을 따로 정한 서비스는 8조에 적었습니다.</p>
       </div>
 
-      <!-- Section 2 -->
+      <!-- 2. 공통 수집 항목 -->
       <div class="legal-section">
         <h2 data-i18n="privacyPage.section2.title">2. 수집 항목 및 이용 목적(공통)</h2>
-        <p data-i18n="privacyPage.section2.intro">회사는 서비스 제공과 고객 지원을 위해 필요한 최소한의 정보만을 수집합니다.</p>
-        <ul>
-          <li data-i18n="privacyPage.section2.li1">홈페이지 이용 시: 접속 기록, 브라우저/OS 정보, Google Analytics 쿠키를 통한 서비스 이용 내역, 브라우저 저장소(localStorage)의 무작위 식별자를 이용한 Purpleship 자체 웹사이트 이용 통계(2.2 참고) — 통계 및 서비스 개선 목적</li>
-          <li data-i18n="privacyPage.section2.li2">고객 문의 처리 시: 문의 채널(이메일 등)로 수신한 이름, 이메일, 문의 내용</li>
-          <li data-i18n="privacyPage.section2.li3">기술 로그: 오류 로그, 기기 정보(모델, OS 버전 등)와 같은 안정성 분석을 위한 정보</li>
-        </ul>
-        <h3 data-i18n="privacyPage.section2.analytics.title">2.1 웹/앱 분석 도구</h3>
-        <p data-i18n="privacyPage.section2.analytics.p1">홈페이지는 Google Analytics(쿠키 사용)로 익명화된 이용 통계를 수집할 수 있습니다. IP 익명화 등 가명처리를 적용하며 개인을 직접 식별하지 않습니다. 이와 별도로 쿠키 대신 브라우저 저장소(localStorage)의 무작위 식별자를 이용하는 Purpleship 자체 웹사이트 이용 통계를 운영하며, 자세한 내용은 아래 2.2에 적었습니다. 앱 사용 통계는 8의 앱별 칸에서 설명합니다.</p>
-        <h3 id="webStats" data-i18n="privacyPage.section2.webStats.title">2.2 웹사이트 이용 통계 (purpleship.io)</h3>
-        <p class="service-summary" data-i18n="privacyPage.section2.webStats.dates">게시일: 2026년 12월 13일 · purpleship.io의 홈, Movit, Stampit 페이지에 적용</p>
-        <p data-i18n="privacyPage.section2.webStats.p1">회사는 웹사이트 방문 현황을 파악하기 위해 purpleship.io의 홈, Movit, Stampit 페이지에서 자체 통계 스크립트(pulse.js)를 사용합니다. 처음 방문하면 이 스크립트가 무작위 식별자(UUID, 기기·계정 정보에서 만들지 않은 값)를 만들어 쿠키가 아닌 브라우저의 localStorage(키: purpleship:pulse:install_id)에 저장하고, 하루 한 번만 보내기 위해 마지막 전송 시도 날짜(UTC)도 함께 저장합니다. 이후 UTC 날짜 기준 하루에 최대 한 번, 이 식별자와 Purpleship 웹사이트를 나타내는 고정 구분값, 사이트 버전 문자열, 브라우저에서 판별한 운영체제 종류(android/ios/windows/macos/linux/other), 플랫폼 값(web), 데이터 형식 버전을 Purpleship 통계 서버(pulse-api.purpleshiphub.workers.dev, Cloudflare Workers·D1에서 운영)로 전송합니다. 브라우저 저장소를 사용할 수 없으면 전송하지 않습니다.</p>
-        <p data-i18n="privacyPage.section2.webStats.p2">통계 서버는 접속 IP 주소를 저장하지 않습니다. 대신 Cloudflare 네트워크가 IP 주소로 판별한 국가 코드와, 요청의 User-Agent 헤더로 추정한 브라우저 종류, 기기 유형(모바일/태블릿/데스크톱), 인앱 웹뷰 여부를 식별자별 일별 기록으로 저장하며, User-Agent 원문은 저장하지 않습니다. 자동화된 크롤러의 요청은 통계에서 제외합니다. 페이지 내용, 방문한 URL, 이름, 이메일은 수집하지 않습니다.</p>
-        <p data-i18n="privacyPage.section2.webStats.p3">브라우저의 사이트 데이터(localStorage)를 지우면 식별자가 브라우저에서 삭제되며, 이후 위 페이지를 다시 방문하면 새 식별자가 만들어집니다. 서버의 일별 기록은 통계 목적이 유지되는 동안 보관하며, 서비스 종료 등 목적이 달성되면 지체 없이 파기합니다. 이 통계는 2.1의 Google Analytics와 별도로 운영됩니다.</p>
+        <p data-i18n="privacyPage.section2.lead">회사가 처리하는 정보와 이용 목적은 아래와 같습니다. 각 항목은 해당 기능을 사용하는 서비스에만 적용되며, 서비스별 적용 여부는 8조의 표에 적었습니다.</p>
+
+        <div class="legal-sub">
+          <h3 data-i18n="privacyPage.common.local.title">2.1 기기 내 저장과 백업</h3>
+          <p data-i18n="privacyPage.common.local.p1">회사의 앱·게임에는 Purpleship 계정·회원가입·로그인이 없습니다. 이용자가 입력하거나 앱이 만드는 데이터(예: 회원권·스탬프 기록, 노트, 이동 기록, 게임 진행·설정, 구매 확인 정보)는 기본적으로 이용자의 기기 안에만 저장되며 회사 서버로 전송하지 않습니다. 앱을 삭제하거나 앱 데이터를 지우면 기기에서 함께 삭제되며, 회사는 이 데이터를 보관하지 않으므로 대신 열람하거나 삭제해 드릴 수 없습니다.</p>
+          <p data-i18n="privacyPage.common.local.p2">이용자가 선택한 백업(예: Movit의 Google Drive 백업)이나 기기에서 켜 둔 백업(Android의 Google 계정 백업, iOS의 iCloud·컴퓨터 백업)을 이용하면 앱 데이터가 이용자 본인의 계정이나 컴퓨터에 저장될 수 있습니다. 이 백업은 회사로 전송되지 않으며, 백업 서비스 제공자(Google, Apple 등)의 개인정보처리방침과 이용자의 백업 설정이 적용됩니다. 앱을 삭제해도 백업본은 남을 수 있으므로, 필요하면 해당 서비스의 설정에서 직접 삭제해 주세요. 앱별 백업 방식은 8조에 적었습니다.</p>
+          <p data-i18n="privacyPage.common.local.p3">앱이 위치·알림 등 기기 권한을 요청하는 경우 그 권한은 해당 기능에만 사용하며, 이용자는 기기 설정에서 언제든지 권한을 거부하거나 철회할 수 있습니다. 위치 정보의 처리는 8조의 Movit 예외에 적었습니다.</p>
+        </div>
+
+        <div class="legal-sub">
+          <!-- 예전 앱별 사용 통계 칸의 앵커: 출시된 앱·외부 링크 호환용 -->
+          <span class="anchor-alias" id="stampitUsageStats"></span>
+          <span class="anchor-alias" id="movitUsageStats"></span>
+          <span class="anchor-alias" id="roboescapeUsageStats"></span>
+          <span class="anchor-alias" id="squadronrushUsageStats"></span>
+          <span class="anchor-alias" id="muralmeowUsageStats"></span>
+          <h3 data-i18n="privacyPage.common.stats.title">2.2 앱 사용 통계 (Purpleship Pulse)</h3>
+          <p data-i18n="privacyPage.common.stats.p1">사용 통계를 보내는 앱(8조 표)은 버전별 이용 현황을 파악하기 위해, 앱을 실행한 날 UTC 날짜 기준 하루 한 번 다음 정보를 Purpleship 통계 서버(Cloudflare Workers·D1에서 운영)로 전송합니다: 앱을 나타내는 고정 구분값, 앱을 처음 실행할 때 무작위로 만든 설치 식별자(기기·계정 정보에서 만들지 않은 값이며, 이름·연락처·광고 ID와 연결하지 않음), 앱 버전, 운영체제 종류, 플랫폼(Android/iOS), 데이터 형식 버전. 정식 출시 빌드가 아닌 테스트 빌드는 빌드 환경 구분값도 함께 보냅니다. 앱에 저장된 데이터(회원권·스탬프 기록, 이동 기록·GPS 위치 좌표, 노트, 게임 진행·플레이 기록 등), 광고 식별자, 계정 정보는 보내지 않습니다.</p>
+          <p data-i18n="privacyPage.common.stats.p2">통계 서버는 접속 IP 주소를 저장하지 않습니다. 대신 접속 IP 주소로 판별한 국가 코드와, 앱이 보내는 고정 식별 문자열로 분류한 기기 유형을 설치 식별자별 일별 기록으로 저장합니다.</p>
+          <p data-i18n="privacyPage.common.stats.p3">설치 식별자는 앱을 삭제하거나 앱 데이터를 지우면 기기에서 삭제됩니다. 다만 앱 데이터가 기기 백업에 포함되는 앱(8조)에서는 백업으로 기기를 복원하면 식별자가 새 기기로 이어질 수 있습니다. 서버의 일별 기록은 통계 목적이 유지되는 동안 보관하며, 서비스 종료 등 목적이 달성되면 지체 없이 파기합니다. 이 통계는 앱마다 이 전송이 포함된 버전부터 적용됩니다.</p>
+        </div>
+
+        <div class="legal-sub">
+          <h3 data-i18n="privacyPage.common.ads.title">2.3 광고 (Google AdMob·UMP)</h3>
+          <p data-i18n="privacyPage.common.ads.p1">광고를 표시하는 앱(8조 표)은 Google LLC의 Google Mobile Ads SDK(AdMob)로 광고를 표시하고, Google User Messaging Platform(UMP)으로 광고 동의를 관리합니다(UMP를 적용하지 않는 Movit Android 앱은 제외, 8조 Movit 예외). 광고 형식(배너·전면·보상형)은 앱마다 다르며 8조에 적었습니다. 보상형 광고는 이용자가 선택할 때만 재생되며, 광고 제거 상품을 판매하는 앱에서는 이를 구매하면 배너·전면 광고가 표시되지 않습니다.</p>
+          <p data-i18n="privacyPage.common.ads.p2">광고를 요청할 때 Google에 전송되는 정보는 광고 ID(Android)·앱 세트 ID 등 앱 또는 개발자 범위의 기기 식별자, 기기 정보(모바일 네트워크 종류·통신사 정보가 포함될 수 있음), IP 주소(대략적 위치 추정에 쓰일 수 있음), 광고 노출·영상 조회·탭 등 광고 상호작용 정보, 앱·광고 SDK의 오류·성능 등 진단 정보입니다. iOS에서는 이용자가 앱 추적 투명성(ATT) 요청에서 추적을 허용한 경우에만 광고 식별자(IDFA)가 더해지며, ATT 요청을 표시하지 않는 앱에서는 IDFA가 제공되지 않습니다. 처리 목적은 광고 제공, 광고 성과 측정·분석, 부정 이용 방지, 광고 SDK의 진단·개선이며, 항목별 처리는 기기 설정, 동의 상태와 Google의 광고 처리 방식에 따라 달라집니다. 회사는 이 광고 데이터를 자사 마케팅이나 다른 앱 홍보에 사용하지 않습니다.</p>
+          <p data-i18n="privacyPage.common.ads.p3">앱은 UMP로 동의가 필요한지 확인하고, 동의가 필요한 지역(예: 유럽경제지역, 영국)에서는 동의 화면을 표시한 뒤 UMP가 광고 요청을 허용한 경우에만 광고를 요청합니다(Movit Android 앱은 제외, 8조 Movit 예외). UMP가 개인정보 옵션 진입점을 요구하는 경우 앱의 설정 화면이나 메뉴에서 선택을 다시 열어 바꿀 수 있습니다. 광고 제거를 구매한 이용자에게는 동의 화면을 표시하지 않을 수 있습니다.</p>
+          <p data-i18n="privacyPage.common.ads.refuse">거부 방법과 효과: ① Android에서는 기기 설정에서 광고 ID를 재설정하거나 삭제하면 맞춤형 광고가 제한됩니다(삭제하면 앱은 광고 ID 대신 0으로 된 값을 받습니다). ② iOS에서는 ATT 요청에서 ‘앱에 추적 금지 요청’을 선택하거나 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 해당 앱의 추적 허용을 끄면 IDFA가 제공되지 않습니다. ③ 동의가 적용되는 지역에서는 동의를 거부하거나 개인정보 옵션에서 선택을 바꿀 수 있습니다. 이 경우에도 IP 주소, 기기 정보, 진단 정보 등 일부 정보는 광고 요청 때 계속 전송될 수 있으며, 앱은 그대로 이용할 수 있습니다. ④ 앱을 삭제하면 모든 전송이 멈춥니다.</p>
+          <p data-i18n="privacyPage.common.ads.sources">국외 이전 사항은 4조에 적었습니다. 근거 문서: Google Mobile Ads SDK 데이터 공개(https://developers.google.com/admob/android/privacy/play-data-disclosure), GMA Next-Gen SDK 데이터 공개(https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure), 사이트 또는 앱에서 수집한 정보를 Google이 사용하는 방법(https://policies.google.com/technologies/partner-sites), Google Play 광고 ID 안내(https://support.google.com/googleplay/android-developer/answer/6048248). Google의 데이터 처리는 Google 개인정보처리방침(https://policies.google.com/privacy)을 따릅니다.</p>
+        </div>
+
+        <div class="legal-sub">
+          <h3 data-i18n="privacyPage.common.iap.title">2.4 인앱 결제 (Apple App Store·Google Play)</h3>
+          <p data-i18n="privacyPage.common.iap.p1">유료 상품을 판매하는 앱(8조 표)은 iOS에서는 Apple App Store 인앱 구매, Android에서는 Google Play 결제를 이용합니다. 결제와 결제수단 정보는 Apple 또는 Google이 직접 처리·수집하며, 회사는 카드 번호 등 결제수단 정보를 받지 않습니다. 회사는 구매 확인, 상품 지급·복원, 환불 처리를 위해 스토어가 제공하는 주문·거래 ID, 구매한 상품, 구매 일시·상태 등 구매 확인 정보를 받아 처리합니다. 앱은 상품 보유 여부 등 구매 상태를 기기에 저장하며(앱별 저장 항목은 8조), 스토어에서 구매를 복원하면 이 정보를 다시 확인합니다. 결제·주문 기록은 Apple 또는 Google이 보관하며, 환불 절차는 환불정책(https://purpleship.io/refund/)에 적었습니다.</p>
+        </div>
+
+        <div class="legal-sub">
+          <h3 id="webStats" data-i18n="privacyPage.common.web.title">2.5 웹사이트 이용 통계 (purpleship.io)</h3>
+          <p class="meta-note" data-i18n="privacyPage.common.web.dates">게시일: 2026년 12월 13일 · Google Analytics는 웹사이트 전체, Pulse 웹 통계는 홈·Movit·Stampit 페이지에 적용</p>
+          <p data-i18n="privacyPage.common.web.ga">웹사이트는 Google Analytics 4(Google LLC, 쿠키 사용)로 접속 기록, 브라우저·OS 정보, 페이지 조회 등 서비스 이용 내역을 통계와 서비스 개선 목적으로 수집합니다. IP 익명화 등 가명처리를 적용하며 개인을 직접 식별하지 않습니다. 브라우저 설정에서 쿠키 저장을 거부하거나 삭제할 수 있고 Google Analytics 차단 부가기능(https://tools.google.com/dlpage/gaoptout)을 사용할 수도 있으며, 이 경우에도 웹사이트는 그대로 이용할 수 있습니다.</p>
+          <p data-i18n="privacyPage.common.web.pulse">이와 별도로 홈, Movit, Stampit 페이지는 자체 통계 스크립트(pulse.js)를 사용합니다. 처음 방문하면 무작위 식별자(UUID, 기기·계정 정보에서 만들지 않은 값이며, 이름·연락처·광고 ID와 연결하지 않음)를 만들어 쿠키가 아닌 브라우저의 localStorage(키: purpleship:pulse:install_id)에 저장하고, 하루 한 번만 보내기 위해 마지막 전송 시도 날짜(UTC)도 저장합니다. 이후 UTC 날짜 기준 하루 최대 한 번, 이 식별자와 웹사이트를 나타내는 고정 구분값, 사이트 버전 문자열, 브라우저에서 판별한 운영체제 종류(android/ios/windows/macos/linux/other), 플랫폼 값(web), 데이터 형식 버전을 Purpleship 통계 서버(pulse-api.purpleshiphub.workers.dev)로 전송합니다. 브라우저 저장소를 사용할 수 없으면 전송하지 않습니다.</p>
+          <p data-i18n="privacyPage.common.web.server">통계 서버의 운영과 보관 기준은 2.2와 같습니다. 웹 통계에서는 IP 주소로 판별한 국가 코드와 함께 요청의 User-Agent 헤더로 추정한 브라우저 종류, 기기 유형(모바일/태블릿/데스크톱), 인앱 웹뷰 여부를 식별자별 일별 기록으로 저장하며, IP 주소와 User-Agent 원문은 저장하지 않습니다. 자동화된 크롤러의 요청은 통계에서 제외하며, 페이지 내용, 방문한 URL, 이름, 이메일은 수집하지 않습니다. 브라우저의 사이트 데이터(localStorage)를 지우면 식별자가 삭제되고, 다시 방문하면 새 식별자가 만들어집니다.</p>
+        </div>
+
+        <div class="legal-sub">
+          <h3 data-i18n="privacyPage.common.support.title">2.6 고객 문의와 오류 정보</h3>
+          <ul>
+            <li data-i18n="privacyPage.common.support.inquiry">고객 문의 처리: 이메일 등 문의 채널로 받은 이름, 이메일 주소, 문의 내용(이용자가 함께 보낸 앱 버전·기기 정보·스크린샷 등 포함)을 문의 응대와 분쟁 처리에 사용합니다.</li>
+            <li data-i18n="privacyPage.common.support.techLog">기술 로그: 오류 로그, 기기 정보(모델, OS 버전 등)와 같은 안정성 분석을 위한 정보. 앱 오류 보고 도구를 사용하는 앱(8조)은 앱이 비정상 종료되거나 오류가 생기면 오류 내용과 발생 시각, 기기 모델, OS 버전, 앱 버전, 오류 보고용 설치 식별자를 해당 도구 제공자에게 전송합니다.</li>
+          </ul>
+        </div>
       </div>
 
-      <!-- Section 3 -->
+      <!-- 3. 보유 기간 -->
       <div class="legal-section">
         <h2 data-i18n="privacyPage.section3.title">3. 개인정보 보유 및 이용 기간</h2>
         <ul>
           <li data-i18n="privacyPage.section3.li1">법령 또는 내부 정책에 따른 최소 기간만 보관 후 지체 없이 파기합니다.</li>
-          <li data-i18n="privacyPage.section3.li2">접속 기록: 통신비밀보호법에 따라 3개월 보관 후 자동 파기합니다.</li>
-          <li data-i18n="privacyPage.section3.li3">고객 문의 내역: 분쟁 대비를 위해 처리 완료 후 3년간 보관 후 파기합니다.</li>
-          <li data-i18n="privacyPage.section3.li4">계정 및 서비스별 데이터: 목적 달성 또는 탈퇴 시 지체 없이 삭제합니다.</li>
+          <li data-i18n="privacyPage.section3.li2">법령에서 일정 기간 보관하도록 정한 정보는 해당 법령이 정한 기간 동안 보관한 뒤 파기합니다.</li>
+          <li data-i18n="privacyPage.section3.inquiry">고객 문의 내역: 소비자 불만·분쟁 처리 기록으로 처리 완료 후 3년간 보관한 뒤 파기합니다(「전자상거래 등에서의 소비자보호에 관한 법률 시행령」 제6조 제1항 제4호).</li>
+          <li data-i18n="privacyPage.section3.purchase">구매 확인·환불 처리 기록(2.4): 계약·청약철회와 대금결제·재화 공급에 관한 기록은 5년, 소비자 불만·분쟁 처리에 관한 기록은 3년간 보관한 뒤 파기합니다(「전자상거래 등에서의 소비자보호에 관한 법률 시행령」 제6조 제1항 제2호~제4호).</li>
+          <li data-i18n="privacyPage.section3.device">기기에 저장된 서비스 데이터: 회사가 보관하지 않으며, 앱을 삭제하거나 앱 데이터를 지우면 기기에서 삭제됩니다. 백업본은 이용자의 백업 설정을 따릅니다(2.1).</li>
+          <li data-i18n="privacyPage.section3.stats">이용 통계 기록(2.2·2.5): 통계 목적이 유지되는 동안 보관하며, 서비스 종료 등 목적이 달성되면 지체 없이 파기합니다.</li>
+          <li data-i18n="privacyPage.section3.external">외부 사업자가 보관하는 정보: 광고 정보는 Google의 보관 정책(https://policies.google.com/technologies/retention), 오류 보고 정보는 Firebase 정책, 결제·주문 기록은 Apple 또는 Google의 정책에 따라 해당 사업자가 보관합니다.</li>
         </ul>
       </div>
 
-      <!-- Section 4 -->
+      <!-- 4. 제3자 제공 및 국외 이전 -->
       <div class="legal-section">
         <h2 data-i18n="privacyPage.section4.title">4. 개인정보 제3자 제공 및 국외 이전</h2>
         <p data-i18n="privacyPage.section4.p1">회사는 원칙적으로 이용자의 개인정보를 제3자에게 제공하지 않습니다. 다만, 다음의 경우 예외적으로 제공될 수 있습니다.</p>
@@ -177,27 +237,32 @@
           <li data-i18n="privacyPage.section4.li1">이용자가 사전에 명시적으로 동의한 경우</li>
           <li data-i18n="privacyPage.section4.li2">법령에 근거가 있거나 수사기관의 적법한 요청이 있는 경우</li>
         </ul>
-        <p data-i18n="privacyPage.section4.p2">Movit iOS에서 이용하는 외부 지도·광고 서비스와 선택적 Google Drive 백업의 정보 전달은 아래 ‘Movit iOS 추가 고지’에서 별도로 설명합니다.</p>
-        <p data-i18n="privacyPage.section4.p3">RoboEscape 앱의 광고 SDK를 통한 Google LLC(미국)로의 국외 이전은 아래 ‘RoboEscape’ 칸에서 설명합니다.</p>
-        <p data-i18n="privacyPage.section4.p4">Movit 앱(iOS·Android)의 광고 SDK를 통한 Google LLC(미국)로의 국외 이전은 아래 ‘Movit’ 칸에서 설명합니다.</p>
-        <p data-i18n="privacyPage.section4.p5">Squadron Rush 앱(iOS·Android)의 광고 SDK를 통한 Google LLC(미국)로의 국외 이전은 아래 ‘Squadron Rush’ 칸에서 설명합니다.</p>
-        <p data-i18n="privacyPage.section4.p6">Mural Meow 앱(iOS·Android)의 광고 SDK를 통한 Google LLC(미국)로의 국외 이전은 아래 ‘Mural Meow’ 칸에서 설명합니다.</p>
+        <p data-i18n="privacyPage.section4.transferIntro">회사는 아래와 같이 개인정보를 국외에서 처리·보관하도록 이전합니다. 서비스 제공(이용 계약의 이행)에 필요한 처리위탁·보관, 즉 Cloudflare, Firebase Crashlytics, Google Analytics, MapTiler와 Google AdMob의 광고 게재는 이전 사항을 이 방침에 공개하는 방식으로 이전합니다(「개인정보 보호법」 제28조의8 제1항 제3호). Google AdMob의 맞춤형 광고를 위한 이전은, 동의가 필요한 지역(예: 유럽경제지역, 영국)에서는 UMP 동의 화면에서 이용자가 동의한 경우에만 이루어지며, 동의하지 않으면 맞춤형이 아닌 광고만 요청합니다(UMP를 적용하지 않는 Movit Android 앱은 예외, 8조 Movit 예외). iOS의 광고 식별자(IDFA)는 ATT 요청에서 추적을 허용한 경우에만 제공됩니다. 앱별 예외는 8조에 적었습니다. 정보는 서비스를 이용하는 동안 네트워크로 전송되며, 이전을 원하지 않으면 각 항목의 거부 방법을 이용할 수 있습니다. 이 경우 해당 기능을 이용하지 못할 수 있습니다.</p>
+        <ul class="transfer-list">
+          <li data-i18n="privacyPage.section4.google">Google LLC(미국, 개인정보 문의 https://support.google.com/policies/contact/general_privacy_form) — 광고(2.3): 이전 항목은 2.3에 적은 광고 요청 정보(기기 식별자, 기기 정보, IP 주소, 광고 상호작용 정보, 진단 정보, iOS에서 추적을 허용한 경우 IDFA)이며, 목적은 광고 제공·성과 측정·분석, 부정 이용 방지, 광고 SDK의 진단·개선입니다. 광고를 표시하는 앱을 이용하는 동안 광고를 요청할 때 전송되며, 보유 기간은 Google 정책(https://policies.google.com/technologies/retention)을 따릅니다. 거부 방법과 효과는 2.3에 적었습니다.</li>
+          <li data-i18n="privacyPage.section4.googleAnalytics">Google LLC(미국, 개인정보 문의 https://support.google.com/policies/contact/general_privacy_form) — 웹사이트 이용 분석(2.5, Google Analytics 4): 이전 항목은 Google Analytics 쿠키 식별자, 페이지 조회 등 이용 내역, 브라우저·OS 정보, 접속 IP 주소(가명처리 적용)이며, 목적은 웹사이트 이용 통계와 서비스 개선입니다. 웹사이트를 방문할 때 전송되며, 보유 기간은 Google Analytics의 데이터 보관 설정과 Google 정책을 따릅니다. 거부 방법은 2.5에 적었습니다.</li>
+          <li data-i18n="privacyPage.section4.firebase">Google LLC(미국, 개인정보 문의 https://support.google.com/policies/contact/general_privacy_form) — 앱 오류 보고(2.6, Firebase Crashlytics, 8조에 표시한 앱): 이전 항목은 오류 내용과 발생 시각, 기기 모델, OS 버전, 앱 버전, 오류 보고용 설치 식별자이며, 목적은 앱 오류 분석과 안정성 개선입니다. 앱이 비정상 종료되거나 오류가 생긴 뒤 전송되며, 보유 기간은 Firebase 정책(https://firebase.google.com/support/privacy)을 따릅니다. 앱을 삭제하면 전송이 멈추며, 이 경우 앱을 더 이상 이용할 수 없습니다.</li>
+          <li data-i18n="privacyPage.section4.cloudflare">Cloudflare, Inc.(미국, 개인정보 문의 privacyquestions@cloudflare.com, 개인정보처리방침 https://www.cloudflare.com/privacypolicy/) — 이용 통계 서버 운영(2.2·2.5, Cloudflare Workers·D1): 이전 항목은 2.2와 2.5에 적은 통계 전송 정보(설치 식별자 또는 웹 식별자, 앱·웹사이트 구분값, 앱·사이트 버전, 운영체제 종류, 플랫폼, 데이터 형식 버전, 테스트 빌드의 빌드 환경 구분값), 서버가 저장하는 국가 코드·기기 유형(웹은 브라우저 종류·인앱 웹뷰 여부 포함), 국가 코드 판별에 쓰이는 접속 IP 주소(저장하지 않음)이며, 목적은 Purpleship 앱·웹사이트 이용 통계 서버 운영입니다. 앱을 실행한 날 또는 웹사이트를 방문할 때 하루 최대 한 번 전송되며, 이용자와 가까운 Cloudflare 글로벌 네트워크의 엣지 위치에서 처리되고, 아시아·태평양(APAC) 지역에 있는 Cloudflare D1 데이터베이스에 보관됩니다. 보유 기간은 통계 목적이 유지되는 동안이며, 서비스 종료 등 목적이 달성되면 지체 없이 파기합니다. 앱을 삭제하면 앱 사용 통계 전송이 멈추며, 이 경우 앱을 더 이상 이용할 수 없습니다. 웹사이트에서는 브라우저의 사이트 데이터 저장(localStorage)을 차단하면 웹 통계가 전송되지 않으며, 웹사이트는 그대로 이용할 수 있습니다.</li>
+          <li data-i18n="privacyPage.section4.maptiler">MapTiler AG(스위스 Zugerstrasse 22, 6314 Unterägeri, 개인정보 문의 support@maptiler.com, 개인정보처리방침 https://www.maptiler.com/privacy-policy/) — Movit 지도 표시(8조 Movit 예외): 이전 항목은 표시할 지도 영역의 타일 좌표와 확대 수준(현재 위치와 일치할 수 있음), 접속 IP 주소, 앱 식별 문자열이며, 목적은 요청한 지도 이미지 제공입니다. Movit에서 지도를 표시할 때 전송되며, 보유 기간은 MapTiler 정책을 따릅니다. 전송을 원하지 않으면 Movit을 삭제해야 하며, 이 경우 지도 기능을 이용할 수 없습니다.</li>
+        </ul>
+        <p data-i18n="privacyPage.section4.userBackup">이용자가 직접 선택한 백업(Movit의 Google Drive 백업 등)과 기기 백업은 이용자 본인의 계정으로 전송되는 것으로, 회사가 정보를 받거나 이전하지 않습니다(2.1).</p>
       </div>
 
-      <!-- Section 5 -->
+      <!-- 5. 처리 위탁 -->
       <div class="legal-section">
         <h2 data-i18n="privacyPage.section5.title">5. 개인정보 처리 위탁</h2>
         <p data-i18n="privacyPage.section5.p1">서비스 품질 유지를 위해 업무를 외부에 위탁할 수 있으며, 수탁자에 대해 보안, 재위탁 제한, 관리·감독 의무를 부과합니다.</p>
         <ul>
           <li data-i18n="privacyPage.section5.li1">서비스 이용 분석: Google LLC (Google Analytics)</li>
-          <li data-i18n="privacyPage.section5.li2">사용자 선택 백업/동기화: Apple iCloud Drive, Google Drive 등</li>
-          <li data-i18n="privacyPage.section5.li3">광고 게재·성과 측정·부정 이용 방지(RoboEscape, Movit, Squadron Rush): Google LLC (Google AdMob)</li>
-          <li data-i18n="privacyPage.section5.li4">광고 게재·성과 측정·부정 이용 방지(Mural Meow): Google LLC (Google AdMob)</li>
+          <li data-i18n="privacyPage.section5.ads">광고 게재·성과 측정·부정 이용 방지(광고를 표시하는 앱, 8조): Google LLC (Google AdMob)</li>
+          <li data-i18n="privacyPage.section5.crash">앱 오류 보고(8조에 표시한 앱): Google LLC (Firebase Crashlytics)</li>
           <li data-i18n="privacyPage.section5.li5">웹사이트·앱 이용 통계 서버 운영: Cloudflare, Inc. (Cloudflare Workers·D1)</li>
+          <li data-i18n="privacyPage.section5.maptiler">Movit 지도 타일 제공: MapTiler AG (스위스)</li>
         </ul>
+        <p data-i18n="privacyPage.section5.transferNote">국외에서 처리되는 위탁 업무의 이전 사항은 4조에 적었습니다.</p>
       </div>
 
-      <!-- Section 6 -->
+      <!-- 6. 이용자 권리 -->
       <div class="legal-section">
         <h2 data-i18n="privacyPage.section6.title">6. 이용자의 권리 및 행사 방법</h2>
         <p data-i18n="privacyPage.section6.p1">이용자는 아래 권리를 언제든지 행사할 수 있으며, 회사는 지체 없이 조치합니다.</p>
@@ -208,7 +273,7 @@
         </ul>
       </div>
 
-      <!-- Section 7 -->
+      <!-- 7. 안전성 확보조치 -->
       <div class="legal-section">
         <h2 data-i18n="privacyPage.section7.title">7. 안전성 확보조치</h2>
         <p data-i18n="privacyPage.section7.p1">회사는 개인정보의 안전성을 확보하기 위해 다음과 같은 조치를 취합니다.</p>
@@ -220,193 +285,98 @@
         </ul>
       </div>
 
-      <!-- Section 8 -->
+      <!-- 8. 서비스별 적용 현황 및 예외 -->
       <div class="legal-section">
-        <h2 data-i18n="privacyPage.section8.title">8. 서비스별 추가 고지</h2>
-        <p data-i18n="privacyPage.section8.intro">서비스 특성에 따라 추가로 적용되는 개인정보 처리 내용을 안내합니다.</p>
+        <h2 data-i18n="privacyPage.services.title">8. 서비스별 적용 현황 및 예외</h2>
+        <p data-i18n="privacyPage.services.intro">아래 표는 2조의 공통 항목이 서비스마다 적용되는지와 서비스별 예외를 정리한 것입니다. 표와 예외 항목에 적지 않은 사항은 2조~7조의 공통 조항을 따르며, 새 서비스는 이 표에 추가해 안내합니다.</p>
 
-        <div class="service-block" id="serviceStampit">
-          <div class="service-header">
-            <div>
-              <h3 data-i18n="privacyPage.section8.stampit.title">Stampit (회원권 관리)</h3>
-              <p class="service-summary" data-i18n="privacyPage.section8.stampit.summary">회원권·쿠폰 사용 횟수를 관리하는 앱으로, 데이터는 기본적으로 기기 내에 저장됩니다.</p>
-            </div>
-            <button type="button" class="toggle-service" data-i18n="privacyPage.section8.toggleDetails" aria-expanded="false" aria-controls="serviceStampitDetails">자세히 보기</button>
-          </div>
-          <div class="service-details" id="serviceStampitDetails">
-            <ul>
-              <li data-i18n="privacyPage.section8.stampit.li1">수집 항목: 매장/회원권 이름, 스탬프·방문 기록, 알림 설정</li>
-              <li data-i18n="privacyPage.section8.stampit.li2">저장 위치: 사용자의 기기 내에 로컬 저장하며 회사 서버로 전송하지 않습니다. 다만 아래에 적은 앱 사용 통계는 하루 한 번 Purpleship 통계 서버로 전송됩니다.</li>
-              <li data-i18n="privacyPage.section8.stampit.li3">백업/동기화: 사용자가 선택한 경우 개인 iCloud/Google Drive 등에 파일 형태로 백업됩니다.</li>
-            </ul>
-            <div class="ios-notice" id="stampitUsageStats">
-              <h3 data-i18n="privacyPage.section8.stampit.stats.title">Stampit 앱 사용 통계 (Android·iOS)</h3>
-              <p class="service-summary" data-i18n="privacyPage.section8.stampit.stats.dates">게시일: 2026년 12월 11일 · 이 통계 전송이 포함된 앱 버전부터 적용</p>
-              <p data-i18n="privacyPage.section8.stampit.stats.p1">Stampit은 버전별 이용 현황을 파악하기 위해 앱을 실행한 날 하루 한 번(UTC 날짜 기준), 앱이 처음 실행될 때 무작위로 만든 설치 식별자(기기·계정 정보에서 만들지 않은 값), 앱 버전, 운영체제와 운영체제 버전, 플랫폼(Android/iOS), 데이터 형식 버전을 Purpleship 통계 서버로 전송합니다. 정식 출시 빌드가 아닌 테스트 빌드는 빌드 환경 구분값도 함께 전송합니다. 매장·회원권 이름, 스탬프·방문 기록, 알림 설정, 광고 식별자, 계정 정보는 전송하지 않습니다.</p>
-              <p data-i18n="privacyPage.section8.stampit.stats.p2">통계 서버는 접속 IP 주소를 저장하지 않으며, 접속 IP 주소로 판별한 국가 코드와 앱이 보내는 고정 식별 문자열로 분류한 기기 유형을 설치 식별자별 일별 기록과 함께 저장합니다. 통계 서버는 Cloudflare의 인프라에서 운영됩니다.</p>
-              <p data-i18n="privacyPage.section8.stampit.stats.p3">설치 식별자는 앱을 삭제하거나 앱 데이터를 지우면 기기에서 삭제되지만, 백업에서 기기를 복원하면 새 기기로 이어질 수 있습니다. 서버의 일별 기록은 통계 목적이 유지되는 동안 보관하며, 서비스 종료 등 목적이 달성되면 지체 없이 파기합니다.</p>
-            </div>
-          </div>
-        </div>
+        <!-- 새 서비스는 tbody에 행을 하나 추가합니다. 행 머리글(th)에 서비스 앵커 id, 예외 칸(td.notes)에 *Details id를 둡니다. -->
+        <table class="service-table" role="table">
+          <caption class="visually-hidden" data-i18n="privacyPage.services.caption">서비스별 적용 현황</caption>
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader" data-i18n="privacyPage.services.col.service">서비스</th>
+              <th scope="col" role="columnheader" data-i18n="privacyPage.services.col.platform">플랫폼</th>
+              <th scope="col" role="columnheader" data-i18n="privacyPage.services.col.ads">광고 (AdMob·UMP, 2.3)</th>
+              <th scope="col" role="columnheader" data-i18n="privacyPage.services.col.iap">인앱 결제 (2.4)</th>
+              <th scope="col" role="columnheader" data-i18n="privacyPage.services.col.stats">사용 통계 (Pulse, 2.2)</th>
+              <th scope="col" role="columnheader" data-i18n="privacyPage.services.col.notes">저장 데이터·서비스별 예외</th>
+            </tr>
+          </thead>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <th scope="row" role="rowheader" id="serviceStampit" data-i18n="privacyPage.services.stampit.name">Stampit (회원권 관리)</th>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.platform">플랫폼</span><span data-i18n="privacyPage.services.value.androidIos">Android·iOS</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.ads">광고 (AdMob·UMP, 2.3)</span><span data-i18n="privacyPage.services.value.none">없음</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.iap">인앱 결제 (2.4)</span><span data-i18n="privacyPage.services.value.none">없음</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.stats">사용 통계 (Pulse, 2.2)</span><span data-i18n="privacyPage.services.value.applied">적용</span></td>
+              <td role="cell" class="notes" id="serviceStampitDetails"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.notes">저장 데이터·서비스별 예외</span><span data-i18n="privacyPage.services.stampit.notes">기기 저장: 매장·회원권 이름, 스탬프·방문 기록, 알림 설정. 백업: 이용자의 기기 백업(Android Google 계정 백업, iOS iCloud 백업 등)에 포함될 수 있음. 오류 보고: Firebase Crashlytics(2.6).</span></td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader" id="serviceMovit" data-i18n="privacyPage.services.movit.name">Movit (이동 기록)</th>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.platform">플랫폼</span><span data-i18n="privacyPage.services.value.androidIos">Android·iOS</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.ads">광고 (AdMob·UMP, 2.3)</span><span data-i18n="privacyPage.services.movit.ads">적용 (배너, 보상형 · Android는 UMP 미적용)</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.iap">인앱 결제 (2.4)</span><span data-i18n="privacyPage.services.value.none">없음</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.stats">사용 통계 (Pulse, 2.2)</span><span data-i18n="privacyPage.services.value.applied">적용</span></td>
+              <td role="cell" class="notes"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.notes">저장 데이터·서비스별 예외</span><span data-i18n="privacyPage.services.movit.notes">위치 정보, 선택형 Google Drive 백업, MapTiler 지도, 광고: 아래 ‘Movit 예외’ 참고. Android 자동 백업은 사용하지 않음. iOS에서는 앱 데이터가 iCloud·컴퓨터 백업에 포함될 수 있음. 오류 보고: Firebase Crashlytics(2.6).</span></td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader" id="serviceQnote" data-i18n="privacyPage.services.qnote.name">Qnote (노트/체크리스트)</th>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.platform">플랫폼</span><span data-i18n="privacyPage.services.value.mobile">모바일 앱</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.ads">광고 (AdMob·UMP, 2.3)</span><span data-i18n="privacyPage.services.value.none">없음</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.iap">인앱 결제 (2.4)</span><span data-i18n="privacyPage.services.value.none">없음</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.stats">사용 통계 (Pulse, 2.2)</span><span data-i18n="privacyPage.services.value.none">없음</span></td>
+              <td role="cell" class="notes" id="serviceQnoteDetails"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.notes">저장 데이터·서비스별 예외</span><span data-i18n="privacyPage.services.qnote.notes">기기 저장: 노트, 체크리스트, 태그, 첨부파일 등. 백업: 이용자가 선택하면 개인 클라우드에 저장하거나 파일로 내보냄.</span></td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader" id="roboescape" data-i18n="privacyPage.services.roboescape.name">RoboEscape (잠입 탈출 게임)</th>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.platform">플랫폼</span><span data-i18n="privacyPage.services.value.android">Android</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.ads">광고 (AdMob·UMP, 2.3)</span><span data-i18n="privacyPage.services.roboescape.ads">적용 (전면, 보상형)</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.iap">인앱 결제 (2.4)</span><span data-i18n="privacyPage.services.value.googlePlay">Google Play</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.stats">사용 통계 (Pulse, 2.2)</span><span data-i18n="privacyPage.services.value.applied">적용</span></td>
+              <td role="cell" class="notes" id="roboescapeDetails"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.notes">저장 데이터·서비스별 예외</span><span data-i18n="privacyPage.services.roboescape.notes">만 16세 이상 대상. 기기 저장: 게임 진행, 설정, 구매 확인 정보(상품 ID, 지급 시각, 구매 토큰의 SHA-256 해시값). Android 자동 백업을 사용하지 않아 앱을 삭제하면 함께 지워짐. 광고 SDK가 선언한 기본 전화 상태 권한(READ_BASIC_PHONE_STATE)으로 모바일 네트워크 종류·통신사 정보를 읽을 수 있음(전화번호·통화 내용은 읽지 않음).</span></td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader" id="squadronrush" data-i18n="privacyPage.services.squadronrush.name">Squadron Rush (슈팅 게임)</th>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.platform">플랫폼</span><span data-i18n="privacyPage.services.value.androidIos">Android·iOS</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.ads">광고 (AdMob·UMP, 2.3)</span><span data-i18n="privacyPage.services.squadronrush.ads">적용 (배너, 전면, 보상형)</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.iap">인앱 결제 (2.4)</span><span data-i18n="privacyPage.services.value.stores">App Store·Google Play</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.stats">사용 통계 (Pulse, 2.2)</span><span data-i18n="privacyPage.services.value.applied">적용</span></td>
+              <td role="cell" class="notes" id="squadronrushDetails"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.notes">저장 데이터·서비스별 예외</span><span data-i18n="privacyPage.services.squadronrush.notes">일반 이용자 대상(아동 대상 아님). 기기 저장: 스테이지 진행·별, 코인, 최고 점수, 스킨, 구매 여부, 소리 설정. Android Google 계정 백업에 포함될 수 있음. iOS에서는 ATT 요청을 표시하지 않아 IDFA가 제공되지 않음.</span></td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader" id="muralmeow" data-i18n="privacyPage.services.muralmeow.name">Mural Meow (벽화냥, 퍼즐 게임)</th>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.platform">플랫폼</span><span data-i18n="privacyPage.services.value.androidIos">Android·iOS</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.ads">광고 (AdMob·UMP, 2.3)</span><span data-i18n="privacyPage.services.muralmeow.ads">적용 (전면, 보상형 · 비맞춤형만)</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.iap">인앱 결제 (2.4)</span><span data-i18n="privacyPage.services.value.stores">App Store·Google Play</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.stats">사용 통계 (Pulse, 2.2)</span><span data-i18n="privacyPage.services.value.applied">적용</span></td>
+              <td role="cell" class="notes" id="muralmeowDetails"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.notes">저장 데이터·서비스별 예외</span><span data-i18n="privacyPage.services.muralmeow.notes">일반 이용자 대상(아동 대상 아님). 모든 광고 요청을 비맞춤형(npa=1)으로 보냄. 기기 저장: 스테이지 진행, 소리·언어 설정, 광고 제거 구매 여부. Android Google 계정 백업, iOS iCloud·컴퓨터 백업에 포함될 수 있음. iOS에서는 ATT 요청을 표시하지 않아 IDFA가 제공되지 않음.</span></td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader" data-i18n="privacyPage.services.web.name">purpleship.io 웹사이트</th>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.platform">플랫폼</span><span data-i18n="privacyPage.services.value.web">웹</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.ads">광고 (AdMob·UMP, 2.3)</span><span data-i18n="privacyPage.services.value.none">없음</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.iap">인앱 결제 (2.4)</span><span data-i18n="privacyPage.services.value.none">없음</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.stats">사용 통계 (Pulse, 2.2)</span><span data-i18n="privacyPage.services.web.stats">웹 통계 적용 (2.5)</span></td>
+              <td role="cell" class="notes"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.notes">저장 데이터·서비스별 예외</span><span data-i18n="privacyPage.services.web.notes">Google Analytics 4(쿠키)와 Pulse 웹 통계(localStorage): 2.5 참고.</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <p data-i18n="privacyPage.services.others">Stampit, Qnote, RoboEscape, Squadron Rush, Mural Meow에는 표에 적은 내용 외에 2조~7조의 공통 조항만 적용됩니다.</p>
 
-        <div class="service-block open" id="serviceMovit">
-          <div class="service-header">
-            <div>
-              <h3 data-i18n="privacyPage.section8.movit.title">Movit (이동 기록)</h3>
-              <p class="service-summary" data-i18n="privacyPage.section8.movit.summary">이동 기록과 즐겨찾기를 관리하며, 기본 저장 위치는 사용자 기기입니다.</p>
-            </div>
-            <button type="button" class="toggle-service" data-i18n="privacyPage.section8.collapseDetails" aria-expanded="true" aria-controls="serviceMovitDetails">접기</button>
-          </div>
-          <div class="service-details" id="serviceMovitDetails">
-            <ul>
-              <li data-i18n="privacyPage.section8.movit.li1">접근·수집 및 사용 목적: Movit은 사용자가 이동 기록 기능을 켠 경우 앱이 닫혀 있거나 사용 중이 아닐 때도 정확한 위치 정보에 접근하고, 이를 기기 내에서 수집·사용하여 이동 경로와 탐험 기록을 생성합니다.</li>
-              <li data-i18n="privacyPage.section8.movit.li2">저장 및 서버 수집 여부: 위치 정보는 사용자의 기기 내에만 저장되며, 당사 서버로 전송하거나 수집하지 않습니다.</li>
-              <li data-i18n="privacyPage.section8.movit.li3">선택 권한: 위치(백그라운드 포함), 알림 권한을 이동 기록·알림 제공을 위해 사용할 수 있으며, 해제 시 수집이 중단됩니다.</li>
-              <li data-i18n="privacyPage.section8.movit.li4">백업/동기화: 사용자가 명시적으로 요청한 경우에만 개인 클라우드(예: Google Drive)에 백업됩니다.</li>
-              <li data-i18n="privacyPage.section8.movit.li5">지도/길찾기 제공 시 사용되는 제3자 지도·위치 SDK는 해당 제공사의 정책이 함께 적용됩니다.</li>
-              <li data-i18n="privacyPage.section8.movit.android.ads">광고(Android): Android 앱에는 Google Mobile Ads SDK(AdMob)와 Google User Messaging Platform(UMP)이 포함되어 있으며 광고를 표시합니다.</li>
-              <li data-i18n="privacyPage.section8.movit.android.transfer">국외 이전(광고, Android): 이전받는 자는 Google LLC(미국, 개인정보 문의 https://support.google.com/policies/contact/general_privacy_form)입니다. 이전 항목은 광고 ID·앱 세트 ID 등 기기 식별자, IP 주소(대략적 위치 추정에 쓰일 수 있음), 광고 상호작용 정보, 앱·광고 SDK 진단 정보입니다. 목적은 광고 제공, 분석(광고 성과 측정 포함), 부정 이용 방지이며, 앱을 이용하는 동안 광고를 요청할 때 네트워크로 전송됩니다. 보유 기간은 Google 정책을 따릅니다(https://policies.google.com/technologies/retention). 회사는 이 사항을 이 방침에 공개하는 방식으로 이전합니다(「개인정보 보호법」 제28조의8 제1항 제3호). 근거 문서: Google Mobile Ads SDK(Legacy) 데이터 공개(https://developers.google.com/admob/android/privacy/play-data-disclosure).</li>
-              <li data-i18n="privacyPage.section8.movit.android.refuse">거부 방법과 효과(Android): ① 기기 설정에서 광고 ID를 재설정하거나 삭제하면 맞춤형 광고가 제한됩니다. 다만 IP 주소, 진단 정보 등 일부 정보는 광고 요청 때 계속 전송되며, 앱은 그대로 이용할 수 있습니다. ② 앱을 삭제하면 모든 전송이 멈춥니다.</li>
-            </ul>
-            <div class="ios-notice" id="movitIosNotice">
-              <h3 data-i18n="privacyPage.section8.movit.ios.title">Movit iOS 추가 고지</h3>
-              <p><strong data-i18n="privacyPage.section8.movit.ios.locationTitle">위치 기록과 선택적 백업</strong></p>
-              <p data-i18n="privacyPage.section8.movit.ios.locationP1">Movit은 위치 권한을 허용한 경우 이동 기록을 기기에 저장합니다. iOS에서는 ‘앱 사용 중’ 위치 권한을 요청하며, 기록 중에는 백그라운드 위치 업데이트와 시스템 위치 표시를 사용합니다. 앱 메뉴에서 기록을 중단하거나 iOS 설정에서 위치 권한을 해제할 수 있습니다. 이동 기록은 Purpleship 서버로 업로드하지 않습니다. 사용자가 Google Drive 백업을 선택하면 백업 파일이 사용자의 Google Drive 계정으로 전송됩니다.</p>
-              <p><strong data-i18n="privacyPage.section8.movit.ios.mapTitle">지도 표시 — MapTiler</strong></p>
-              <p data-i18n="privacyPage.section8.movit.ios.mapP1">Movit은 MapTiler의 서버에서 지도 타일을 받아 지도를 표시합니다. 이때 표시할 지도 영역의 타일 좌표와 확대 수준, 접속 IP 주소, 앱 식별 문자열이 MapTiler에 전달됩니다. 목적은 요청한 지도 이미지 제공입니다. 앱은 저장된 이동 기록 파일을 MapTiler에 업로드하지 않습니다. 지도 영역은 현재 위치와 일치할 수 있습니다. MapTiler의 개인정보 처리방침은 https://www.maptiler.com/privacy-policy/ 에서 확인할 수 있습니다.</p>
-              <p><strong data-i18n="privacyPage.section8.movit.ios.adsTitle">광고 및 동의 관리 — Google</strong></p>
-              <p data-i18n="privacyPage.section8.movit.ios.adsP1">Movit은 Google AdMob 배너 광고와 선택적 보상형 광고, Google User Messaging Platform(UMP)을 사용합니다. 광고 요청은 Google에 전달됩니다. Google이 공개한 광고 SDK 처리 항목은 IP 주소 및 이를 이용한 대략적 위치, 앱 또는 개발자 범위의 기기 식별자, 광고 노출·영상 조회·상호작용 정보, 오류 및 성능 정보입니다. 처리 목적은 제3자 광고 제공·측정·분석과 광고 SDK의 진단·개선입니다. 항목별 처리는 기기 권한, 동의 상태 및 Google의 광고 처리 방식에 따라 달라집니다. 앱은 GPS 좌표나 저장된 이동 기록을 광고 요청에 직접 넣지 않습니다.</p>
-              <p data-i18n="privacyPage.section8.movit.ios.adsP2">앱은 UMP로 동의 정보를 갱신하고, 필요한 양식을 표시한 뒤 광고 요청이 허용된 상태에서 광고를 요청합니다. UMP가 개인정보 옵션을 제공하도록 요구하는 경우 앱 메뉴에서 해당 옵션을 다시 열 수 있습니다. Purpleship은 이 광고 데이터를 자사 마케팅이나 다른 앱 홍보에 사용하지 않습니다. Google의 데이터 처리는 Google 개인정보처리방침(https://policies.google.com/privacy)에 따릅니다.</p>
-              <p><strong data-i18n="privacyPage.section8.movit.ios.transferTitle">국외 이전 — Google (iOS)</strong></p>
-              <p data-i18n="privacyPage.section8.movit.ios.transfer">이전받는 자는 Google LLC(미국, 개인정보 문의 https://support.google.com/policies/contact/general_privacy_form)입니다. 이전 항목은 위에 적은 광고 SDK 처리 항목(IP 주소 및 이를 이용한 대략적 위치, 앱 또는 개발자 범위의 기기 식별자, 광고 노출·영상 조회·상호작용 정보, 오류 및 성능 정보)이며, 이용자가 ‘추적 허용’을 허락한 경우 광고 식별자(IDFA)가 더해집니다. 목적은 광고 제공·측정·분석과 광고 SDK의 진단·개선입니다. 앱을 이용하는 동안 광고를 요청할 때 네트워크로 전송됩니다. 보유 기간은 Google 정책을 따릅니다(https://policies.google.com/technologies/retention). 회사는 이 사항을 이 방침에 공개하는 방식으로 이전합니다(「개인정보 보호법」 제28조의8 제1항 제3호).</p>
-              <p data-i18n="privacyPage.section8.movit.ios.refuse">거부 방법과 효과: ① 앱이 처음 물을 때 ‘앱에 추적 금지 요청’을 선택하거나, iOS 설정 > 개인정보 보호 및 보안 > 추적에서 Movit의 추적 허용을 끄면 광고 식별자(IDFA)가 전달되지 않고 맞춤형 광고가 제한됩니다. 다만 IP 주소, 진단 정보 등 일부 정보는 광고 요청 때 계속 전송되며, 앱은 그대로 이용할 수 있습니다. ② 앱을 삭제하면 모든 전송이 멈춥니다.</p>
-            </div>
-            <div class="ios-notice" id="movitUsageStats">
-              <h3 data-i18n="privacyPage.section8.movit.stats.title">Movit 앱 사용 통계 (Android·iOS)</h3>
-              <p data-i18n="privacyPage.section8.movit.stats.p1">Movit은 버전별 이용 현황을 파악하기 위해 앱을 실행한 날 하루 한 번, 앱이 처음 실행될 때 무작위로 만든 설치 식별자(기기·계정 정보에서 만들지 않은 값), 앱 버전, 운영체제와 플랫폼(Android/iOS), 데이터 형식 버전을 Purpleship 통계 서버로 전송합니다. 이동 기록, GPS 위치 좌표, 광고 식별자, 계정 정보는 전송하지 않습니다.</p>
-              <p data-i18n="privacyPage.section8.movit.stats.p2">통계 서버는 접속 IP 주소를 저장하지 않으며, 접속 IP 주소로 판별한 국가 코드와 앱이 보내는 고정 식별 문자열로 분류한 기기 유형을 설치 식별자별 일별 기록과 함께 저장합니다. 통계 서버는 Cloudflare의 인프라에서 운영됩니다.</p>
-              <p data-i18n="privacyPage.section8.movit.stats.p3">설치 식별자는 앱을 삭제하거나 앱 데이터를 지우면 기기에서 삭제됩니다. 서버의 일별 기록은 통계 목적이 유지되는 동안 보관하며, 서비스 종료 등 목적이 달성되면 지체 없이 파기합니다.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="service-block" id="serviceQnote">
-          <div class="service-header">
-            <div>
-              <h3 data-i18n="privacyPage.section8.qnote.title">Qnote (노트/체크리스트)</h3>
-              <p class="service-summary" data-i18n="privacyPage.section8.qnote.summary">노트/체크리스트 작성 데이터는 기본적으로 기기 내에 저장됩니다.</p>
-            </div>
-            <button type="button" class="toggle-service" data-i18n="privacyPage.section8.toggleDetails" aria-expanded="false" aria-controls="serviceQnoteDetails">자세히 보기</button>
-          </div>
-          <div class="service-details" id="serviceQnoteDetails">
-            <ul>
-              <li data-i18n="privacyPage.section8.qnote.li1">수집 항목: 사용자가 작성하는 노트, 체크리스트, 태그, 첨부파일 등</li>
-              <li data-i18n="privacyPage.section8.qnote.li2">저장 위치: 기기 내에 로컬 저장되며 회사 서버로 전송하지 않습니다.</li>
-              <li data-i18n="privacyPage.section8.qnote.li3">백업/동기화: 사용자가 선택할 경우 개인 클라우드 또는 파일 내보내기 형태로 저장됩니다.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="service-block open" id="roboescape">
-          <div class="service-header">
-            <div>
-              <h3 data-i18n="privacyPage.section8.roboescape.title">RoboEscape (잠입 탈출 게임)</h3>
-              <p class="service-summary" data-i18n="privacyPage.section8.roboescape.summary">로봇 탈옥 잠입 게임입니다. 게임 진행과 구매 확인 정보는 기기에만 저장되며 Purpleship 서버로 전송되지 않습니다. 다만 아래에 적은 앱 사용 통계는 하루 한 번 Purpleship 통계 서버로 전송됩니다. 앱에는 Google AdMob 광고(전면·보상형)와 Google Play 결제가 포함됩니다.</p>
-            </div>
-            <button type="button" class="toggle-service" data-i18n="privacyPage.section8.collapseDetails" aria-expanded="true" aria-controls="roboescapeDetails">접기</button>
-          </div>
-          <div class="service-details" id="roboescapeDetails">
-            <ul>
-              <li data-i18n="privacyPage.section8.roboescape.ads">광고: 스테이지 클리어 화면에서 다음으로 넘어갈 때 전면 광고가 표시될 수 있고, 보상형 광고는 이용자가 원할 때만 재생됩니다. 광고 제거 또는 스타터팩을 구매하면 전면 광고가 표시되지 않습니다. 최대 광고 콘텐츠 등급 G를 적용할 예정입니다.</li>
-              <li data-i18n="privacyPage.section8.roboescape.iap">인앱 구매: 광고 제거, 스타터팩(광고 제거 + 전용 색상)을 Google Play 결제(Play Billing)로 판매합니다. 결제수단 정보는 Google이 직접 수집하며 회사는 받지 않습니다. 앱은 구매 확인을 위해 상품 ID, 지급 시각, 구매 토큰의 해시값만 기기에 저장합니다.</li>
-              <li data-i18n="privacyPage.section8.roboescape.transfer">국외 이전(광고): 이전받는 자는 Google LLC(미국, 개인정보 문의 https://support.google.com/policies/contact/general_privacy_form)입니다. 이전 항목은 광고 ID·앱 세트 ID 등 기기 식별자와 기기 정보(모바일 네트워크 종류·통신사 정보 포함), IP 주소(대략적 위치 추정에 쓰일 수 있음), 광고 상호작용 정보(앱 실행, 탭, 광고 시청), 앱·광고 SDK 진단 정보입니다. 목적은 광고 제공, 분석(광고 성과 측정 포함), 부정 이용 방지이며, 앱을 이용하는 동안 네트워크로 전송됩니다(TLS 암호화). 보유 기간은 Google 정책을 따릅니다(https://policies.google.com/technologies/retention). 회사는 이 사항을 이 방침에 공개하는 방식으로 이전합니다(「개인정보 보호법」 제28조의8 제1항 제3호).</li>
-              <li data-i18n="privacyPage.section8.roboescape.refuse">거부 방법과 효과: 두 가지 방법이 있습니다. ① 기기 설정에서 광고 ID를 재설정하거나 삭제하면 맞춤형 광고가 제한됩니다. 다만 IP 주소, 기기 정보, 진단 정보 등 일부 정보는 광고 요청 때 계속 전송됩니다. 광고 ID를 삭제하면 앱은 광고 ID 대신 0으로 된 값을 받으며, 게임은 그대로 이용할 수 있습니다. ② 앱을 삭제하면 모든 전송이 멈춥니다.</li>
-              <li data-i18n="privacyPage.section8.roboescape.consent">동의 관리: 앱은 Google User Messaging Platform(UMP)으로 동의 필요 여부를 확인하며, 동의가 필요한 지역(예: 유럽경제지역)에서만 동의 화면을 표시합니다. 동의하지 않으면 광고를 요청하지 않습니다.</li>
-              <li data-i18n="privacyPage.section8.roboescape.sources">근거 문서: Google GMA Next-Gen SDK 데이터 공개(https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure), 사이트 또는 앱에서 수집한 정보를 Google이 사용하는 방법(https://policies.google.com/technologies/partner-sites), Google Play 광고 ID 안내(https://support.google.com/googleplay/android-developer/answer/6048248). Google의 데이터 처리는 Google 개인정보처리방침(https://policies.google.com/privacy)을 따릅니다.</li>
-              <li data-i18n="privacyPage.section8.roboescape.age">이용 대상: 만 16세 이상을 대상으로 하며 아동을 대상으로 하지 않습니다. 만 14세 미만 아동의 개인정보를 알면서 수집하지 않으며, 처리된 사실을 알게 되면 회사가 보유한 정보(문의 메일 등)를 지체 없이 파기하고 기기와 Google에 남은 정보의 삭제 방법을 안내합니다.</li>
-              <li data-i18n="privacyPage.section8.roboescape.permissions">권한과 SDK: 인터넷, 네트워크 상태, 광고 ID(AD_ID), 기본 전화 상태(READ_BASIC_PHONE_STATE), Google Play 결제(BILLING), 절전 해제 방지(WAKE_LOCK), 포그라운드 서비스, 앱 내부용 수신자 보호 권한을 사용합니다. READ_BASIC_PHONE_STATE는 Google 광고 SDK가 선언한 일반(비위험) 권한입니다. Google 광고 SDK가 광고 제공을 위해 모바일 네트워크 종류와 통신사 정보를 읽을 수 있으며, 앱과 SDK는 전화번호나 통화 내용·상태를 읽지 않습니다. 이 정보는 위 국외 이전 항목의 ‘기기 정보’에 포함됩니다. 위치·연락처·카메라·마이크 권한은 없습니다. SDK는 Google Mobile Ads(GMA Next-Gen) 1.4.0, Google UMP 4.0.0, Google Play Billing 9.1.0이며, 제3자 분석·크래시 SDK는 없습니다.</li>
-              <li data-i18n="privacyPage.section8.roboescape.retention">보관: 게임 진행·설정·구매 확인 정보는 기기에만 저장되며 앱을 삭제하면 함께 지워집니다(Android 자동 백업 꺼짐). 문의 메일은 소비자 불만·분쟁 처리 기록으로 3년 보관한 뒤 파기합니다(「전자상거래 등에서의 소비자보호에 관한 법률 시행령」 제6조 제1항 제4호). 결제·주문 기록은 Google Play가 보관합니다.</li>
-              <li data-i18n="privacyPage.section8.roboescape.analytics">분석 도구: 2.1의 Google Analytics 등 사이트 분석은 홈페이지에 해당하며 RoboEscape 앱에는 적용되지 않습니다. 앱의 플레이 기록은 기기에만 남고 전송되지 않습니다. Purpleship 통계 서버로 보내는 앱 사용 통계는 아래에서 설명합니다.</li>
-              <li data-i18n="privacyPage.section8.roboescape.inAppLink">앱 안 안내: 앱 설정 화면에 이 처리방침 링크를 추가할 예정입니다.</li>
-            </ul>
-            <div class="ios-notice" id="roboescapeUsageStats">
-              <h3 data-i18n="privacyPage.section8.roboescape.stats.title">RoboEscape 앱 사용 통계 (Android)</h3>
-              <p class="service-summary" data-i18n="privacyPage.section8.roboescape.stats.dates">게시일: 2026년 12월 11일 · 이 통계 전송이 포함된 앱 버전부터 적용</p>
-              <p data-i18n="privacyPage.section8.roboescape.stats.p1">RoboEscape는 버전별 이용 현황을 파악하기 위해 앱을 실행한 날 하루 한 번, 앱이 처음 실행될 때 무작위로 만든 설치 식별자(기기·계정 정보에서 만들지 않은 값), 앱 버전, 운영체제와 플랫폼(Android), 데이터 형식 버전을 Purpleship 통계 서버로 전송합니다. 게임 진행 정보, 플레이 기록, 광고 식별자, 계정 정보는 전송하지 않습니다.</p>
-              <p data-i18n="privacyPage.section8.roboescape.stats.p2">통계 서버는 접속 IP 주소를 저장하지 않으며, 접속 IP 주소로 판별한 국가 코드와 앱이 보내는 고정 식별 문자열로 분류한 기기 유형을 설치 식별자별 일별 기록과 함께 저장합니다. 통계 서버는 Cloudflare의 인프라에서 운영됩니다.</p>
-              <p data-i18n="privacyPage.section8.roboescape.stats.p3">설치 식별자는 앱을 삭제하거나 앱 데이터를 지우면 기기에서 삭제되지만, 백업에서 기기를 복원하면 새 기기로 이어질 수 있습니다. 서버의 일별 기록은 통계 목적이 유지되는 동안 보관하며, 서비스 종료 등 목적이 달성되면 지체 없이 파기합니다.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="service-block open" id="squadronrush">
-          <div class="service-header">
-            <div>
-              <h3 data-i18n="privacyPage.section8.squadronrush.title">Squadron Rush (슈팅 게임)</h3>
-              <p class="service-summary" data-i18n="privacyPage.section8.squadronrush.summary">세로 스크롤 슈팅 게임입니다. 계정이나 로그인이 없으며, 게임 진행 정보는 기기에만 저장되고 Purpleship 서버로 전송되지 않습니다. 다만 아래에 적은 앱 사용 통계는 하루 한 번 Purpleship 통계 서버로 전송됩니다. 앱에는 Google AdMob 광고(배너·전면·보상형)와 인앱 구매(Android는 Google Play 결제, iOS는 Apple App Store 인앱 구매)가 포함됩니다.</p>
-            </div>
-            <button type="button" class="toggle-service" data-i18n="privacyPage.section8.collapseDetails" aria-expanded="true" aria-controls="squadronrushDetails">접기</button>
-          </div>
-          <div class="service-details" id="squadronrushDetails">
-            <ul>
-              <li data-i18n="privacyPage.section8.squadronrush.ads">광고: Google Mobile Ads Unity 플러그인으로 Google AdMob 광고를 표시합니다. 배너 광고는 메뉴, 스테이지 선택, 상점, 결과 화면에 표시되며 게임 플레이 중이나 일시정지·설정 화면에는 표시되지 않습니다. 스테이지 결과 화면에서 나갈 때 전면 광고가 표시될 수 있고, 보상형 광고는 이용자가 선택할 때만(실패 후 부활, 코인 보상 2배) 재생됩니다. 광고 제거(remove_ads) 또는 스타터팩(starter_pack)을 구매하면 배너 광고와 전면 광고가 표시되지 않으며, 보상형 광고는 계속 이용자가 선택할 때만 재생됩니다. 앱은 최대 광고 콘텐츠 등급을 G로 설정합니다. 앱은 광고 요청에 ‘비맞춤형 광고’ 표시를 따로 넣지 않으며, 광고가 맞춤형으로 제공되는지는 UMP 동의 선택, 기기의 광고 ID 설정, Google 정책에 따라 달라집니다. iOS에서는 앱이 Apple의 앱 추적 투명성(ATT) 허용 요청을 표시하지 않으므로 광고 식별자(IDFA)가 Google에 제공되지 않으며, Google 광고 SDK는 광고 기여 분석(어트리뷰션)에 Apple의 SKAdNetwork를 사용합니다.</li>
-              <li data-i18n="privacyPage.section8.squadronrush.iap">인앱 구매: 광고 제거(remove_ads)와 스타터팩(starter_pack, 광고 제거 + 스타터 스킨 2종)을 Unity IAP를 통해 판매하며, Android에서는 Google Play 결제(Play Billing), iOS에서는 Apple App Store 인앱 구매를 이용합니다. 두 상품 모두 비소모성 상품이며 복원할 수 있습니다. 결제수단 정보는 Google 또는 Apple이 직접 수집하며 회사는 받지 않습니다. 앱의 저장 파일에는 상품별 보유 여부(true/false)만 저장되며, 스토어에서 구매를 복원하면 이 값을 덮어씁니다. 결제·주문 기록은 Google Play 또는 Apple이 보관합니다.</li>
-              <li data-i18n="privacyPage.section8.squadronrush.transfer">국외 이전(광고): 이전받는 자는 Google LLC(미국, 개인정보 문의 https://support.google.com/policies/contact/general_privacy_form)입니다. Android에서 이전되는 항목은 광고 ID·앱 세트 ID 등 기기 식별자, 기기 정보, IP 주소(대략적 위치 추정에 쓰일 수 있음), 광고 상호작용 정보, 앱·광고 SDK 진단 정보입니다. 목적은 광고 제공, 분석(광고 성과 측정 포함), 부정 이용 방지이며, 앱을 이용하는 동안 광고를 요청할 때 네트워크로 전송됩니다. 보유 기간은 Google 정책을 따릅니다(https://policies.google.com/technologies/retention). 회사는 이 사항을 이 방침에 공개하는 방식으로 이전합니다(「개인정보 보호법」 제28조의8 제1항 제3호).</li>
-              <li data-i18n="privacyPage.section8.squadronrush.transferIos">국외 이전(광고, iOS): iOS에서도 이전받는 자, 목적, 전송 시점, 보유 기간, 이전 근거는 위와 같습니다. 이전 항목은 Android와 같은 종류의 정보(기기 정보, IP 주소, 광고 상호작용 정보, 앱·광고 SDK 진단 정보)이지만, 앱이 ATT 허용 요청을 표시하지 않으므로 광고 식별자(IDFA)는 제공되지 않습니다. 앱 또는 개발자 범위의 식별자가 쓰일 수 있습니다.</li>
-              <li data-i18n="privacyPage.section8.squadronrush.refuse">거부 방법과 효과: ① Android에서는 기기 설정에서 광고 ID를 재설정하거나 삭제하면 맞춤형 광고가 제한됩니다. 다만 IP 주소, 기기 정보, 진단 정보 등 일부 정보는 광고 요청 때 계속 전송되며, 게임은 그대로 이용할 수 있습니다. UMP 동의가 적용되는 지역에서는 동의를 거부하거나 설정 화면의 개인정보 옵션 버튼으로 선택을 바꿀 수 있습니다. ② 앱을 삭제하면 모든 전송이 멈춥니다. 광고 제거를 구매하면 배너·전면 광고 요청이 멈춥니다(보상형 광고는 이용자가 선택한 경우에만).</li>
-              <li data-i18n="privacyPage.section8.squadronrush.consent">동의 관리: 앱은 Google User Messaging Platform(UMP)으로 동의 필요 여부를 확인하며, 동의가 필요한 지역(예: 유럽경제지역, 영국)에서만 동의 화면을 표시합니다. 광고는 UMP가 광고 요청을 허용한 뒤에만 요청합니다. UMP가 개인정보 옵션 진입점을 요구하는 경우 설정 화면에 이를 다시 여는 버튼이 표시됩니다. 광고 제거를 구매한 이용자에게는 동의 화면을 표시하지 않습니다.</li>
-              <li data-i18n="privacyPage.section8.squadronrush.sources">근거 문서: Google Mobile Ads SDK 데이터 공개(https://developers.google.com/admob/android/privacy/play-data-disclosure), 사이트 또는 앱에서 수집한 정보를 Google이 사용하는 방법(https://policies.google.com/technologies/partner-sites), Google Play 광고 ID 안내(https://support.google.com/googleplay/android-developer/answer/6048248). Google의 데이터 처리는 Google 개인정보처리방침(https://policies.google.com/privacy)을 따릅니다.</li>
-              <li data-i18n="privacyPage.section8.squadronrush.age">이용 대상: 일반 이용자를 대상으로 하며 아동을 대상으로 하지 않습니다(최대 광고 콘텐츠 등급 G). 만 14세 미만 아동의 개인정보를 알면서 수집하지 않으며, 처리된 사실을 알게 되면 회사가 보유한 정보(문의 메일 등)를 지체 없이 파기하고 기기와 Google에 남은 정보의 삭제 방법을 안내합니다.</li>
-              <li data-i18n="privacyPage.section8.squadronrush.permissions">권한과 SDK: Android에서는 인터넷(INTERNET), 네트워크 상태(ACCESS_NETWORK_STATE), 광고 ID(AD_ID), Google 광고 SDK가 선언한 Android 개인정보 보호 샌드박스 광고 권한(ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS), Google Play 결제(BILLING), 절전 해제 방지(WAKE_LOCK), 포그라운드 서비스(FOREGROUND_SERVICE), 앱 내부용 수신자 보호 권한을 사용합니다. 위치·연락처·카메라·마이크·전화 권한은 없으며, iOS에서도 카메라·위치·마이크·추적 권한을 요청하지 않습니다. SDK는 Google Mobile Ads Unity 플러그인 11.6.0(Android Google Mobile Ads SDK 25.5.0), Google UMP 4.0.0, Unity IAP 5.5.0입니다. 제3자 분석·크래시 보고 SDK는 없으며, 프로젝트에서 Unity Analytics, 크래시 보고, 성능 보고를 꺼 두었습니다.</li>
-              <li data-i18n="privacyPage.section8.squadronrush.retention">보관: 저장 데이터(스테이지 진행과 별, 코인, 엔드리스 최고 점수, 보유·장착 스킨, 구매 여부, 소리 설정)는 기기 안의 앱 저장 공간에 보관되며 앱을 삭제하면 함께 지워집니다. 이 앱은 Android 자동 백업을 끄지 않았으므로, 이용자의 기기 설정에 따라 저장 파일이 이용자 본인의 Google 계정 백업에 포함될 수 있습니다(Google이 관리하며 Purpleship으로 전송되지 않음). 문의 메일은 소비자 불만·분쟁 처리 기록으로 3년 보관한 뒤 파기합니다(「전자상거래 등에서의 소비자보호에 관한 법률 시행령」 제6조 제1항 제4호). 결제·주문 기록은 Google Play 또는 Apple이 보관합니다.</li>
-              <li data-i18n="privacyPage.section8.squadronrush.analytics">분석 도구: 2.1의 Google Analytics 등 사이트 분석은 홈페이지에 해당하며 Squadron Rush 앱에는 적용되지 않습니다. 앱에는 연결된 제3자 분석 서비스가 없으며 플레이 데이터를 전송하지 않습니다. Purpleship 통계 서버로 보내는 앱 사용 통계는 아래에서 설명합니다.</li>
-              <li data-i18n="privacyPage.section8.squadronrush.inAppLink">앱 안 안내: 앱 설정 화면에서 이 칸(https://purpleship.io/privacy/#squadronrush)으로 연결됩니다. 문의는 아래 9의 연락처(captain@purpleship.io)로 보낼 수 있습니다.</li>
-            </ul>
-            <div class="ios-notice" id="squadronrushUsageStats">
-              <h3 data-i18n="privacyPage.section8.squadronrush.stats.title">Squadron Rush 앱 사용 통계 (Android·iOS)</h3>
-              <p class="service-summary" data-i18n="privacyPage.section8.squadronrush.stats.dates">게시일: 2026년 12월 11일 · 이 통계 전송이 포함된 앱 버전부터 적용</p>
-              <p data-i18n="privacyPage.section8.squadronrush.stats.p1">Squadron Rush는 버전별 이용 현황을 파악하기 위해 앱을 실행한 날 하루 한 번, 앱이 처음 실행될 때 무작위로 만든 설치 식별자(기기·계정 정보에서 만들지 않은 값), 앱 버전, 운영체제와 플랫폼(Android/iOS), 데이터 형식 버전을 Purpleship 통계 서버로 전송합니다. 게임 진행 정보, 플레이 기록, 광고 식별자, 계정 정보는 전송하지 않습니다.</p>
-              <p data-i18n="privacyPage.section8.squadronrush.stats.p2">통계 서버는 접속 IP 주소를 저장하지 않으며, 접속 IP 주소로 판별한 국가 코드와 앱이 보내는 고정 식별 문자열로 분류한 기기 유형을 설치 식별자별 일별 기록과 함께 저장합니다. 통계 서버는 Cloudflare의 인프라에서 운영됩니다.</p>
-              <p data-i18n="privacyPage.section8.squadronrush.stats.p3">설치 식별자는 앱을 삭제하거나 앱 데이터를 지우면 기기에서 삭제되지만, 백업에서 기기를 복원하면 새 기기로 이어질 수 있습니다. 서버의 일별 기록은 통계 목적이 유지되는 동안 보관하며, 서비스 종료 등 목적이 달성되면 지체 없이 파기합니다.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="service-block open" id="muralmeow">
-          <div class="service-header">
-            <div>
-              <h3 data-i18n="privacyPage.section8.muralmeow.title">Mural Meow (벽화냥, 퍼즐 게임)</h3>
-              <p class="service-summary" data-i18n="privacyPage.section8.muralmeow.summary">화가 고양이가 벽화를 복원하는 세로 화면 퍼즐 게임입니다. 계정이나 로그인이 없으며, 게임 진행 정보는 기기에만 저장되고 Purpleship 서버로 전송되지 않습니다. 다만 아래에 적은 앱 사용 통계는 하루 한 번 Purpleship 통계 서버로 전송됩니다. 앱에는 Google AdMob 광고(전면·보상형)와 인앱 구매(Android는 Google Play 결제, iOS는 Apple App Store 인앱 구매)가 포함됩니다.</p>
-            </div>
-            <button type="button" class="toggle-service" data-i18n="privacyPage.section8.collapseDetails" aria-expanded="true" aria-controls="muralmeowDetails">접기</button>
-          </div>
-          <div class="service-details" id="muralmeowDetails">
-            <ul>
-              <li data-i18n="privacyPage.section8.muralmeow.ads">광고: Google Mobile Ads Unity 플러그인으로 Google AdMob 광고를 표시합니다. 배너 광고는 없습니다. 전면 광고는 레벨 11부터, 이용자가 클리어 화면을 탭해 다음 스테이지로 넘어가기 직전에 표시될 수 있으며 표시 빈도가 제한됩니다. 보상형 광고를 본 직후와 실패 화면에서는 전면 광고를 표시하지 않습니다. 보상형 광고는 이용자가 선택할 때만 재생되며, 실패 후 이어하기(쿠션이 가득 차서 실패한 경우 포함)와 부스터 충전에 쓰입니다. 광고 제거(remove_ads)를 구매하면 전면 광고가 표시되지 않으며, 보상형 광고는 계속 이용자가 선택할 때만 재생됩니다. 앱은 최대 광고 콘텐츠 등급을 G로 설정합니다. 앱은 아동을 대상으로 하지 않으며, 광고 요청에 아동 대상(TagForChildDirectedTreatment)이나 동의 연령 미만(TagForUnderAgeOfConsent) 표시를 하지 않습니다(두 값 모두 false). 앱은 모든 광고 요청에 ‘비맞춤형 광고’ 표시(npa=1)를 넣으므로 맞춤형 광고를 요청하지 않습니다. iOS에서는 앱이 Apple의 앱 추적 투명성(ATT) 허용 요청을 표시하지 않으므로 광고 식별자(IDFA)가 Google에 제공되지 않으며, Google 광고 SDK는 광고 기여 분석(어트리뷰션)에 Apple의 SKAdNetwork를 사용합니다.</li>
-              <li data-i18n="privacyPage.section8.muralmeow.iap">인앱 구매: 광고 제거(remove_ads)를 Unity IAP를 통해 판매하며, Android에서는 Google Play 결제(Play Billing), iOS에서는 Apple App Store 인앱 구매를 이용합니다. 이 상품은 비소모성 상품이며 복원할 수 있습니다. 결제수단 정보는 Google 또는 Apple이 직접 수집하며 회사는 받지 않습니다. 앱의 저장 파일에는 보유 여부(true/false)만 저장되며, 스토어에서 구매를 복원하면 이 값을 덮어씁니다. 결제·주문 기록은 Google Play 또는 Apple이 보관합니다.</li>
-              <li data-i18n="privacyPage.section8.muralmeow.transfer">국외 이전(광고): 이전받는 자는 Google LLC(미국, 개인정보 문의 https://support.google.com/policies/contact/general_privacy_form)입니다. Android에서 이전되는 항목은 광고 ID·앱 세트 ID 등 기기 식별자, 기기 정보, IP 주소(대략적 위치 추정에 쓰일 수 있음), 광고 상호작용 정보, 앱·광고 SDK 진단 정보입니다. 목적은 광고 제공, 분석(광고 성과 측정 포함), 부정 이용 방지이며, 앱을 이용하는 동안 광고를 요청할 때 네트워크로 전송됩니다. 보유 기간은 Google 정책을 따릅니다(https://policies.google.com/technologies/retention). 회사는 이 사항을 이 방침에 공개하는 방식으로 이전합니다(「개인정보 보호법」 제28조의8 제1항 제3호).</li>
-              <li data-i18n="privacyPage.section8.muralmeow.transferIos">국외 이전(광고, iOS): iOS에서도 이전받는 자, 목적, 전송 시점, 보유 기간, 이전 근거는 위와 같습니다. 이전 항목은 Android와 같은 종류의 정보(기기 정보, IP 주소, 광고 상호작용 정보, 앱·광고 SDK 진단 정보)이지만, 앱이 ATT 허용 요청을 표시하지 않으므로 광고 식별자(IDFA)는 제공되지 않습니다. 앱 또는 개발자 범위의 식별자가 쓰일 수 있습니다.</li>
-              <li data-i18n="privacyPage.section8.muralmeow.refuse">거부 방법과 효과: 앱은 모든 광고 요청을 비맞춤형 광고로 요청합니다. ① Android에서는 기기 설정에서 광고 ID를 재설정하거나 삭제하면 광고에 쓰이는 신호가 제한됩니다. 다만 IP 주소, 기기 정보, 진단 정보 등 일부 정보는 광고 요청 때 계속 전송되며, 게임은 그대로 이용할 수 있습니다. UMP 동의가 적용되는 지역에서는 동의를 거부하거나 설정 화면의 개인정보 옵션 버튼으로 선택을 바꿀 수 있습니다. ② 앱을 삭제하면 모든 전송이 멈춥니다. 광고 제거를 구매하면 전면 광고 요청이 멈춥니다(보상형 광고는 이용자가 선택한 경우에만).</li>
-              <li data-i18n="privacyPage.section8.muralmeow.consent">동의 관리: 앱은 Google User Messaging Platform(UMP)으로 동의 필요 여부를 확인하며, 동의가 필요한 지역(예: 유럽경제지역, 영국)에서만 동의 화면을 표시합니다. 광고는 UMP가 광고 요청을 허용한 뒤에만 요청합니다. UMP가 개인정보 옵션 진입점을 요구하는 경우 설정 화면에 이를 다시 여는 버튼이 표시됩니다. 광고 제거를 구매한 이용자에게는 동의 화면을 표시하지 않습니다.</li>
-              <li data-i18n="privacyPage.section8.muralmeow.sources">근거 문서: Google Mobile Ads SDK 데이터 공개(https://developers.google.com/admob/android/privacy/play-data-disclosure), 사이트 또는 앱에서 수집한 정보를 Google이 사용하는 방법(https://policies.google.com/technologies/partner-sites), Google Play 광고 ID 안내(https://support.google.com/googleplay/android-developer/answer/6048248). Google의 데이터 처리는 Google 개인정보처리방침(https://policies.google.com/privacy)을 따릅니다.</li>
-              <li data-i18n="privacyPage.section8.muralmeow.age">이용 대상: 일반 이용자를 대상으로 하며 아동을 대상으로 하지 않습니다(최대 광고 콘텐츠 등급 G). 만 14세 미만 아동의 개인정보를 알면서 수집하지 않으며, 처리된 사실을 알게 되면 회사가 보유한 정보(문의 메일 등)를 지체 없이 파기하고 기기와 Google에 남은 정보의 삭제 방법을 안내합니다.</li>
-              <li data-i18n="privacyPage.section8.muralmeow.permissions">권한과 SDK: Android에서는 인터넷(INTERNET), 네트워크 상태(ACCESS_NETWORK_STATE), 광고 ID(AD_ID), Google 광고 SDK가 선언한 Android 개인정보 보호 샌드박스 광고 권한(ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS), Google Play 결제(BILLING), 절전 해제 방지(WAKE_LOCK), 포그라운드 서비스(FOREGROUND_SERVICE)를 사용합니다. 위치·연락처·카메라·마이크·전화 권한은 없으며, iOS에서도 카메라·위치·마이크·추적 권한을 요청하지 않습니다. SDK: Google Mobile Ads(Unity 플러그인 11.6.0, Android SDK 25.5.0, iOS SDK 13.13.0), Google UMP(Android 4.0.0, iOS 3.1.0), Unity IAP 5.5.0(Google Play 결제 라이브러리 9.0.0).</li>
-              <li data-i18n="privacyPage.section8.muralmeow.retention">보관: 저장 데이터(스테이지 진행, 소리 설정, 언어 설정, 광고 제거 구매 여부)는 기기 안의 앱 저장 공간에 보관됩니다. Android에서는 진행 상황과 광고 제거 구매 여부가 Google 계정 백업으로 새 기기에 옮겨지거나, 앱을 다시 설치하면 복원될 수 있습니다. iOS에서는 iCloud 또는 컴퓨터 백업에 포함될 수 있습니다. 앱을 삭제하면 기기에서 지워지고, 백업본은 이용자의 Google·Apple 백업 설정에 따릅니다. 문의 메일은 소비자 불만·분쟁 처리 기록으로 3년 보관한 뒤 파기합니다(「전자상거래 등에서의 소비자보호에 관한 법률 시행령」 제6조 제1항 제4호). 결제·주문 기록은 Google Play 또는 Apple이 보관합니다.</li>
-              <li data-i18n="privacyPage.section8.muralmeow.analytics">분석 도구: 2.1의 Google Analytics 등 사이트 분석은 홈페이지에 해당하며 Mural Meow 앱에는 적용되지 않습니다. 앱에는 제3자 분석·크래시 보고 SDK가 없으며, 프로젝트에서 Unity Analytics, 크래시 보고, 성능 보고를 꺼 두었습니다. Purpleship 통계 서버로 보내는 앱 사용 통계는 아래에서 설명합니다.</li>
-              <li data-i18n="privacyPage.section8.muralmeow.inAppLink">앱 안 안내: 앱 설정 화면에서 이 칸(https://purpleship.io/privacy/#muralmeow)으로 연결됩니다. 고객 지원 안내는 https://purpleship.io/support/ 에서 볼 수 있으며, 문의는 아래 9의 연락처(captain@purpleship.io)로 보낼 수 있습니다.</li>
-            </ul>
-            <div class="ios-notice" id="muralmeowUsageStats">
-              <h3 data-i18n="privacyPage.section8.muralmeow.stats.title">Mural Meow 앱 사용 통계 (Android·iOS)</h3>
-              <p class="service-summary" data-i18n="privacyPage.section8.muralmeow.stats.dates">게시일: 2026년 12월 11일 · 이 통계 전송이 포함된 앱 버전부터 적용</p>
-              <p data-i18n="privacyPage.section8.muralmeow.stats.p1">Mural Meow는 버전별 이용 현황을 파악하기 위해 앱을 실행한 날 하루 한 번, 앱이 처음 실행될 때 무작위로 만든 설치 식별자(기기·계정 정보에서 만들지 않은 값), 앱 버전, 운영체제와 플랫폼(Android/iOS), 데이터 형식 버전을 Purpleship 통계 서버로 전송합니다. 게임 진행 정보, 플레이 기록, 광고 식별자, 계정 정보는 전송하지 않습니다.</p>
-              <p data-i18n="privacyPage.section8.muralmeow.stats.p2">통계 서버는 접속 IP 주소를 저장하지 않으며, 접속 IP 주소로 판별한 국가 코드와 앱이 보내는 고정 식별 문자열로 분류한 기기 유형을 설치 식별자별 일별 기록과 함께 저장합니다. 통계 서버는 Cloudflare의 인프라에서 운영됩니다.</p>
-              <p data-i18n="privacyPage.section8.muralmeow.stats.p3">설치 식별자는 앱을 삭제하거나 앱 데이터를 지우면 기기에서 삭제되지만, 백업에서 기기를 복원하면 새 기기로 이어질 수 있습니다. 서버의 일별 기록은 통계 목적이 유지되는 동안 보관하며, 서비스 종료 등 목적이 달성되면 지체 없이 파기합니다.</p>
-            </div>
-          </div>
+        <div class="exception-block" id="movit">
+          <h3 data-i18n="privacyPage.services.movitDetail.title">Movit 예외</h3>
+          <ul id="serviceMovitDetails">
+            <li data-i18n="privacyPage.services.movitDetail.location">위치 정보: Movit은 사용자가 이동 기록 기능을 켠 경우 앱이 닫혀 있거나 사용 중이 아닐 때도 정확한 위치 정보에 접근하고, 이를 기기 내에서 수집·사용하여 이동 경로와 탐험 기록을 생성합니다. 위치 정보는 사용자의 기기 내에만 저장되며, 회사 서버로 전송하거나 수집하지 않습니다. 위치(백그라운드 포함)·알림 권한은 이동 기록과 알림 제공에만 사용하며, 앱 메뉴에서 기록을 중단하거나 기기 설정에서 권한을 해제하면 수집이 중단됩니다.</li>
+            <li data-i18n="privacyPage.services.movitDetail.backup">선택형 Google Drive 백업: 사용자가 명시적으로 요청한 경우에만 이동 기록 백업 파일이 사용자 본인의 Google Drive 계정으로 전송됩니다. 앱은 Google Drive의 앱 전용 폴더(drive.appdata)와 앱이 만들거나 연 파일(drive.file)에만 접근하는 권한 범위를 요청하며, 백업 파일은 회사로 전송되지 않습니다.</li>
+            <li data-i18n="privacyPage.services.movitDetail.map">지도 표시 — MapTiler: Movit은 MapTiler의 서버에서 지도 타일을 받아 지도를 표시합니다. 이때 표시할 지도 영역의 타일 좌표와 확대 수준, 접속 IP 주소, 앱 식별 문자열이 MapTiler에 전달되며(4조), 지도 영역은 현재 위치와 일치할 수 있습니다. 앱은 저장된 이동 기록 파일을 MapTiler에 업로드하지 않습니다. 그 밖에 지도·위치 기능에 쓰이는 제3자 SDK에는 해당 제공사의 정책이 함께 적용됩니다.</li>
+            <li data-i18n="privacyPage.services.movitDetail.ads">광고: 배너 광고와, 이용자가 선택할 때만 재생되는 보상형 광고를 표시합니다(Android·iOS). Android 앱은 UMP 동의 화면을 표시하지 않으므로, 맞춤형 광고는 2.3의 거부 방법 ①(광고 ID 재설정·삭제)로 제한할 수 있습니다. iOS의 동의 관리는 아래 iOS 추가 고지를 따릅니다. 앱은 GPS 좌표나 저장된 이동 기록을 광고 요청에 직접 넣지 않습니다.</li>
+            <li id="movitIosNotice" data-i18n="privacyPage.services.movitDetail.ios">iOS 추가 고지: iOS에서는 ‘앱 사용 중’ 위치 권한을 요청하며, 기록 중에는 백그라운드 위치 업데이트와 시스템 위치 표시를 사용합니다. 광고는 Google AdMob 배너 광고와 선택형 보상형 광고이며, 앱이 처음 물을 때 추적을 허용하면 광고 식별자(IDFA)가 Google에 제공됩니다. ‘앱에 추적 금지 요청’을 선택하거나 iOS 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 Movit의 추적 허용을 끄면 IDFA가 제공되지 않습니다. UMP가 개인정보 옵션을 요구하는 경우 앱 메뉴에서 다시 열 수 있습니다.</li>
+          </ul>
         </div>
       </div>
 
-      <!-- Section 9 -->
+      <!-- 9. 개인정보 보호책임자 -->
       <div class="legal-section">
         <h2 data-i18n="privacyPage.section9.title">9. 개인정보 보호책임자</h2>
         <div class="contact-info">
@@ -420,27 +390,29 @@
         </div>
       </div>
 
-      <!-- Section 10 -->
+      <!-- 10. 변경 및 고지 -->
       <div class="legal-section">
         <h2 data-i18n="privacyPage.section10.title">10. 개인정보처리방침 변경 및 고지</h2>
         <p data-i18n="privacyPage.section10.p1">법령, 서비스 내용, 내부 정책 변경 시 개정 내용을 시행 7일 전에 웹사이트 공지 또는 서비스 내 고지로 안내합니다.</p>
         <p data-i18n="privacyPage.section10.p2">이 처리방침 시행 이후 이용자 권리에 중요한 변경(수집 항목 추가, 이용 목적 변경, 제3자 제공·국외 이전 추가 등)을 할 때에는 그 변경의 시행 30일 전에 안내합니다.</p>
+        <p data-i18n="privacyPage.section10.correction">제1항·제2항에도 불구하고 새로운 처리 항목·목적이나 제3자 제공·국외 이전을 추가하지 않고, 이미 이루어지고 있는 처리에 대한 설명을 보완·정정하거나 방침의 구성을 정리하는 개정은 게시일부터 시행하며, 그 내용을 개정 이력에 적습니다.</p>
       </div>
 
-      <!-- Revision history -->
+      <!-- 11. 개정 이력 -->
       <div class="legal-section">
         <h2 data-i18n="privacyPage.history.title">11. 개정 이력</h2>
         <ul>
           <li data-i18n="privacyPage.history.li1">2025년 2월 7일 시행: 공통 개인정보처리방침</li>
           <li data-i18n="privacyPage.history.li2">2026년 10월 14일 시행: Movit iOS 추가 고지(위치 기록, 지도 표시, 광고 및 동의 관리) 개정</li>
           <li data-i18n="privacyPage.history.li3">2026년 10월 15일 게시: Movit 앱 사용 통계(Android·iOS) 추가 고지</li>
-          <li data-i18n="privacyPage.history.li4">2026-10-26 / 10-29 게시: RoboEscape 칸 추가</li>
-          <li data-i18n="privacyPage.history.li5">2026년 11월 10일 시행: 현행 처리방침</li>
+          <li data-i18n="privacyPage.history.li4">2026년 10월 26일·29일 게시: RoboEscape 칸 추가</li>
+          <li data-i18n="privacyPage.history.li5">2026년 11월 10일 시행: 처리방침 개정</li>
           <li data-i18n="privacyPage.history.li6">2026년 11월 14일 게시: Squadron Rush 칸 추가</li>
           <li data-i18n="privacyPage.history.li7">2026년 11월 27일 게시: Mural Meow 칸 추가</li>
           <li data-i18n="privacyPage.history.li8">2026년 12월 11일 게시: Mural Meow, Squadron Rush, RoboEscape 앱 사용 통계 추가 고지</li>
           <li data-i18n="privacyPage.history.li9">2026년 12월 11일 게시: Stampit 앱 사용 통계 추가 고지</li>
           <li data-i18n="privacyPage.history.li10">2026년 12월 13일 게시: 웹사이트 이용 통계(purpleship.io) 고지 추가, 적용 범위 문단 갱신</li>
+          <li data-i18n="privacyPage.history.li11">2026년 12월 13일 시행: 공통 조항 중심 통합 개편. 서비스별 반복 고지를 2조 공통 조항과 8조 적용 현황 표로 정리하고, 이미 이루어지고 있던 처리에 대한 고지를 보완·정정함(새로운 수집 항목·이용 목적이나 국외 이전을 추가한 것이 아님): Stampit·Movit의 오류 보고(Firebase Crashlytics) 명시, 4조 국외 이전에 Cloudflare·Google Analytics·Firebase Crashlytics·MapTiler와 각 연락처 명시, 5조 위탁에 MapTiler 추가, Movit 광고·백업 설명 정정, 사용 통계 전송 항목 정정, 인앱 결제 처리 정보 보완</li>
         </ul>
       </div>
     </div>
@@ -450,6 +422,6 @@
     </div>
   </main>
 
-  <!-- WebGL 배경 · 내비게이션 · 언어 메뉴 · 상세 펼치기 · 링크화 · 번역 초기화: /scripts/common.js -->
+  <!-- WebGL 배경 · 내비게이션 · 언어 메뉴 · 링크화 · 번역 초기화: /scripts/common.js -->
 </body>
 </html>

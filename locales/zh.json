@@ -142,57 +142,88 @@
   "privacyPage": {
     "title": "Purpleship 隐私政策",
     "subtitle": "关于Purpleship服务个人信息收集、使用和管理的政策。",
-    "effectiveDate": "生效日期：2026年11月10日",
+    "effectiveDate": "生效日期：2026年12月13日（亦为发布及最后更新日期）",
     "backToHome": "← 返回首页",
     "section1": {
       "title": "1. 适用范围和基本原则",
-      "p1": "本政策说明共同适用于purpleship.io网站，以及Purpleship（以下简称“公司”）运营的Movit、Stampit、Qnote、RoboEscape、Squadron Rush和Mural Meow应用的个人信息处理标准。",
-      "p2": "公司仅收集提供服务所需的最少个人信息。各服务的特殊要求在\"服务特定通知\"部分另行说明。"
+      "scope": "本隐私政策共同适用于Purpleship（以下简称“公司”）提供的所有移动应用、游戏和网络服务，包括purpleship.io网站。当前涵盖的服务以及本政策对各服务的适用方式，见第8条的表格。",
+      "principle": "公司仅处理提供服务所需的最少信息。第2条至第7条适用于所有服务。各服务之间的差异（是否适用广告、应用内购买和使用统计，以及各服务的特殊例外）仅在第8条的表格和例外事项中说明。第8条未另行说明的内容，均适用通用条款。",
+      "children": "公司不会故意收集未满14周岁儿童的个人信息。如得知已处理此类信息，将立即销毁公司持有的信息（如咨询邮件），并告知如何删除设备上以及Google等提供方处留存的信息。如某项服务有特定的适用对象，将在第8条中说明。"
     },
     "section2": {
       "title": "2. 收集的信息和使用目的（通用）",
-      "intro": "公司仅收集服务提供和客户支持所需的最少信息。",
-      "li1": "网站使用时：访问记录、浏览器/操作系统信息、通过Google Analytics Cookie收集的服务使用记录，以及基于浏览器存储（localStorage）中随机标识符的Purpleship自有网站使用统计（见2.2）——用于统计和服务改进",
-      "li2": "客户咨询处理时：通过咨询渠道（电子邮件等）收到的姓名、电子邮件、咨询内容",
-      "li3": "技术日志：错误日志、设备信息（型号、操作系统版本等）用于稳定性分析",
-      "analytics": {
-        "title": "2.1 网站/应用分析工具",
-        "p1": "网站可能使用Google Analytics（使用Cookie）收集匿名化的使用统计数据。我们应用IP匿名化和假名化处理，不直接识别个人。此外，我们还运行Purpleship自有的网站使用统计，该统计不使用Cookie，而是使用浏览器存储（localStorage）中的随机标识符，详见下文2.2。应用使用统计在第8条各应用的栏目中说明。"
+      "lead": "公司处理的信息及其使用目的如下。各项仅适用于使用相应功能的服务；具体是哪些服务，见第8条的表格。"
+    },
+    "common": {
+      "local": {
+        "title": "2.1 设备本地存储和备份",
+        "p1": "公司的应用和游戏没有Purpleship账号、注册或登录。您输入的数据或应用生成的数据（例如会员卡和印章记录、笔记、移动记录、游戏进度和设置，以及购买确认信息）默认仅存储在您的设备上，不会发送到公司服务器。删除应用或清除应用数据时，这些数据会从设备中删除。由于公司并不持有这些数据，因此无法代为访问或删除。",
+        "p2": "如果您使用自行选择的备份（如Movit的Google Drive备份）或设备上开启的备份（Android的Google账号备份，或iOS上的iCloud或电脑备份），应用数据可能会保存在您自己的账号或您自己的电脑中。这些备份不会发送给公司；适用备份提供方（Google、Apple等）的隐私政策以及您的备份设置。删除应用后备份可能仍然存在，如有需要，请在相应服务的设置中自行删除。各应用的备份方式见第8条。",
+        "p3": "当应用请求位置、通知等设备权限时，该权限仅用于相应功能，您可以随时在设备设置中拒绝或撤回。位置信息的处理见第8条中的Movit例外事项。"
       },
-      "webStats": {
-        "title": "2.2 网站使用统计（purpleship.io）",
-        "dates": "发布日期：2026年12月13日 · 适用于 purpleship.io 的首页、Movit 和 Stampit 页面",
-        "p1": "为了解网站的访问情况，本公司在 purpleship.io 的首页、Movit 和 Stampit 页面使用自有统计脚本（pulse.js）。首次访问时，该脚本会生成一个随机标识符（UUID，并非根据设备或账户信息生成），并将其保存在浏览器的 localStorage（键名：purpleship:pulse:install_id）中，而不是 Cookie 中；为确保每天只发送一次，还会保存最近一次尝试发送的日期（UTC）。此后，按 UTC 日期每天最多一次，将该标识符、表示 Purpleship 网站的固定区分值、网站版本字符串、在浏览器中识别出的操作系统类型（android/ios/windows/macos/linux/other）、平台值（web）以及数据格式版本发送至 Purpleship 统计服务器（pulse-api.purpleshiphub.workers.dev，运行于 Cloudflare Workers 和 D1）。如果无法使用浏览器存储，则不会发送。",
-        "p2": "统计服务器不保存访问者的 IP 地址，而是将 Cloudflare 网络根据 IP 地址判定的国家/地区代码，以及根据请求的 User-Agent 标头推断出的浏览器类型、设备类型（手机/平板/桌面）和是否在应用内 WebView 中打开，作为每个标识符的每日记录进行保存；不保存 User-Agent 原文。自动化爬虫的请求不计入统计。不收集页面内容、访问过的 URL、姓名和电子邮件地址。",
-        "p3": "清除浏览器的网站数据（localStorage）后，标识符将从浏览器中删除；再次访问上述页面时会生成新的标识符。服务器上的每日记录在统计目的存续期间保存，在服务终止等目的实现后立即销毁。该统计与 2.1 所述的 Google Analytics 分开运行。"
+      "stats": {
+        "title": "2.2 应用使用统计（Purpleship Pulse）",
+        "p1": "为了解各版本的使用情况，发送使用统计的应用（见第8条的表格）会在应用被打开的当天，按UTC日期每天一次，将以下信息发送至Purpleship统计服务器（运行于Cloudflare Workers 和 D1）：表示应用的固定区分值、首次启动时随机生成的安装标识符（并非根据设备或账户信息生成，也未与您的姓名、联系方式或广告ID关联）、应用版本、操作系统类型、平台（Android/iOS）以及数据格式版本。非正式发布的测试版本还会一并发送构建环境区分值。应用中保存的数据（会员卡和印章记录、移动记录和GPS坐标、笔记、游戏进度和游玩记录等）、广告标识符以及账户信息不会被发送。",
+        "p2": "统计服务器不保存您的IP地址，而是将根据连接IP地址判定的国家/地区代码，以及根据应用发送的固定识别字符串归类的设备类型，作为每个安装标识符的每日记录进行保存。",
+        "p3": "删除应用或清除应用数据后，安装标识符会从设备中删除。但对于数据可能包含在设备备份中的应用（见第8条），从备份恢复的新设备上可能会延续该标识符。服务器上的每日记录在统计目的存续期间保存，在服务终止等目的实现后立即销毁。各应用的该统计自包含此发送功能的版本起适用。"
+      },
+      "ads": {
+        "title": "2.3 广告（Google AdMob 和 UMP）",
+        "p1": "显示广告的应用（见第8条的表格）通过Google LLC的Google Mobile Ads SDK（AdMob）显示广告，并通过Google User Messaging Platform（UMP）管理广告同意（不使用UMP的Movit Android应用除外，见第8条的Movit例外事项）。广告形式（横幅、插页式、激励式）因应用而异，列于第8条。激励广告仅在用户选择观看时播放；在销售移除广告商品的应用中，购买后将不再显示横幅广告和插页式广告。",
+        "p2": "请求广告时，以下信息会发送给Google：广告ID（Android）、应用集ID等应用或开发者范围的设备标识符；设备信息（可能包括移动网络类型和运营商信息）；IP地址（可能用于估算大致位置）；广告展示、视频观看和点按等广告互动信息；以及应用和广告SDK的错误、性能等诊断信息。在iOS上，仅当您在App Tracking Transparency（ATT）提示中允许跟踪时，才会额外提供广告标识符（IDFA）；不显示ATT提示的应用不会提供IDFA。处理目的为广告投放、广告效果的衡量和分析、防止欺诈，以及广告SDK的诊断和改进。各项目的处理取决于设备设置、同意状态以及Google的广告处理方式。公司不会将这些广告数据用于自身营销或推广其他应用。",
+        "p3": "应用通过UMP确认是否需要同意；在需要同意的地区（例如欧洲经济区或英国），会显示同意表单，并仅在UMP允许请求广告后才请求广告（Movit Android应用除外，见第8条的Movit例外事项）。当UMP要求提供隐私选项入口时，您可以在应用的设置画面或菜单中重新打开该入口来更改选择。已购买移除广告的用户可能不会看到同意表单。",
+        "refuse": "拒绝方法及影响：①在Android上，在设备设置中重置或删除广告ID，个性化广告将受到限制（删除后，应用将收到全为0的值代替广告ID）。②在iOS上，在ATT提示中选择“要求App不跟踪”，或在设置＞隐私与安全性＞跟踪中关闭该应用的跟踪许可，将不再提供IDFA。③在适用同意的地区，您可以拒绝同意，或在隐私选项中更改选择。即便如此，IP地址、设备信息、诊断信息等部分信息在请求广告时仍可能继续传输，应用仍可正常使用。④删除应用后，所有传输都将停止。",
+        "sources": "跨境传输见第4条。依据文件：Google Mobile Ads SDK数据披露（https://developers.google.com/admob/android/privacy/play-data-disclosure）；GMA Next-Gen SDK数据披露（https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure）；Google如何使用来自使用其服务的网站或应用的信息（https://policies.google.com/technologies/partner-sites）；Google Play广告ID说明（https://support.google.com/googleplay/android-developer/answer/6048248）。Google的数据处理遵循Google隐私权政策（https://policies.google.com/privacy）。"
+      },
+      "iap": {
+        "title": "2.4 应用内购买（Apple App Store 和 Google Play）",
+        "p1": "销售付费商品的应用（见第8条的表格）在iOS上使用Apple App Store应用内购买，在Android上使用Google Play结算。付款由Apple或Google处理，支付方式信息由其直接收集，公司不会获取银行卡号等支付方式信息。为确认购买、发放和恢复商品以及处理退款，公司会接收并处理商店提供的购买确认信息，例如订单号或交易ID、所购商品，以及购买日期、时间和状态。应用会将商品是否已拥有等购买状态保存在设备上（各应用保存的项目见第8条），从商店恢复购买时会重新确认这些信息。支付和订单记录由Apple或Google保存，退款请向您购买商品的商店申请，具体见退款政策（https://purpleship.io/refund/）。"
+      },
+      "web": {
+        "title": "2.5 网站使用统计（purpleship.io）",
+        "dates": "发布日期：2026年12月13日 · Google Analytics适用于整个网站；Pulse网站统计适用于首页、Movit和Stampit页面",
+        "ga": "网站使用Google Analytics 4（Google LLC；使用Cookie）收集访问记录、浏览器和操作系统信息以及页面浏览等服务使用情况，用于统计和服务改进。我们应用IP匿名化等假名化处理，不直接识别个人。您可以在浏览器设置中拒绝或删除Cookie，或使用Google Analytics停用浏览器插件（https://tools.google.com/dlpage/gaoptout）；无论哪种方式，您仍可正常使用网站。",
+        "pulse": "此外，首页、Movit和Stampit页面使用Purpleship自有的统计脚本（pulse.js）。首次访问时，该脚本会生成一个随机标识符（UUID，并非根据设备或账户信息生成，也未与您的姓名、联系方式或广告ID关联），并将其保存在浏览器的localStorage（键名：purpleship:pulse:install_id）中，而不是Cookie中；为确保每天只发送一次，还会保存最近一次尝试发送的日期（UTC）。此后，按UTC日期每天最多一次，将该标识符、表示网站的固定区分值、网站版本字符串、在浏览器中识别出的操作系统类型（android/ios/windows/macos/linux/other）、平台值（web）以及数据格式版本发送至Purpleship统计服务器（pulse-api.purpleshiphub.workers.dev）。如果无法使用浏览器存储，则不会发送。",
+        "server": "统计服务器的运营和记录的保存方式与2.2相同。对于网站统计，服务器将根据连接IP地址判定的国家/地区代码，以及根据请求的User-Agent标头推断出的浏览器类型、设备类型（手机/平板/桌面）和是否在应用内WebView中打开，作为每个标识符的每日记录进行保存；不保存IP地址，也不保存User-Agent原文。自动化爬虫的请求不计入统计，也不收集页面内容、访问过的URL、姓名和电子邮件地址。清除浏览器的网站数据（localStorage）后，标识符将被删除；再次访问时会生成新的标识符。"
+      },
+      "support": {
+        "title": "2.6 咨询和错误信息",
+        "inquiry": "客户咨询：通过电子邮件等咨询渠道收到的姓名、电子邮件地址和咨询内容（包括您随邮件发送的应用版本、设备信息或截图），用于答复咨询和处理纠纷。",
+        "techLog": "技术日志：错误日志、设备信息（型号、操作系统版本等）等用于稳定性分析的信息。使用崩溃报告工具的应用（见第8条）在应用崩溃或发生错误时，会将错误详情和时间、设备型号、操作系统版本、应用版本以及崩溃报告安装标识符发送给该工具的提供方。"
       }
     },
     "section3": {
       "title": "3. 个人信息的保留和使用期限",
       "li1": "仅按法律或内部政策要求的最短期限保留数据，之后立即销毁。",
-      "li2": "访问记录：根据通信隐私保护法保留3个月后自动销毁。",
-      "li3": "客户咨询记录：为争议准备保留3年后销毁。",
-      "li4": "账户和服务数据：目的达成或账户注销时立即删除。"
+      "li2": "法律规定须在一定期限内保存的信息，按该法律规定的期限保存，之后销毁。",
+      "inquiry": "客户咨询记录：作为消费者投诉或纠纷处理记录，在处理完毕后保存3年再销毁（「전자상거래 등에서의 소비자보호에 관한 법률 시행령」（电子商务等消费者保护法施行令）第6条第1款第4项）。",
+      "purchase": "购买确认和退款处理记录（2.4）：关于合同或订单撤回以及价款支付和商品供应的记录保存5年，关于消费者投诉或纠纷处理的记录保存3年，之后销毁（「전자상거래 등에서의 소비자보호에 관한 법률 시행령」（电子商务等消费者保护法施行令）第6条第1款第2项至第4项）。",
+      "device": "存储在设备上的服务数据：公司不持有；删除应用或清除应用数据时，将从设备中删除。备份遵循您的备份设置（2.1）。",
+      "stats": "使用统计记录（2.2和2.5）：在统计目的存续期间保存，在服务终止等目的实现后立即销毁。",
+      "external": "外部提供方保存的信息：广告数据由Google依据其保存政策（https://policies.google.com/technologies/retention）保存，崩溃报告依据Firebase的政策保存，支付和订单记录由Apple或Google依据各自政策保存。"
     },
     "section4": {
       "title": "4. 向第三方提供和国际传输",
       "p1": "原则上，公司不向第三方提供用户的个人信息。但在以下情况下可能例外提供：",
       "li1": "用户事先明确同意时",
       "li2": "有法律依据或执法机关合法要求时",
-      "p2": "Movit在iOS上使用的外部地图和广告服务，以及可选的Google Drive备份所进行的信息传输，在下方“Movit iOS补充说明”中另行说明。",
-      "p3": "通过RoboEscape应用的广告SDK向Google LLC（美国）进行的跨境传输，详见下方“RoboEscape”栏。",
-      "p4": "通过Movit应用（iOS和Android）的广告SDK向Google LLC（美国）进行的跨境传输，详见下方“Movit”栏。",
-      "p5": "通过Squadron Rush应用（iOS和Android）的广告SDK向Google LLC（美国）进行的跨境传输，详见下方“Squadron Rush”栏。",
-      "p6": "通过Mural Meow应用（iOS和Android）的广告SDK向Google LLC（美国）进行的跨境传输，详见下方“Mural Meow”栏。"
+      "transferIntro": "公司按下列方式将个人信息传输至境外进行处理和保存。因提供服务所必需（履行与您之间的合同）而委托的处理和保存，即Cloudflare、Firebase Crashlytics、Google Analytics、MapTiler以及通过Google AdMob投放广告，通过在本政策中公开传输详情的方式进行传输（「개인정보 보호법」（个人信息保护法）第28条之8第1款第3项）。向Google AdMob传输信息以投放个性化广告，在需要同意的地区（例如欧洲经济区和英国），仅在您于UMP同意表单中表示同意时进行；如您不同意，则仅请求非个性化广告（不使用UMP的Movit Android应用除外，见第8条的Movit例外事项）。在iOS上，仅当您在ATT提示中允许跟踪时，才会提供广告标识符（IDFA）。各应用的例外事项见第8条。数据在您使用服务期间通过网络传输。如不希望传输，可使用各项所列的拒绝方法；此时可能无法使用相应功能。",
+      "google": "Google LLC（美国，隐私咨询：https://support.google.com/policies/contact/general_privacy_form）——广告（2.3）：传输项目为2.3所列的广告请求数据（设备标识符、设备信息、IP地址、广告互动信息、诊断信息，以及iOS上在用户允许跟踪时的IDFA）；目的为广告投放、衡量和分析、防止欺诈，以及广告SDK的诊断和改进。在使用显示广告的应用期间请求广告时传输，保存期限遵循Google的政策（https://policies.google.com/technologies/retention）。拒绝方法及影响见2.3。",
+      "googleAnalytics": "Google LLC（美国，隐私咨询：https://support.google.com/policies/contact/general_privacy_form）——网站分析（2.5，Google Analytics 4）：传输项目为Google Analytics的Cookie标识符、页面浏览等使用情况、浏览器和操作系统信息，以及连接IP地址（已做假名化处理）；目的为网站使用统计和服务改进。在访问网站时传输，保存期限遵循Google Analytics的数据保存设置及Google的政策。拒绝方法见2.5。",
+      "firebase": "Google LLC（美国，隐私咨询：https://support.google.com/policies/contact/general_privacy_form）——应用崩溃报告（2.6，Firebase Crashlytics，适用于第8条中标明的应用）：传输项目为错误详情和时间、设备型号、操作系统版本、应用版本以及崩溃报告安装标识符；目的为分析应用错误并提高稳定性。在应用崩溃或发生错误后传输，保存期限遵循Firebase的政策（https://firebase.google.com/support/privacy）。删除应用后，传输即停止，但此后您将无法再使用该应用。",
+      "cloudflare": "Cloudflare, Inc.（美国，隐私咨询：privacyquestions@cloudflare.com；隐私政策：https://www.cloudflare.com/privacypolicy/）——使用统计服务器的运营（2.2和2.5，Cloudflare Workers 和 D1）：传输项目为2.2和2.5所列的统计数据（安装标识符或网站标识符、应用或网站的固定区分值、应用或网站版本、操作系统类型、平台、数据格式版本，以及测试版本的构建环境区分值）、服务器保存的国家/地区代码和设备类型（网站另包括浏览器类型以及是否在应用内WebView中打开），以及用于判定国家/地区代码的连接IP地址（不予保存）；目的为运营Purpleship应用和网站的使用统计服务器。在应用被打开或网站被访问的当天每天最多传输一次，并在靠近您的Cloudflare全球网络边缘节点处理，保存在位于亚太（APAC）地区的Cloudflare D1数据库中。在统计目的存续期间保存，在服务终止等目的实现后立即销毁。删除应用将停止该应用的使用统计，但此后您将无法再使用该应用。在网站上，在浏览器中阻止保存网站数据（localStorage）将停止网站统计，您仍可继续使用网站。",
+      "maptiler": "MapTiler AG（Zugerstrasse 22, 6314 Unterägeri，瑞士；隐私咨询：support@maptiler.com；隐私政策：https://www.maptiler.com/privacy-policy/）——Movit地图显示（第8条中的Movit例外事项）：传输项目为所显示地图区域的瓦片坐标和缩放级别（可能与您当前的位置对应）、您的IP地址以及应用识别字符串；目的为提供所请求的地图图像。在Movit显示地图时传输，保存期限遵循MapTiler的政策。如不希望此项传输，您需要删除Movit；此时将无法使用地图功能。",
+      "userBackup": "您自行选择的备份（如Movit的Google Drive备份）以及设备备份会发送到您自己的账号；公司不会接收或传输这些信息（2.1）。"
     },
     "section5": {
       "title": "5. 个人信息处理委托",
       "p1": "为维护服务质量，我们可能将工作委托给外部机构，并对承包商施加安全、再委托限制及管理/监督义务。",
       "li1": "服务使用分析：Google LLC（Google Analytics）",
-      "li2": "用户选择的备份/同步：Apple iCloud Drive、Google Drive等",
-      "li3": "广告投放、广告效果衡量与防止欺诈（RoboEscape、Movit、Squadron Rush）：Google LLC（Google AdMob）",
-      "li4": "广告投放、广告效果衡量与防止欺诈（Mural Meow）：Google LLC（Google AdMob）",
-      "li5": "网站及应用使用统计服务器的运营：Cloudflare, Inc.（Cloudflare Workers 和 D1）"
+      "ads": "广告投放、广告效果衡量与防止欺诈（显示广告的应用，见第8条）：Google LLC（Google AdMob）",
+      "crash": "应用崩溃报告（第8条中标明的应用）：Google LLC（Firebase Crashlytics）",
+      "li5": "网站及应用使用统计服务器的运营：Cloudflare, Inc.（Cloudflare Workers 和 D1）",
+      "maptiler": "Movit地图瓦片的提供：MapTiler AG（瑞士）",
+      "transferNote": "在境外进行的委托处理的详情，见第4条。"
     },
     "section6": {
       "title": "6. 用户权利及行使方式",
@@ -209,132 +240,69 @@
       "li3": "定期安全补丁和漏洞检查",
       "li4": "个人信息处理人员的培训和检查"
     },
-    "section8": {
-      "title": "8. 服务特定通知",
-      "intro": "以下提供各服务特定的个人信息处理详情。",
-      "toggleDetails": "查看详情",
-      "collapseDetails": "收起",
+    "services": {
+      "title": "8. 各服务的适用情况及例外事项",
+      "intro": "下表列出了第2条中的各通用事项分别适用于哪些服务，以及各服务的特殊例外事项。表格和例外事项中未说明的内容，均适用第2条至第7条的通用条款。新服务将添加到本表中。",
+      "caption": "各服务的适用情况",
+      "col": {
+        "service": "服务",
+        "platform": "平台",
+        "ads": "广告（AdMob/UMP，2.3）",
+        "iap": "应用内购买（2.4）",
+        "stats": "使用统计（Pulse，2.2）",
+        "notes": "存储的数据及例外事项"
+      },
+      "value": {
+        "none": "无",
+        "applied": "是",
+        "androidIos": "Android、iOS",
+        "android": "Android",
+        "mobile": "移动应用",
+        "web": "网页",
+        "stores": "App Store和Google Play",
+        "googlePlay": "Google Play"
+      },
       "stampit": {
-        "title": "Stampit（会员卡·次卡管理）",
-        "summary": "用于管理会员卡和优惠券使用次数的应用。数据默认存储在设备本地。",
-        "li1": "收集的信息：商店/会员卡名称、印章/访问记录、通知设置",
-        "li2": "存储位置：存储在用户设备本地，不传输到公司服务器。但下文所述的应用使用统计每天会发送一次到Purpleship统计服务器。",
-        "li3": "备份/同步：如用户选择，以文件形式备份到个人iCloud/Google Drive。",
-        "stats": {
-          "title": "Stampit应用使用统计（Android和iOS）",
-          "dates": "发布日期：2026年12月11日 · 自包含该统计发送功能的应用版本起适用",
-          "p1": "为了解各版本的使用情况，Stampit在应用被打开的当天每天发送一次（按UTC日期）：首次启动时随机生成的安装标识符（并非根据设备或账户信息生成）、应用版本、操作系统及其版本、平台（Android/iOS）以及数据格式版本，发送至Purpleship统计服务器。非正式发布的测试版本还会一并发送构建环境区分值。不会发送商店和会员卡名称、印章和访问记录、通知设置、广告标识符以及账户信息。",
-          "p2": "统计服务器不保存IP地址，而是将根据连接IP地址判定的国家/地区代码，以及根据应用发送的固定识别字符串归类的设备类型，与每个安装标识符的每日记录一并保存。统计服务器运行在Cloudflare的基础设施上。",
-          "p3": "删除应用或清除应用数据后，安装标识符会从设备中删除，但从备份恢复设备时，它可能会延续到新设备。服务器上的每日记录在统计目的存续期间保存，在服务终止等目的实现后立即销毁。"
-        }
+        "name": "Stampit（会员卡管理）",
+        "notes": "设备上：商店和会员卡名称、印章和访问记录、通知设置。备份：可能包含在您的设备备份中（Android的Google账号备份、iOS的iCloud备份等）。崩溃报告：Firebase Crashlytics（2.6）。"
       },
       "movit": {
-        "title": "Movit（移动记录）",
-        "summary": "管理移动记录和收藏夹。默认存储位置是用户设备。",
-        "li1": "访问、收集及使用目的：当用户启用移动记录功能时，即使应用已关闭或未在使用，Movit 也会访问并在设备上收集精确位置信息，用于生成移动路线和探索记录。",
-        "li2": "存储及服务器收集情况：位置信息仅存储在用户设备上。公司不会将位置数据传输到公司服务器，也不会在公司服务器上收集这些数据。",
-        "li3": "可选权限：位置（包括后台）和通知权限可用于记录移动路线和发送提醒；用户关闭这些权限后，位置数据收集即停止。",
-        "li4": "备份/同步：仅在用户明确请求时，才会将位置数据备份到用户的个人云端（例如 Google Drive）。",
-        "li5": "使用第三方地图/位置 SDK 提供地图或路线导航时，也适用相应提供商的隐私政策。",
-        "ios": {
-          "title": "Movit iOS补充说明",
-          "locationTitle": "位置记录和可选备份",
-          "locationP1": "在您允许位置访问后，Movit会将您的移动记录保存在设备上。在iOS上，应用会请求“使用App期间”的位置权限；记录期间会使用后台位置更新和系统位置指示。您可以在应用菜单中停止记录，或在iOS设置中撤回位置权限。移动记录不会上传到Purpleship服务器。如果您选择Google Drive备份，备份文件将发送到您自己的Google Drive账户。",
-          "mapTitle": "地图显示 — MapTiler",
-          "mapP1": "Movit使用从MapTiler服务器获取的地图瓦片来显示地图。为此，所显示地图区域的瓦片坐标和缩放级别、您的IP地址以及应用识别字符串会被发送给MapTiler，目的是提供所请求的地图图像。应用不会将您保存的移动记录文件上传到MapTiler。所显示的地图区域可能与您当前的位置对应。MapTiler的隐私政策请见 https://www.maptiler.com/privacy-policy/。",
-          "adsTitle": "广告和同意管理 — Google",
-          "adsP1": "Movit使用Google AdMob横幅广告、可选的激励广告以及Google User Messaging Platform（UMP）。广告请求会发送给Google。Google公布的广告SDK处理项目包括：IP地址及据此得出的大致位置、应用或开发者范围的设备标识符、广告展示、视频观看和互动信息，以及错误和性能信息。处理目的为第三方广告投放、衡量和分析，以及广告SDK的诊断和改进。各项目的处理取决于设备权限、同意状态以及Google的广告处理方式。应用不会将GPS坐标或保存的移动记录直接放入广告请求。",
-          "adsP2": "应用通过UMP更新同意信息，显示所需的表单，并仅在广告请求被允许的状态下请求广告。如果UMP要求提供隐私选项入口，您可以在应用菜单中重新打开该选项。Purpleship不会将这些广告数据用于自身营销或推广其他应用。Google的数据处理遵循Google隐私权政策（https://policies.google.com/privacy）。",
-          "transferTitle": "跨境传输 — Google（iOS）",
-          "transfer": "接收方为Google LLC（美国，隐私咨询：https://support.google.com/policies/contact/general_privacy_form）。传输项目为上述广告SDK处理项目（IP地址及据此得出的大致位置、应用或开发者范围的设备标识符、广告展示、视频观看及互动信息、错误和性能信息）；如用户“允许跟踪”，还包括广告标识符（IDFA）。目的为广告投放、衡量和分析，以及广告SDK的诊断和改进。在使用应用期间请求广告时通过网络传输。保存期限遵循Google的政策（https://policies.google.com/technologies/retention）。公司通过在本政策中公开上述事项的方式进行传输（「개인정보 보호법」（个人信息保护法）第28条之8第1款第3项）。",
-          "refuse": "拒绝方法及影响：①在应用首次询问时选择“要求App不跟踪”，或在iOS设置＞隐私与安全性＞跟踪中关闭Movit的跟踪许可，广告标识符（IDFA）将不会被提供，个性化广告将受到限制。但IP地址、诊断信息等部分信息在请求广告时仍会继续传输，应用仍可正常使用。②删除应用后，所有传输都将停止。"
-        },
-        "stats": {
-          "title": "Movit应用使用统计（Android和iOS）",
-          "p1": "为了解各版本的使用情况，Movit在应用被打开的当天每天发送一次：首次启动时随机生成的安装标识符（并非根据设备或账户信息生成）、应用版本、操作系统和平台（Android/iOS）以及数据格式版本，发送至Purpleship统计服务器。不会发送移动记录、GPS位置坐标、广告标识符以及账户信息。",
-          "p2": "统计服务器不保存IP地址，而是将根据连接IP地址判定的国家/地区代码，以及根据应用发送的固定识别字符串归类的设备类型，与每个安装标识符的每日记录一并保存。统计服务器运行在Cloudflare的基础设施上。",
-          "p3": "删除应用或清除应用数据后，安装标识符会从设备中删除。服务器上的每日记录在统计目的存续期间保存，在服务终止等目的实现后立即销毁。"
-        },
-        "android": {
-          "ads": "广告（Android）：Android应用包含Google Mobile Ads SDK（AdMob）和Google User Messaging Platform（UMP），并会显示广告。",
-          "transfer": "跨境传输（广告，Android）：接收方为Google LLC（美国，隐私咨询：https://support.google.com/policies/contact/general_privacy_form）。传输项目：广告ID、应用集ID等设备标识符，IP地址（可能用于估算大致位置），广告互动信息，应用及广告SDK的诊断信息。目的为广告投放、分析（包括广告效果衡量）和防止欺诈，在使用应用期间请求广告时通过网络传输。保存期限遵循Google的政策（https://policies.google.com/technologies/retention）。公司通过在本政策中公开上述事项的方式进行传输（「개인정보 보호법」（个人信息保护法）第28条之8第1款第3项）。依据文件：Google Mobile Ads SDK（Legacy）数据披露（https://developers.google.com/admob/android/privacy/play-data-disclosure）。",
-          "refuse": "拒绝方法及影响（Android）：①在设备设置中重置或删除广告ID，个性化广告将受到限制。但IP地址、诊断信息等部分信息在请求广告时仍会继续传输，应用仍可正常使用。②删除应用后，所有传输都将停止。"
-        }
+        "name": "Movit（移动记录）",
+        "ads": "是（横幅、激励式 · Android不使用UMP）",
+        "notes": "位置信息、可选的Google Drive备份、MapTiler地图和广告：见下方“Movit例外事项”。不使用Android自动备份。在iOS上，应用数据可能包含在iCloud或电脑备份中。崩溃报告：Firebase Crashlytics（2.6）。"
       },
       "qnote": {
-        "title": "Qnote（笔记/清单）",
-        "summary": "笔记/清单数据默认存储在设备本地。",
-        "li1": "收集的信息：用户创建的笔记、清单、标签、附件",
-        "li2": "存储位置：存储在设备本地，不传输到公司服务器。",
-        "li3": "备份/同步：如用户选择，保存到个人云或导出为文件。"
+        "name": "Qnote（笔记/清单）",
+        "notes": "设备上：笔记、清单、标签、附件等。备份：如您选择，保存到个人云或导出为文件。"
       },
       "roboescape": {
-        "title": "RoboEscape（潜行逃脱游戏）",
-        "summary": "一款机器人越狱潜行游戏。游戏进度和购买确认信息仅保存在设备上，不会发送到Purpleship服务器。但下文所述的应用使用统计每天会发送一次到Purpleship统计服务器。应用包含Google AdMob广告（插页式和激励式）及Google Play结算。",
-        "ads": "广告：从关卡通关画面进入下一关时可能显示插页式广告，激励广告仅在用户自愿观看时播放。购买“移除广告”或新手礼包后不再显示插页式广告。计划采用最高广告内容分级G。",
-        "iap": "应用内购买：通过Google Play结算（Play Billing）销售“移除广告”和新手礼包（移除广告＋专属配色）。支付方式信息由Google直接收集，公司不会获取。为确认购买，应用仅在设备上保存商品ID、发放时间和购买令牌的哈希值。",
-        "transfer": "跨境传输（广告）：接收方为Google LLC（美国，隐私咨询：https://support.google.com/policies/contact/general_privacy_form）。传输项目：广告ID、应用集ID等设备标识符及设备信息（包括移动网络类型和运营商信息）、IP地址（可能用于估算大致位置）、广告互动信息（应用启动、点按、观看广告）、应用及广告SDK的诊断信息。目的为广告投放、分析（包括广告效果衡量）和防止欺诈，在使用应用期间通过网络传输（TLS加密）。保存期限遵循Google的政策（https://policies.google.com/technologies/retention）。公司通过在本政策中公开上述事项的方式进行传输（「개인정보 보호법」（个人信息保护法）第28条之8第1款第3项）。",
-        "refuse": "拒绝方法及影响：有两种方法。①在设备设置中重置或删除广告ID，个性化广告将受到限制。但IP地址、设备信息、诊断信息等部分信息在请求广告时仍会继续传输。删除广告ID后，应用将收到全为0的值代替广告ID，游戏仍可正常使用。②删除应用后，所有传输都将停止。",
-        "consent": "同意管理：应用通过Google User Messaging Platform（UMP）确认是否需要同意，仅在需要同意的地区（如欧洲经济区）显示同意界面。若不同意，应用不会请求广告。",
-        "sources": "依据文件：Google GMA Next-Gen SDK数据披露（https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure）、Google如何使用来自使用其服务的网站或应用的信息（https://policies.google.com/technologies/partner-sites）、Google Play广告ID说明（https://support.google.com/googleplay/android-developer/answer/6048248）。Google的数据处理遵循Google隐私权政策（https://policies.google.com/privacy）。",
-        "age": "适用对象：本应用面向16周岁及以上用户，不以儿童为对象。公司不会故意收集未满14周岁儿童的个人信息；如得知已处理此类信息，将立即销毁公司持有的信息（如咨询邮件），并告知如何删除设备上和Google处留存的信息。",
-        "permissions": "权限与SDK：使用互联网、网络状态、广告ID（AD_ID）、基本电话状态（READ_BASIC_PHONE_STATE）、Google Play结算（BILLING）、防止休眠（WAKE_LOCK）、前台服务以及应用内部用的接收器保护权限。READ_BASIC_PHONE_STATE是Google广告SDK声明的普通（非危险）权限。Google广告SDK可能为投放广告读取移动网络类型和运营商信息，应用和SDK不会读取电话号码或通话内容、通话状态。此类信息属于上述跨境传输项目中的“设备信息”。无位置、通讯录、相机、麦克风权限。SDK为Google Mobile Ads（GMA Next-Gen）1.4.0、Google UMP 4.0.0、Google Play Billing 9.1.0，没有第三方分析或崩溃报告SDK。",
-        "retention": "保存：游戏进度、设置和购买确认信息仅保存在设备上，删除应用时一并删除（已关闭Android自动备份）。咨询邮件作为消费者投诉或纠纷处理记录保存3年后销毁（「전자상거래 등에서의 소비자보호에 관한 법률 시행령」（电子商务等消费者保护法施行令）第6条第1款第4项）。支付和订单记录由Google Play保存。",
-        "analytics": "分析工具：2.1中Google Analytics等网站分析适用于网站，不适用于RoboEscape应用。应用的游戏记录仅保留在设备上，不会传输。发送到Purpleship统计服务器的应用使用统计见下文说明。",
-        "inAppLink": "应用内说明：计划在应用设置界面添加本政策的链接。",
-        "stats": {
-          "title": "RoboEscape应用使用统计（Android）",
-          "dates": "发布日期：2026年12月11日 · 自包含该统计发送功能的应用版本起适用",
-          "p1": "为了解各版本的使用情况，RoboEscape在应用被打开的当天每天发送一次：首次启动时随机生成的安装标识符（并非根据设备或账户信息生成）、应用版本、操作系统和平台（Android）以及数据格式版本，发送至Purpleship统计服务器。不会发送游戏进度、游玩记录、广告标识符以及账户信息。",
-          "p2": "统计服务器不保存IP地址，而是将根据连接IP地址判定的国家/地区代码，以及根据应用发送的固定识别字符串归类的设备类型，与每个安装标识符的每日记录一并保存。统计服务器运行在Cloudflare的基础设施上。",
-          "p3": "删除应用或清除应用数据后，安装标识符会从设备中删除，但从备份恢复设备时，它可能会延续到新设备。服务器上的每日记录在统计目的存续期间保存，在服务终止等目的实现后立即销毁。"
-        }
+        "name": "RoboEscape（潜行逃脱游戏）",
+        "ads": "是（插页式、激励式）",
+        "notes": "适用于16周岁及以上用户。设备上：游戏进度、设置和购买确认信息（商品ID、发放时间以及购买令牌的SHA-256哈希值）。不使用Android自动备份，因此数据会随应用一并删除。通过广告SDK声明的基本电话状态权限（READ_BASIC_PHONE_STATE），可能读取移动网络类型和运营商信息（不会读取电话号码和通话内容）。"
       },
       "squadronrush": {
-        "title": "Squadron Rush（射击游戏）",
-        "summary": "一款纵向卷轴射击游戏。没有账号，也无需登录。游戏进度仅保存在设备上，不会发送到Purpleship服务器。但下文所述的应用使用统计每天会发送一次到Purpleship统计服务器。应用包含Google AdMob广告（横幅、插页式和激励式）及应用内购买（Android上为Google Play结算，iOS上为Apple App Store应用内购买）。",
-        "ads": "广告：应用通过Google Mobile Ads Unity插件显示Google AdMob广告。横幅广告显示在菜单、关卡选择、商店和结算画面，游戏进行中以及暂停、设置画面不显示。离开关卡结算画面时可能显示插页式广告，激励广告仅在用户选择时播放（失败后复活、金币奖励翻倍）。购买“移除广告”（remove_ads）或新手礼包（starter_pack）后不再显示横幅广告和插页式广告，激励广告仍由用户自愿选择。应用将最高广告内容分级设置为G。应用不会在广告请求中另行添加“非个性化广告”标记；广告是否个性化取决于您的UMP同意选择、设备的广告ID设置以及Google的政策。在iOS上，应用不显示Apple的App Tracking Transparency（ATT）授权提示，因此不会向Google提供广告标识符（IDFA）；Google广告SDK使用Apple的SKAdNetwork进行广告归因。",
-        "iap": "应用内购买：通过Unity IAP销售“移除广告”（remove_ads）和新手礼包（starter_pack，移除广告＋两款初始皮肤），Android上使用Google Play结算（Play Billing），iOS上使用Apple App Store应用内购买。两者均为非消耗型商品，可以恢复购买。支付方式信息由Google或Apple直接收集，公司不会获取。应用的存档文件仅保存是否拥有各商品（true/false），在商店恢复购买时会覆盖这些值。支付和订单记录由Google Play或Apple保存。",
-        "transfer": "跨境传输（广告）：接收方为Google LLC（美国，隐私咨询：https://support.google.com/policies/contact/general_privacy_form）。Android上的传输项目：广告ID、应用集ID等设备标识符、设备信息、IP地址（可能用于估算大致位置）、广告互动信息、应用及广告SDK的诊断信息。目的为广告投放、分析（包括广告效果衡量）和防止欺诈，在使用应用期间请求广告时通过网络传输。保存期限遵循Google的政策（https://policies.google.com/technologies/retention）。公司通过在本政策中公开上述事项的方式进行传输（「개인정보 보호법」（个人信息保护法）第28条之8第1款第3项）。",
-        "transferIos": "跨境传输（广告，iOS）：在iOS上，接收方、目的、传输时间、保存期限和传输依据与上述相同。传输项目与Android为同类信息（设备信息、IP地址、广告互动信息、应用及广告SDK的诊断信息），但由于应用不显示ATT授权提示，不会提供广告标识符（IDFA）；可能使用应用范围或开发者范围的标识符。",
-        "refuse": "拒绝方法及影响：①在Android上，在设备设置中重置或删除广告ID，个性化广告将受到限制。但IP地址、设备信息、诊断信息等部分信息在请求广告时仍会继续传输，游戏仍可正常使用。在适用UMP同意的地区，您可以拒绝同意，或通过设置画面中的隐私选项按钮更改选择。②删除应用后，所有传输都将停止。购买移除广告后，将停止请求横幅广告和插页式广告（激励广告仅在用户选择时）。",
-        "consent": "同意管理：应用通过Google User Messaging Platform（UMP）确认是否需要同意，仅在需要同意的地区（如欧洲经济区、英国）显示同意界面。只有在UMP允许请求广告后，应用才会请求广告。当UMP要求提供隐私选项入口时，设置画面会显示重新打开该选项的按钮。已购买移除广告的用户不会看到同意界面。",
-        "sources": "依据文件：Google Mobile Ads SDK数据披露（https://developers.google.com/admob/android/privacy/play-data-disclosure）、Google如何使用来自使用其服务的网站或应用的信息（https://policies.google.com/technologies/partner-sites）、Google Play广告ID说明（https://support.google.com/googleplay/android-developer/answer/6048248）。Google的数据处理遵循Google隐私权政策（https://policies.google.com/privacy）。",
-        "age": "适用对象：本游戏面向一般用户，不以儿童为对象（最高广告内容分级为G）。公司不会故意收集未满14周岁儿童的个人信息；如得知已处理此类信息，将立即销毁公司持有的信息（如咨询邮件），并告知如何删除设备上和Google处留存的信息。",
-        "permissions": "权限与SDK：在Android上使用互联网（INTERNET）、网络状态（ACCESS_NETWORK_STATE）、广告ID（AD_ID）、Google广告SDK声明的Android隐私沙盒广告权限（ACCESS_ADSERVICES_AD_ID、ACCESS_ADSERVICES_ATTRIBUTION、ACCESS_ADSERVICES_TOPICS）、Google Play结算（BILLING）、防止休眠（WAKE_LOCK）、前台服务（FOREGROUND_SERVICE）以及应用内部用的接收器保护权限。无位置、通讯录、相机、麦克风、电话权限；在iOS上也不请求相机、位置、麦克风或跟踪权限。SDK为Google Mobile Ads Unity插件11.6.0（Android版Google Mobile Ads SDK 25.5.0）、Google UMP 4.0.0、Unity IAP 5.5.0。没有第三方分析或崩溃报告SDK，项目中已关闭Unity Analytics、崩溃报告和性能报告。",
-        "retention": "保存：存档数据（关卡进度和星星、金币、无尽模式最高分、已拥有和已装备的皮肤、购买标记、声音设置）保存在设备上的应用存储空间中，删除应用时一并删除。本应用未关闭Android自动备份，因此根据您的设备设置，存档文件可能包含在您本人的Google账号备份中（由Google管理，不会发送给Purpleship）。咨询邮件作为消费者投诉或纠纷处理记录保存3年后销毁（「전자상거래 등에서의 소비자보호에 관한 법률 시행령」（电子商务等消费者保护法施行令）第6条第1款第4项）。支付和订单记录由Google Play或Apple保存。",
-        "analytics": "分析工具：2.1中Google Analytics等网站分析适用于网站，不适用于Squadron Rush应用。应用未接入任何第三方分析服务，不会传输游戏数据。发送到Purpleship统计服务器的应用使用统计见下文说明。",
-        "inAppLink": "应用内说明：应用的设置画面链接到本栏（https://purpleship.io/privacy/#squadronrush）。如需咨询，可联系下方第9条中的联系方式（captain@purpleship.io）。",
-        "stats": {
-          "title": "Squadron Rush应用使用统计（Android和iOS）",
-          "dates": "发布日期：2026年12月11日 · 自包含该统计发送功能的应用版本起适用",
-          "p1": "为了解各版本的使用情况，Squadron Rush在应用被打开的当天每天发送一次：首次启动时随机生成的安装标识符（并非根据设备或账户信息生成）、应用版本、操作系统和平台（Android/iOS）以及数据格式版本，发送至Purpleship统计服务器。不会发送游戏进度、游玩记录、广告标识符以及账户信息。",
-          "p2": "统计服务器不保存IP地址，而是将根据连接IP地址判定的国家/地区代码，以及根据应用发送的固定识别字符串归类的设备类型，与每个安装标识符的每日记录一并保存。统计服务器运行在Cloudflare的基础设施上。",
-          "p3": "删除应用或清除应用数据后，安装标识符会从设备中删除，但从备份恢复设备时，它可能会延续到新设备。服务器上的每日记录在统计目的存续期间保存，在服务终止等目的实现后立即销毁。"
-        }
+        "name": "Squadron Rush（射击游戏）",
+        "ads": "是（横幅、插页式、激励式）",
+        "notes": "面向一般用户（不以儿童为对象）。设备上：关卡进度和星星、金币、最高分、皮肤、购买标记、声音设置。可能包含在您的Android Google账号备份中。在iOS上，应用不显示ATT提示，因此不会提供IDFA。"
       },
       "muralmeow": {
-        "title": "Mural Meow（益智游戏）",
-        "summary": "一款画家猫咪修复壁画的竖屏益智游戏。没有账号，也无需登录。游戏进度仅保存在设备上，不会发送到Purpleship服务器。但下文所述的应用使用统计每天会发送一次到Purpleship统计服务器。应用包含Google AdMob广告（插页式和激励式）及应用内购买（Android上为Google Play结算，iOS上为Apple App Store应用内购买）。",
-        "ads": "广告：应用通过Google Mobile Ads Unity插件显示Google AdMob广告。没有横幅广告。从第11关起，在用户点按通关画面进入下一关之前可能显示插页式广告，且显示频率设有上限。刚观看激励广告之后以及在失败画面不会显示插页式广告。激励广告仅在用户选择时播放，用于失败后继续游戏（包括因靠垫已满而失败的情况）和补充道具。购买“移除广告”（remove_ads）后不再显示插页式广告，激励广告仍由用户自愿选择。应用将最高广告内容分级设置为G。应用不以儿童为对象，不会在广告请求中添加面向儿童（TagForChildDirectedTreatment）或未达同意年龄（TagForUnderAgeOfConsent）的标记（两者均为false）。应用在所有广告请求中添加“非个性化广告”标记（npa=1），因此不请求个性化广告。在iOS上，应用不显示Apple的App Tracking Transparency（ATT）授权提示，因此不会向Google提供广告标识符（IDFA）；Google广告SDK使用Apple的SKAdNetwork进行广告归因。",
-        "iap": "应用内购买：通过Unity IAP销售“移除广告”（remove_ads），Android上使用Google Play结算（Play Billing），iOS上使用Apple App Store应用内购买。该商品为非消耗型商品，可以恢复购买。支付方式信息由Google或Apple直接收集，公司不会获取。应用的存档文件仅保存是否拥有该商品（true/false），在商店恢复购买时会覆盖该值。支付和订单记录由Google Play或Apple保存。",
-        "transfer": "跨境传输（广告）：接收方为Google LLC（美国，隐私咨询：https://support.google.com/policies/contact/general_privacy_form）。Android上的传输项目：广告ID、应用集ID等设备标识符、设备信息、IP地址（可能用于估算大致位置）、广告互动信息、应用及广告SDK的诊断信息。目的为广告投放、分析（包括广告效果衡量）和防止欺诈，在使用应用期间请求广告时通过网络传输。保存期限遵循Google的政策（https://policies.google.com/technologies/retention）。公司通过在本政策中公开上述事项的方式进行传输（「개인정보 보호법」（个人信息保护法）第28条之8第1款第3项）。",
-        "transferIos": "跨境传输（广告，iOS）：在iOS上，接收方、目的、传输时间、保存期限和传输依据与上述相同。传输项目与Android为同类信息（设备信息、IP地址、广告互动信息、应用及广告SDK的诊断信息），但由于应用不显示ATT授权提示，不会提供广告标识符（IDFA）；可能使用应用范围或开发者范围的标识符。",
-        "refuse": "拒绝方法及影响：应用的所有广告请求均以非个性化广告方式请求。①在Android上，在设备设置中重置或删除广告ID，可用于广告的信号将受到限制。但IP地址、设备信息、诊断信息等部分信息在请求广告时仍会继续传输，游戏仍可正常使用。在适用UMP同意的地区，您可以拒绝同意，或通过设置画面中的隐私选项按钮更改选择。②删除应用后，所有传输都将停止。购买移除广告后，将停止请求插页式广告（激励广告仅在用户选择时）。",
-        "consent": "同意管理：应用通过Google User Messaging Platform（UMP）确认是否需要同意，仅在需要同意的地区（如欧洲经济区、英国）显示同意界面。只有在UMP允许请求广告后，应用才会请求广告。当UMP要求提供隐私选项入口时，设置画面会显示重新打开该选项的按钮。已购买移除广告的用户不会看到同意界面。",
-        "sources": "依据文件：Google Mobile Ads SDK数据披露（https://developers.google.com/admob/android/privacy/play-data-disclosure）、Google如何使用来自使用其服务的网站或应用的信息（https://policies.google.com/technologies/partner-sites）、Google Play广告ID说明（https://support.google.com/googleplay/android-developer/answer/6048248）。Google的数据处理遵循Google隐私权政策（https://policies.google.com/privacy）。",
-        "age": "适用对象：本游戏面向一般用户，不以儿童为对象（最高广告内容分级为G）。公司不会故意收集未满14周岁儿童的个人信息；如得知已处理此类信息，将立即销毁公司持有的信息（如咨询邮件），并告知如何删除设备上和Google处留存的信息。",
-        "permissions": "权限与SDK：在Android上使用互联网（INTERNET）、网络状态（ACCESS_NETWORK_STATE）、广告ID（AD_ID）、Google广告SDK声明的Android隐私沙盒广告权限（ACCESS_ADSERVICES_AD_ID、ACCESS_ADSERVICES_ATTRIBUTION、ACCESS_ADSERVICES_TOPICS）、Google Play结算（BILLING）、防止休眠（WAKE_LOCK）和前台服务（FOREGROUND_SERVICE）。无位置、通讯录、相机、麦克风、电话权限；在iOS上也不请求相机、位置、麦克风或跟踪权限。SDK为Google Mobile Ads（Unity插件11.6.0，Android版SDK 25.5.0，iOS版SDK 13.13.0）、Google UMP（Android版4.0.0，iOS版3.1.0）、Unity IAP 5.5.0（Google Play Billing 9.0.0）。",
-        "retention": "保存：存档数据（关卡进度、声音设置、语言设置、移除广告的购买标记）保存在设备上的应用存储空间中。在Android上，关卡进度和移除广告的购买状态可能包含在您的Google账号备份中并转移到新设备（或在重新安装应用时恢复）。在iOS上，这些数据可能包含在您的iCloud或电脑备份中。删除应用后，数据会从设备上删除；备份遵循您的Google或Apple备份设置。咨询邮件作为消费者投诉或纠纷处理记录保存3年后销毁（「전자상거래 등에서의 소비자보호에 관한 법률 시행령」（电子商务等消费者保护法施行令）第6条第1款第4项）。支付和订单记录由Google Play或Apple保存。",
-        "analytics": "分析工具：2.1中Google Analytics等网站分析适用于网站，不适用于Mural Meow应用。应用中没有第三方分析或崩溃报告SDK，项目中已关闭Unity Analytics、崩溃报告和性能报告。发送到Purpleship统计服务器的应用使用统计见下文说明。",
-        "inAppLink": "应用内说明：应用的设置画面链接到本栏（https://purpleship.io/privacy/#muralmeow）。客户支持信息可在 https://purpleship.io/support/ 查看；如需咨询，可联系下方第9条中的联系方式（captain@purpleship.io）。",
-        "stats": {
-          "title": "Mural Meow应用使用统计（Android和iOS）",
-          "dates": "发布日期：2026年12月11日 · 自包含该统计发送功能的应用版本起适用",
-          "p1": "为了解各版本的使用情况，Mural Meow在应用被打开的当天每天发送一次：首次启动时随机生成的安装标识符（并非根据设备或账户信息生成）、应用版本、操作系统和平台（Android/iOS）以及数据格式版本，发送至Purpleship统计服务器。不会发送游戏进度、游玩记录、广告标识符以及账户信息。",
-          "p2": "统计服务器不保存IP地址，而是将根据连接IP地址判定的国家/地区代码，以及根据应用发送的固定识别字符串归类的设备类型，与每个安装标识符的每日记录一并保存。统计服务器运行在Cloudflare的基础设施上。",
-          "p3": "删除应用或清除应用数据后，安装标识符会从设备中删除，但从备份恢复设备时，它可能会延续到新设备。服务器上的每日记录在统计目的存续期间保存，在服务终止等目的实现后立即销毁。"
-        }
+        "name": "Mural Meow（益智游戏）",
+        "ads": "是（插页式、激励式；仅限非个性化）",
+        "notes": "面向一般用户（不以儿童为对象）。所有广告请求均以非个性化方式发送（npa=1）。设备上：关卡进度、声音和语言设置、移除广告的购买状态。可能包含在您的Android Google账号备份或iOS的iCloud或电脑备份中。在iOS上，应用不显示ATT提示，因此不会提供IDFA。"
+      },
+      "web": {
+        "name": "purpleship.io 网站",
+        "stats": "网站统计（2.5）",
+        "notes": "Google Analytics 4（Cookie）和Pulse网站统计（localStorage）：见2.5。"
+      },
+      "others": "对于Stampit、Qnote、RoboEscape、Squadron Rush和Mural Meow，除表格中说明的内容外，仅适用第2条至第7条的通用条款。",
+      "movitDetail": {
+        "title": "Movit例外事项",
+        "location": "位置信息：当您启用移动记录功能时，即使应用已关闭或未在使用，Movit也会访问精确位置信息，并在您的设备上收集和使用，用于生成移动路线和探索记录。位置信息仅存储在您的设备上，不会发送到公司服务器，也不会在公司服务器上收集。位置（包括后台）和通知权限仅用于记录移动路线和发送通知；当您在应用菜单中停止记录，或在设备设置中撤回权限后，收集即停止。",
+        "backup": "可选的Google Drive备份：仅在您明确请求时，才会将您的移动记录备份文件发送到您自己的Google Drive账号。应用仅请求Google Drive应用专用文件夹（drive.appdata）以及应用创建或打开的文件（drive.file）的权限范围；备份文件不会发送给公司。",
+        "map": "地图显示——MapTiler：Movit使用从MapTiler服务器获取的地图瓦片来显示地图。为此，所显示地图区域的瓦片坐标和缩放级别、您的IP地址以及应用识别字符串会被发送给MapTiler（第4条）；所显示的地图区域可能与您当前的位置对应。应用不会将您保存的移动记录文件上传到MapTiler。用于地图或位置功能的其他第三方SDK，也适用其提供方的政策。",
+        "ads": "广告：Movit显示横幅广告，以及仅在您选择观看时才播放的激励广告（Android和iOS）。Android应用不显示UMP同意表单，因此您可以通过2.3中的拒绝方法①（重置或删除广告ID）限制个性化广告。iOS上的同意管理遵循下方的iOS补充说明。应用不会将GPS坐标或保存的移动记录直接放入广告请求。",
+        "ios": "iOS补充说明：在iOS上，应用会请求“使用App期间”的位置权限；记录期间会使用后台位置更新和系统位置指示。广告为Google AdMob横幅广告和可选的激励广告。如果您在应用首次询问时允许跟踪，广告标识符（IDFA）将提供给Google；选择“要求App不跟踪”，或在iOS设置＞隐私与安全性＞跟踪中关闭Movit的跟踪许可，将不再提供IDFA。如果UMP要求提供隐私选项，您可以在应用菜单中重新打开。"
       }
     },
     "section9": {
@@ -350,20 +318,22 @@
     "section10": {
       "title": "10. 隐私政策变更和通知",
       "p1": "当法律、服务内容或内部政策发生变更时，我们将在实施前7天通过网站通知或服务内通知告知变更内容。",
-      "p2": "本政策生效后，如进行对用户权利有重要影响的变更（如新增收集项目、变更使用目的、新增向第三方提供或跨境传输等），将在该变更生效前30天告知。"
+      "p2": "本政策生效后，如进行对用户权利有重要影响的变更（如新增收集项目、变更使用目的、新增向第三方提供或跨境传输等），将在该变更生效前30天告知。",
+      "correction": "尽管有前两款规定，如修订不新增任何处理项目或目的，也不新增向第三方提供或跨境传输，而仅是补充或更正已在进行的处理的说明，或对本政策进行整理，则自发布之日起生效，其内容将记载于修订记录。"
     },
     "history": {
       "title": "11. 修订记录",
       "li1": "2025年2月7日生效：通用隐私政策",
       "li2": "2026年10月14日生效：修订Movit iOS补充说明（位置记录、地图显示、广告及同意管理）",
       "li3": "2026年10月15日发布：Movit应用使用统计（Android·iOS）补充说明",
-      "li4": "2026-10-26 / 10-29 发布：新增RoboEscape栏",
-      "li5": "2026年11月10日生效：现行政策",
+      "li4": "2026年10月26日和29日发布：新增RoboEscape栏",
+      "li5": "2026年11月10日生效：政策修订",
       "li6": "2026年11月14日发布：新增Squadron Rush栏",
       "li7": "2026年11月27日发布：新增Mural Meow栏",
       "li8": "2026年12月11日发布：Mural Meow、Squadron Rush、RoboEscape应用使用统计补充说明",
       "li9": "2026年12月11日发布：Stampit应用使用统计补充说明",
-      "li10": "2026年12月13日发布：新增网站使用统计（purpleship.io）说明，并更新适用范围段落"
+      "li10": "2026年12月13日发布：新增网站使用统计（purpleship.io）说明，并更新适用范围段落",
+      "li11": "2026年12月13日生效：整合修订。将各服务单独的说明整理为第2条的通用条款和第8条的表格，并补充、更正了对已在进行的处理的披露（未新增任何收集项目、目的或跨境传输）：标明Stampit和Movit的崩溃报告（Firebase Crashlytics）；在第4条中将Cloudflare、Google Analytics、Firebase Crashlytics和MapTiler连同其联系方式列为跨境传输；在第5条的受托方中新增MapTiler；更正Movit的广告和备份说明；更正使用统计项目；补充应用内购买处理信息"
     }
   },
   "termsPage": {
@@ -408,43 +378,43 @@
   },
   "refundPage": {
     "title": "Purpleship 退款政策",
-    "subtitle": "本政策说明付费产品及虚拟货币（如 Purple）的退款/撤销规则。",
-    "effectiveDate": "生效日期：2026年1月10日",
+    "subtitle": "Purpleship应用中付费商品（应用内购买）的退款规则及退款申请方法。",
+    "effectiveDate": "生效日期：2026年12月13日（亦为最后更新日期）",
     "backToHome": "← 返回首页",
     "section1": {
       "title": "1. 适用范围及各购买渠道的退款",
-      "p1": "本政策说明 Purpleship 提供的付费产品（应用内购买和网页购买）的退款规则。付款和退款将根据您的购买渠道按如下方式处理。",
-      "li1": "Apple App Store购买（iOS应用内购买）：由Apple处理付款和退款。请通过Apple的“报告问题”页面（https://reportaproblem.apple.com）申请退款。是否退款以及所需时间，遵循Apple的政策。",
-      "li2": "Google Play购买（Android应用内购买）：由Google Play处理付款和退款。请按照Google Play的退款政策，通过Google Play帮助中心（https://support.google.com/googleplay/answer/2479637）申请退款。",
-      "li3": "网页购买（Paddle）：对于在我们网站上通过Paddle购买的商品，由Paddle.com作为销售商（Merchant of Record）处理付款、税务和退款。退款按照Paddle的买家条款以及下方第2至5条处理。",
-      "p2": "下方第2至5条中的14天退款保证、额外退款情形、限制及申请方法，适用于通过Paddle进行的网页购买。App Store和Google Play的购买遵循各自商店的退款政策；仅当商店的流程无法解决问题时，才请附上订单信息联系captain@purpleship.io。"
+      "scope": "本政策适用于Purpleship提供的应用和游戏中的付费商品（应用内购买）。公司目前不在网站上直接收款；付费商品仅通过Apple App Store或Google Play销售。付款由您购买时所用的商店处理，退款流程因商店而异，具体如下。",
+      "li1": "Apple App Store购买（iOS应用内购买）：App Store的购买只有Apple可以退款，公司无法自行办理退款。请通过Apple的“报告问题”页面（https://reportaproblem.apple.com）申请退款。是否退款以及所需时间，遵循Apple的政策。",
+      "li2": "Google Play购买（Android应用内购买）：请先按照Google Play的退款政策，通过Google Play帮助中心（https://support.google.com/googleplay/answer/2479637）申请退款。公司也可以通过Google Play Console对Google Play的购买办理退款，因此如您直接向公司提出申请，公司将核对订单信息，并审查和处理该申请。",
+      "note": "建议您首先向购买时所用的商店申请退款。如商店的流程无法解决问题，或您希望直接请公司对Google Play的购买办理退款，请附上订单信息联系captain@purpleship.io。公司无法获取银行卡号等支付方式信息。",
+      "transition": "2026年12月13日之前在网站上支付的购买，适用购买时有效的退款政策（包括自购买之日起14日内无需说明理由即可申请退款），详情请联系captain@purpleship.io。"
     },
-    "section2": {
-      "title": "2. 14天退款保证（网页购买）",
-      "highlight": "对于通过Paddle进行的网页购买，自购买之日起14天内，您可以无需任何理由申请退款。",
-      "p1": "退款期限在付款完成后14天届满。只要在14天期限届满前表达退款意向，退款请求即为有效。",
-      "p2": "此退款保证是为保护消费者权益而设，适用于首次购买。"
+    "criteria": {
+      "title": "2. 退款标准",
+      "p1": "能否退款、申请退款的期限以及所需时间，由您购买商品时所用商店（Apple或Google）的退款政策及适用法律规定。公司直接审查Google Play购买的退款申请时，也依据Google Play的政策和适用法律作出决定。"
     },
     "section3": {
-      "title": "3. 额外退款情况",
-      "intro": "除14天退款保证外，以下情况也可能提供退款：",
+      "title": "3. 请一并告知公司的情形",
+      "lead": "在以下情况下，如您在走商店流程的同时告知公司，公司将协助确认并解决问题：",
       "li1": "公司责任原因（未提供/错误提供等）",
       "li2": "重复支付、支付错误等正当理由",
       "li3": "法律要求退款的情况"
     },
-    "section4": {
-      "title": "4. 14天后退款限制",
-      "li1": "14天期限之后，如虚拟货币（Purple）已被使用，可能扣除已使用部分处理退款。",
-      "li2": "数字内容/虚拟货币可在提供后立即开始使用，在法律允许的范围内可能适用额外限制。"
+    "limits": {
+      "title": "4. 数字内容的限制",
+      "li1": "移除广告等数字内容在购买后会立即提供并生效，因此在适用法律允许的范围内，撤回购买可能受到限制。是否退款以商店的政策为准。"
     },
     "section5": {
       "title": "5. 退款申请方法",
       "intro": "请根据您的购买渠道，使用相应的方式申请退款：",
-      "li1": "网页购买（Paddle）——Paddle客户支持：在 paddle.net 直接申请退款",
-      "li2": "网页购买（Paddle）——电子邮件：发送购买记录（收据/支付信息）至 captain@purpleship.io",
       "li3": "App Store和Google Play购买：请使用上方第1条所述的各商店退款流程。",
-      "p1": "为确保快速处理，申请退款时请一并提供购买时使用的邮箱地址和支付信息。",
-      "p2": "接收后将在合理时间内确认并通知处理结果。退款处理时间可能因支付方式而异。"
+      "contact": "如果商店的流程无法解决问题，或您希望直接请公司对Google Play的购买办理退款，请发送邮件至captain@purpleship.io，并注明应用名称、购买所用的商店、订单号（Apple收据上的订单ID或Google Play订单号）、购买日期以及问题说明。请勿发送银行卡号等支付方式信息。",
+      "response": "收到您的申请后，我们将在合理时间内告知处理结果。商店的退款处理时间可能因商店和支付方式而异。"
+    },
+    "history": {
+      "title": "6. 修订记录",
+      "li1": "2026年1月10日生效：退款政策",
+      "li2": "2026年12月13日生效：随网站支付终止，改为以Apple App Store和Google Play应用内购买为核心重新整理"
     }
   },
   "supportPage": {
@@ -477,7 +447,7 @@
       "title": "3. 数据删除请求",
       "intro": "数据的删除方式取决于其存储位置。删除应用会删除存储在设备上的数据，但个人云端和设备备份、广告服务提供方处理的信息、Purpleship统计服务器上的记录、咨询邮件以及支付记录，将按下文所述另行处理。",
       "p1": "存储在您设备上的数据：Movit的位置和移动记录、Stampit的会员卡和印章记录、Qnote的笔记，以及RoboEscape、Squadron Rush和Mural Meow的游戏进度，仅保存在您的设备上，不会发送到Purpleship服务器。删除应用或清除应用数据时，这些数据会从设备中删除。由于公司并不持有这些数据，我们无法代为删除。",
-      "backup": "个人云端和设备备份：您自行选择创建的备份（Movit的Google Drive备份、Stampit的iCloud/Google Drive备份、Qnote的个人云存储或文件导出），以及设备的自动备份（Squadron Rush和Mural Meow的Android Google账号备份，以及Mural Meow的iCloud或电脑备份），保存在您自己的账号或您自己的电脑中，不会发送给Purpleship。删除应用后备份可能仍然存在，请您自行在Google Drive、iCloud或设备的备份设置中删除。RoboEscape不使用Android自动备份。",
+      "backup": "个人云端和设备备份：您自行选择创建的备份（Movit的Google Drive备份、Qnote的个人云存储或文件导出），以及设备上开启的备份（Stampit、Squadron Rush和Mural Meow的Android Google账号备份，以及Stampit、Mural Meow和Movit的iCloud或电脑备份），保存在您自己的账号或您自己的电脑中，不会发送给Purpleship。Stampit没有自己的文件备份功能；其应用数据可能包含在您的设备备份中。删除应用后备份可能仍然存在，请您自行在Google Drive、iCloud或设备的备份设置中删除。RoboEscape和Movit不使用Android自动备份。各应用的备份方式见隐私政策第8条的各服务表格。",
       "p2": "广告服务提供方（Google）的信息：Google通过Movit、RoboEscape、Squadron Rush和Mural Meow中的广告请求所处理的信息，由Google保存和管理。在Android上，您可以在设备设置中重置或删除广告ID；对于iOS上的Movit，您可以在设置＞隐私与安全性＞跟踪中关闭跟踪。其他信息可以通过Google隐私权政策（https://policies.google.com/privacy）中介绍的Google工具进行管理。删除应用后，将不再有任何传输。",
       "stats": "Purpleship统计：用于应用使用统计和网站使用统计的随机标识符，会在您删除应用或清除应用数据时从您的设备中删除（网站则是在您清除浏览器的网站数据时删除）。但是，从备份恢复设备时，应用的标识符可能会延续到新设备。统计服务器上的每日记录不包含姓名、电子邮件地址或位置坐标；它们在统计目的存续期间保存，在服务终止等目的实现后立即销毁。",
       "p3": "咨询邮件：如希望删除公司保存的咨询邮件，请以“数据删除请求”（데이터 삭제 요청）为邮件主题发送至captain@purpleship.io。公司将根据隐私政策及时处理。但法律要求保存的记录，例如消费者投诉或纠纷处理记录（3年），将在该期限届满后销毁。",
@@ -486,11 +456,11 @@
     },
     "refund": {
       "title": "4. 退款",
-      "p1": "在应用内购买的商品，由您购买时所用的商店处理付款和退款。请按照以下说明向相应商店申请退款。",
+      "p1": "在应用内购买的商品，由您购买时所用的商店收取款项。请先通过下方链接向该商店申请退款。",
       "apple": "Apple App Store：报告问题（reportaproblem.apple.com）",
       "google": "Google Play：如何申请退款（Google Play帮助中心）",
-      "paddle": "通过Paddle购买：Purpleship退款政策",
-      "p2": "仅在通过商店无法解决时，请附上订单信息（如订单号）联系captain@purpleship.io。"
+      "policy": "Purpleship退款政策",
+      "p2": "Apple App Store的购买只有Apple可以退款。公司也可以审查并处理Google Play购买的退款，因此如通过商店无法解决问题，或您希望直接向我们申请，请附上订单信息（如订单号）发送邮件至captain@purpleship.io。"
     },
     "faq": {
       "title": "5. 常见问题",
@@ -508,13 +478,13 @@
       },
       "q4": {
         "q": "我想了解个人信息的处理情况。",
-        "a": "有关个人信息处理的详细内容，请查看隐私政策及其中各应用的栏目。前往各应用栏目的链接汇总在下方第6部分。",
+        "a": "有关个人信息处理的详细内容，请查看隐私政策。各服务之间的差异已汇总在政策第8条的各服务表格中，前往各应用在该表格中对应位置的链接列在下方第6部分。",
         "link": "查看隐私政策"
       }
     },
     "appPrivacy": {
       "title": "6. 各应用的隐私说明",
-      "intro": "各应用和网站的个人信息处理内容，可在隐私政策中相应的栏目查看。",
+      "intro": "各应用和网站的个人信息处理内容，可在隐私政策第8条的各服务表格中查看。下方每个链接都会跳转到该服务在表格中的对应行（Movit为表格下方的“Movit例外事项”；网站为2.5网站使用统计）。",
       "website": "purpleship.io 网站（使用统计）",
       "stampit": "Stampit",
       "movit": "Movit",
