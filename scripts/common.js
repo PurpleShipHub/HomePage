@@ -3,7 +3,7 @@
  *
  * 초기화 순서 — 각 단계는 서로 독립적으로 예외 처리됩니다.
  *   1) 언어 메뉴 · 모바일 메뉴 · 헤더 스크롤 상태 · 헤더 넘침 감지
- *   2) 페이지 UI: 개인정보 상세 펼치기, URL/이메일 링크화, 후원 클릭 추적
+ *   2) 페이지 UI: URL/이메일 링크화, 후원 클릭 추적
  *   3) 번역 로드(i18n) → 완료(성공/실패 무관) 후 스크롤 표시 효과 활성화
  *   4) WebGL 배경 (마지막. WebGL이 없거나 셰이더가 실패해도 나머지 기능은 그대로 동작)
  *
@@ -278,49 +278,6 @@
   }
 
   /* =================================================================
-   * 2-a) 개인정보처리방침 서비스별 상세 펼치기
-   *      상태(open)에서 번역 키를 정하므로 언어를 바꿔도 문구와 aria-expanded가 일치합니다.
-   * ================================================================= */
-  function initServiceToggles() {
-    const toggles = doc.querySelectorAll('.toggle-service');
-    if (!toggles.length) return;
-
-    const OPEN_KEY = 'privacyPage.section8.collapseDetails';    // 펼친 상태 → "접기"
-    const CLOSED_KEY = 'privacyPage.section8.toggleDetails';    // 접힌 상태 → "자세히 보기"
-    const defaults = {};
-    toggles.forEach((button) => {
-      const key = button.getAttribute('data-i18n');
-      if (key && !defaults[key]) defaults[key] = button.textContent.trim();
-    });
-
-    const sync = (button, block) => {
-      const open = block.classList.contains('open');
-      const key = open ? OPEN_KEY : CLOSED_KEY;
-      button.setAttribute('aria-expanded', String(open));
-      button.setAttribute('data-i18n', key);
-      const api = i18nApi();
-      const text = (api && typeof api.t === 'function' && api.t(key)) || defaults[key];
-      if (text) button.textContent = text;
-    };
-
-    toggles.forEach((button) => {
-      const block = button.closest('.service-block');
-      if (!block) return;
-      const details = block.querySelector('.service-details');
-      if (details) {
-        if (!details.id) details.id = `${block.id || 'service'}Details`;
-        button.setAttribute('aria-controls', details.id);
-      }
-      button.type = 'button';
-      sync(button, block);
-      button.addEventListener('click', () => {
-        block.classList.toggle('open');
-        sync(button, block);
-      });
-    });
-  }
-
-  /* =================================================================
    * 2-b) URL · 이메일 링크화 (안전)
    *      textContent로 이미 들어간 문자열을 잘라 텍스트 노드와 <a>만 만듭니다.
    *      http(s) URL, 이메일(mailto:), 알려진 최상위 도메인의 도메인 이름만 링크로 만들고
@@ -332,7 +289,7 @@
       '(https?:\\/\\/[A-Za-z0-9\\-._~:/?#@!$&*+,;=%]+)',
       // 2: 이메일
       '([A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\\.[A-Za-z0-9-]+)*\\.[A-Za-z]{2,})',
-      // 3: 도메인 이름 (예: paddle.net, privacy.kisa.or.kr)
+      // 3: 도메인 이름 (예: www.kopico.go.kr, privacy.kisa.or.kr)
       '((?:[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?\\.)+(?:com|net|org|io|kr))(?![A-Za-z0-9-])'
     ].join('|'),
     'g'
@@ -640,7 +597,6 @@
     safely('nav overflow', initNavOverflow);
 
     // 2) 페이지 UI
-    safely('service toggles', initServiceToggles);
     safely('linkify', initLinkify);
     safely('donation tracking', initDonationTracking);
 
