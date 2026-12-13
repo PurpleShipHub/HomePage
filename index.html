@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" dir="ltr" data-i18n-title="title" data-i18n-description="description.line1">
 <head>
   <meta charset="UTF-8"/>
+  <script>document.documentElement.classList.add('js');</script>
   <!-- Google Search Console 인증 -->
   <meta name="google-site-verification" content="1eG1L01j77M2NxyvMBdswaAxv22ujS5eBKwEgviGg40" />
   <!-- SEO 메타 태그 -->
@@ -9,18 +10,26 @@
   <meta name="description" content="Purpleship은 혁신적인 아이디어로 세상에 존재하지 않는 앱을 발견하고 개발하는 단체입니다.">
   <meta name="keywords" content="Purpleship, 앱 개발, 혁신, 스타트업, 기술 혁신, 미래 기술, 창의적 개발">
   <meta name="author" content="Purpleship">
+  <link rel="canonical" href="https://purpleship.io/">
 
   <!-- Open Graph 태그 (소셜 미디어 공유용) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Purpleship">
+  <meta property="og:locale" content="ko_KR">
   <meta property="og:title" content="Purpleship - 새로운 발견">
   <meta property="og:description" content="세상에 존재하지 않는 앱을 발견하고 개발하는 혁신적인 단체">
-  <meta property="og:image" content="https://purpleship.io/images/og-image.png">
   <meta property="og:url" content="https://purpleship.io/">
+  <meta property="og:image" content="https://purpleship.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Purpleship 대표 이미지">
 
   <!-- Twitter 카드 -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Purpleship">
   <meta name="twitter:description" content="세상에 존재하지 않는 앱을 발견하고 개발하는 혁신적인 단체">
-  <meta name="twitter:image" content="https://purpleship.io/images/twitter-card.png">
+  <meta name="twitter:image" content="https://purpleship.io/images/og-image.png">
+  <meta name="twitter:image:alt" content="Purpleship 대표 이미지">
 
   <!-- 파비콘 -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
@@ -34,6 +43,7 @@
     "description": "세상에 존재하지 않는 앱을 발견하고 개발하는 혁신적인 단체",
     "url": "https://purpleship.io/",
     "logo": "https://purpleship.io/images/logo.png",
+    "image": "https://purpleship.io/images/og-image.png",
     "sameAs": [
       "https://twitter.com/purpleship",
       "https://github.com/purpleshiphub"
@@ -56,12 +66,12 @@
   </script>
   <base href="/">
   <title>Purpleship</title>
-  <canvas id="bgCanvas"></canvas>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles/common.css">
-  <script src="/locales/i18n-loader.js"></script>
+  <script src="/locales/i18n-loader.js" defer></script>
+  <script src="/scripts/common.js" defer></script>
   <script src="/pulse.js" defer></script>
   <style>
     /* === Index-specific styles - 2026 Premium Dark Design === */
@@ -83,7 +93,7 @@
     }
 
     .hero-text {
-      text-align: left;
+      text-align: start;
       flex: 1;
     }
 
@@ -104,7 +114,7 @@
 
     .hero-text .subtitle {
       font-size: clamp(1.25rem, 3vw, 1.75rem);
-      font-weight: 300;
+      font-weight: 400;
       color: var(--text-secondary);
       line-height: 1.7;
       margin-bottom: var(--space-2xl);
@@ -252,7 +262,7 @@
       border: 1px solid var(--surface-glass-border);
       border-radius: var(--radius-xl);
       padding: var(--space-2xl);
-      text-align: left;
+      text-align: start;
       transition: var(--transition-smooth);
       text-decoration: none;
       color: inherit;
@@ -333,7 +343,7 @@
       margin-bottom: var(--space-lg);
       flex: 1;
       text-shadow: none;
-      text-align: left;
+      text-align: start;
       max-width: none;
     }
 
@@ -353,6 +363,23 @@
       transform: translateX(4px);
     }
 
+    [dir="rtl"] .product-card:hover .learn-more {
+      transform: translateX(-4px);
+    }
+
+    /* 화살표는 번역 대상이 아닌 별도 span (번역 적용 시 사라지지 않도록) */
+    .learn-more-arrow { display: inline-block; }
+    [dir="rtl"] .learn-more-arrow { transform: scaleX(-1); }
+
+    /* 지원 플랫폼 표시 */
+    .product-card .product-platforms {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.02em;
+      margin-bottom: var(--space-md);
+    }
+
     /* Vision section */
     #sec2 h2 {
       font-size: clamp(2.5rem, 5vw, 3.5rem);
@@ -370,8 +397,8 @@
       margin: var(--space-lg) 0;
       text-shadow: none;
       letter-spacing: -0.02em;
-      padding-left: var(--space-md);
-      border-left: 3px solid;
+      padding-inline-start: var(--space-md);
+      border-inline-start: 3px solid;
       border-image: linear-gradient(180deg, rgba(139, 92, 246, 0.6), transparent) 1;
     }
 
@@ -380,7 +407,7 @@
       color: var(--text-secondary);
       margin-top: var(--space-2xl);
       text-shadow: none;
-      font-weight: 300;
+      font-weight: 400;
     }
 
     /* Join section */
@@ -448,82 +475,9 @@
     .paypal-branding img { transition: var(--transition-smooth); }
     .nav-paypal-form:hover .paypal-branding img { opacity: 1 !important; }
 
-    /* Join section donation */
-    .pp-container {
-      display: inline-grid;
-      justify-items: center;
-      align-content: start;
-      gap: 0.75rem;
-      margin-top: var(--space-2xl);
-      padding: 2rem;
-      background: var(--surface-glass);
-      border-radius: var(--radius-xl);
-      border: 1px solid transparent;
-      transition: var(--transition-smooth);
-      position: relative;
-    }
-
-    .pp-container::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      border-radius: var(--radius-xl);
-      padding: 1px;
-      background: linear-gradient(135deg, rgba(139, 92, 246, 0.4), rgba(168, 85, 247, 0.2));
-      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      -webkit-mask-composite: xor;
-      mask-composite: exclude;
-      opacity: 0.5;
-      transition: opacity 0.3s ease;
-    }
-
-    .pp-container:hover {
-      background: var(--surface-glass-hover);
-      transform: translateY(-4px);
-      box-shadow: 0 8px 32px rgba(139, 92, 246, 0.2);
-    }
-
-    .pp-container:hover::before {
-      opacity: 1;
-    }
-
-    .pp-PN2WRW4NEXA2L {
-      text-align: center;
-      border: none;
-      border-radius: var(--radius-lg);
-      min-width: 11.625rem;
-      padding: 0 2rem;
-      height: 2.75rem;
-      font-weight: 700;
-      background: linear-gradient(135deg, #FFD140, #FFA726);
-      color: #0a0a0a;
-      font-family: inherit;
-      font-size: 1rem;
-      cursor: pointer;
-      transition: var(--transition-smooth);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .pp-PN2WRW4NEXA2L::before {
-      content: '';
-      position: absolute;
-      top: 0; left: -100%; width: 100%; height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
-      transition: left 0.6s ease;
-    }
-
-    .pp-PN2WRW4NEXA2L:hover {
-      transform: translateY(-2px) scale(1.02);
-      box-shadow: var(--shadow-md);
-    }
-
-    .pp-PN2WRW4NEXA2L:hover::before { left: 100%; }
-
-    .pp-container section {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-    }
+    /* Mobile menu donation (모바일에서는 헤더 대신 메뉴 안에 표시) */
+    .mobile-donation { display: none; margin: 8px 0 4px; }
+    .mobile-donation .nav-donation-btn { width: 100%; justify-content: center; padding: 12px 16px; font-size: 0.95rem; }
 
     /* Responsive - Tablet/Medium */
     @media (max-width: 1080px) {
@@ -600,10 +554,6 @@
         grid-column: span 1;
       }
 
-      .product-card:first-child {
-        grid-column: span 1;
-      }
-
       .scroll-indicator { display: none; }
 
       .nav-donation-btn {
@@ -615,14 +565,20 @@
       .nav-donation-btn svg { width: 14px; height: 14px; }
       .paypal-branding img { height: 10px !important; }
 
+      /* JS가 동작하면 후원 버튼을 햄버거 메뉴 안으로 옮겨 헤더 넘침을 막습니다.
+         (JS가 꺼져 있으면 햄버거가 동작하지 않으므로 기존처럼 헤더에 남깁니다.) */
+      .js .nav-actions .nav-paypal-form { display: none; }
+      .js .mobile-donation { display: block; }
+
       #sec2 .keyword, #sec3 .keyword {
         font-size: clamp(1.2rem, 2.5vw, 1.5rem);
-        padding-left: var(--space-sm);
+        padding-inline-start: var(--space-sm);
       }
     }
   </style>
 </head>
 <body>
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
   <!-- Navigation -->
   <nav class="main-nav">
     <div class="nav-container">
@@ -634,11 +590,11 @@
         <a href="/movit/" data-i18n="navMenu.movit">Movit</a>
         <a href="/stampit/" data-i18n="navMenu.stampit">Stampit</a>
       </nav>
-      <button class="nav-burger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+      <button type="button" class="nav-burger" aria-label="메뉴" data-i18n-aria-label="a11y.menu" aria-expanded="false" aria-controls="mobileMenu">☰</button>
       <div class="nav-actions">
         <div class="language-selector">
-          <button class="lang-button" id="langBtn">🌐 <span id="langLabel">Auto</span></button>
-          <div class="lang-menu" id="langMenu" hidden>
+          <button type="button" class="lang-button" id="langBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu">🌐 <span id="langLabel">Auto</span></button>
+          <div class="lang-menu" id="langMenu" role="menu" aria-labelledby="langBtn" hidden>
             <button data-lang="auto">🌐 Auto</button>
             <button data-lang="ko">🇰🇷 한국어</button>
             <button data-lang="en">🇺🇸 English</button>
@@ -654,14 +610,14 @@
           </div>
         </div>
         <form action="https://www.paypal.com/ncp/payment/PN2WRW4NEXA2L" method="post" target="_blank" style="margin: 0;" class="nav-paypal-form">
-          <button type="submit" class="nav-donation-btn" data-i18n="donation">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="margin-right: 4px;">
+          <button type="submit" class="nav-donation-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="margin-inline-end: 4px;" aria-hidden="true" focusable="false">
               <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a9.36 9.36 0 0 1-.077.437c-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106h-4.606a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287z" fill="currentColor"/>
             </svg>
-            도네이션
+            <span data-i18n="donation">도네이션하기</span>
           </button>
           <div class="paypal-branding">
-            <img src="https://www.paypalobjects.com/images/Debit_Credit.svg" alt="카드 결제 가능" style="height: 12px; opacity: 0.7;" />
+            <img src="https://www.paypalobjects.com/images/Debit_Credit.svg" alt="카드 결제 가능" width="48" height="12" style="height: 12px; width: auto; opacity: 0.7;" />
           </div>
         </form>
       </div>
@@ -670,6 +626,9 @@
   <nav id="mobileMenu" class="mobile-menu" hidden>
     <a href="/movit/" data-i18n="navMenu.movit">Movit</a>
     <a href="/stampit/" data-i18n="navMenu.stampit">Stampit</a>
+    <form action="https://www.paypal.com/ncp/payment/PN2WRW4NEXA2L" method="post" target="_blank" class="mobile-donation">
+      <button type="submit" class="nav-donation-btn" data-i18n="donation" data-ga-label="mobile_menu_donation_button">도네이션하기</button>
+    </form>
   </nav>
 
   <!-- Hero Section -->
@@ -677,15 +636,15 @@
     <div class="hero-content">
       <div class="hero-text">
         <h1 class="sda-text-reveal" data-i18n="title">Purpleship</h1>
-        <div class="subtitle sda-fade-up sda-delay-1" data-i18n="description.line1">세상에 존재하지 않는 앱을 발견해서 개발하는 단체</div>
+        <div class="subtitle sda-fade-up sda-delay-1" data-i18n="description.line1">우리는 세상에 존재하지 않는 앱을 발견해서 개발하는 단체입니다.</div>
         <div class="hero-keywords">
-          <span class="keyword sda-fade-up sda-delay-2" data-i18n="description.line2">무궁무진한 아이디어</span>
-          <span class="keyword sda-fade-up sda-delay-3" data-i18n="description.line3">아직 세상에 없는 무언가</span>
+          <span class="keyword sda-fade-up sda-delay-2" data-i18n="description.line2">우주의 무궁무진한 아이디어를 찾아내어,</span>
+          <span class="keyword sda-fade-up sda-delay-3" data-i18n="description.line3">아직 세상에 없는 무언가를 함께 만들고자 합니다.</span>
         </div>
       </div>
       <div class="hero-visual sda-fade-up sda-delay-2">
-        <a href="/movit/" class="hero-icon-card" title="Movit"><img src="/images/ic_movit_512_alpha.png" alt="Movit"></a>
-        <a href="/stampit/" class="hero-icon-card" title="Stampit"><img src="/images/ic_stampit_alpha.png" alt="Stampit"></a>
+        <a href="/movit/" class="hero-icon-card" title="Movit"><img src="/images/ic_movit_512_alpha.png" alt="Movit" width="80" height="80"></a>
+        <a href="/stampit/" class="hero-icon-card" title="Stampit"><img src="/images/ic_stampit_alpha.png" alt="Stampit" width="80" height="80"></a>
       </div>
     </div>
     <div class="scroll-indicator">
@@ -701,19 +660,21 @@
     <div class="product-grid">
       <a href="/movit/" class="product-card sda-scale-reveal" style="--card-accent: var(--movit-accent);">
         <div class="product-card-icon">
-          <img src="/images/ic_movit_512_alpha.png" alt="Movit">
+          <img src="/images/ic_movit_512_alpha.png" alt="Movit" width="56" height="56" loading="lazy" decoding="async">
         </div>
         <h3>Movit</h3>
         <p data-i18n="products.movitSummary">실제 세계를 탐험하며 자신만의 지도를 만들어보세요.</p>
-        <span class="learn-more" data-i18n="products.learnMore">자세히 보기 →</span>
+        <span class="product-platforms">Android · iOS</span>
+        <span class="learn-more"><span data-i18n="products.learnMore">자세히 보기</span> <span class="learn-more-arrow" aria-hidden="true">→</span></span>
       </a>
       <a href="/stampit/" class="product-card sda-card-enter sda-delay-2" style="--card-accent: var(--stampit-accent);">
         <div class="product-card-icon">
-          <img src="/images/ic_stampit_alpha.png" alt="Stampit">
+          <img src="/images/ic_stampit_alpha.png" alt="Stampit" width="56" height="56" loading="lazy" decoding="async">
         </div>
         <h3>Stampit</h3>
         <p data-i18n="products.stampitSummary">선불 회원권, 쿠폰, 이용권을 스마트하게 관리하세요.</p>
-        <span class="learn-more" data-i18n="products.learnMore">자세히 보기 →</span>
+        <span class="product-platforms">Android · iOS</span>
+        <span class="learn-more"><span data-i18n="products.learnMore">자세히 보기</span> <span class="learn-more-arrow" aria-hidden="true">→</span></span>
       </a>
     </div>
   </div>
@@ -722,11 +683,11 @@
   <div class="section" id="sec2">
     <h2 class="sda-text-reveal" data-i18n="vision.title">우리의 비전</h2>
     <p>
-      <span class="keyword sda-fade-left sda-delay-1" data-i18n="vision.line1">혁신적인 아이디어</span>
-      <span class="keyword sda-fade-left sda-delay-2" data-i18n="vision.line2">기존의 틀을 깨는 서비스</span>
-      <span class="keyword sda-fade-left sda-delay-3" data-i18n="vision.line3">상상을 현실로</span>
+      <span class="keyword sda-fade-left sda-delay-1" data-i18n="vision.line1">Purpleship은 혁신적인 아이디어와 기술을 통해,</span>
+      <span class="keyword sda-fade-left sda-delay-2" data-i18n="vision.line2">기존의 틀을 깨는 서비스를 만들고자 합니다.</span>
+      <span class="keyword sda-fade-left sda-delay-3" data-i18n="vision.line3">상상 속에만 존재하던 앱을 현실로 구현하여,</span>
     </p>
-    <div class="subtitle" data-i18n="vision.line4">새로운 경험을 제공하는 것이 우리의 목표입니다</div>
+    <div class="subtitle" data-i18n="vision.line4">새로운 경험을 제공하는 것이 우리의 목표입니다.</div>
   </div>
 
   <!-- Join Us -->
@@ -734,16 +695,16 @@
     <div class="section-content">
       <h2 class="sda-text-reveal" data-i18n="join.title">함께하기</h2>
       <p>
-        <span class="keyword sda-fade-right sda-delay-1" data-i18n="join.line1">탐험의 시작</span>
-        <span class="keyword sda-fade-right sda-delay-2" data-i18n="join.line2">미지의 우주를 함께</span>
-        <span class="keyword sda-fade-right sda-delay-3" data-i18n="join.line3">새로운 세계 발견</span>
+        <span class="keyword sda-fade-right sda-delay-1" data-i18n="join.line1">우리의 탐험은 이제 시작 단계입니다.</span>
+        <span class="keyword sda-fade-right sda-delay-2" data-i18n="join.line2">미지의 우주를 함께 탐험하고 싶은 분들은 언제든 문의해 주세요.</span>
+        <span class="keyword sda-fade-right sda-delay-3" data-i18n="join.line3">새로운 세계를 발견하는 일에 열정이 넘치는 분들을 기다립니다.</span>
       </p>
-      <div class="subtitle" data-i18n="join.passionate">열정이 넘치는 분들을 기다립니다</div>
+      <div class="subtitle" data-i18n="join.passionate" data-linkify>협업 제안이나 아이디어는 captain@purpleship.io로 보내 주세요.</div>
     </div>
 
     <footer>
       <p><span data-i18n="footer.copyright">© 2025 Purpleship. All rights reserved.</span></p>
-      <p><span data-i18n="footer.contact">Contact: captain@purpleship.io</span></p>
+      <p><span data-i18n="footer.contact" data-linkify>문의: captain@purpleship.io</span></p>
       <p>
         <a href="/privacy/" data-i18n="footer.privacy">개인정보처리방침</a>
       </p>
@@ -753,155 +714,6 @@
     </footer>
   </div>
 
-  <script id="vertexShader" type="x-shader/x-vertex">
-    attribute vec2 position;
-    void main() {
-      gl_Position = vec4(position, 0.0, 1.0);
-    }
-  </script>
-
-  <script id="fragmentShader" type="x-shader/x-fragment">
-    precision highp float;
-    uniform vec2 resolution;
-    uniform float time;
-    void main(){
-      vec2 uv = gl_FragCoord.xy / resolution.xy;
-      float aa = max(0.001, 3.0 / resolution.x);
-      float e1 = uv.x+sin(uv.y*5.0+time+2.0/2.0)/20.0-0.31;
-      float e2 = uv.x+sin(uv.y*5.0+time+3.0/2.5)/20.0-0.32;
-      float e3 = uv.x+sin(uv.y*5.0+time/3.0)/20.0-0.32;
-      float l1 = smoothstep(0.5-aa,0.5,e1) - smoothstep(0.5,0.5+aa,e1);
-      float l2 = smoothstep(0.5-aa,0.5,e2) - smoothstep(0.5,0.5+aa,e2);
-      float l3 = smoothstep(0.5-aa,0.5,e3) - smoothstep(0.5,0.5+aa,e3);
-      float l = l1 + l2 + l3;
-      gl_FragColor = vec4(l, l, l, 1.0);
-    }
-  </script>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', async () => {
-      await window.i18n.init();
-
-      // Scroll Animation Init
-      const SDA = CSS.supports('animation-timeline', 'view()');
-      const so = new IntersectionObserver(es => {
-        es.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
-      }, { threshold: SDA ? 0.05 : 0.15 });
-      document.querySelectorAll('.section').forEach(s => so.observe(s));
-      if (!SDA) {
-        const eo = new IntersectionObserver(es => {
-          es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in-view'); eo.unobserve(e.target); } });
-        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-        document.querySelectorAll('[class*="sda-"]').forEach(el => eo.observe(el));
-      }
-
-      // Nav scroll state
-      const nav = document.querySelector('.main-nav');
-      const bgCanvas = document.getElementById('bgCanvas');
-      window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) nav.classList.add('scrolled');
-        else nav.classList.remove('scrolled');
-        // WebGL fade on scroll
-        const fade = Math.max(0.3, 0.7 - window.scrollY / 2000);
-        bgCanvas.style.opacity = fade;
-      });
-
-      // Mobile menu toggle
-      const burger = document.querySelector('.nav-burger');
-      const panel = document.getElementById('mobileMenu');
-      if (burger && panel) {
-        burger.addEventListener('click', () => {
-          const isOpen = burger.getAttribute('aria-expanded') === 'true';
-          burger.setAttribute('aria-expanded', String(!isOpen));
-          if (panel.hasAttribute('hidden')) panel.removeAttribute('hidden');
-          else panel.setAttribute('hidden', '');
-        });
-      }
-
-      // Donation click tracking
-      const navDonationBtn = document.querySelector('.nav-donation-btn');
-      if (navDonationBtn) {
-        navDonationBtn.addEventListener('click', () => {
-          gtag('event', 'donation_click', {
-            'event_category': 'engagement',
-            'event_label': 'nav_donation_button'
-          });
-        });
-      }
-
-      // WebGL
-      const canvas = document.getElementById('bgCanvas');
-      const gl = canvas.getContext('webgl');
-      function resizeCanvas() {
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
-        gl.viewport(0, 0, canvas.width, canvas.height);
-      }
-      window.addEventListener('resize', resizeCanvas);
-      resizeCanvas();
-
-      function createShader(type, source) {
-        const shader = gl.createShader(type);
-        gl.shaderSource(shader, source);
-        gl.compileShader(shader);
-        return shader;
-      }
-
-      const vertexShader = createShader(gl.VERTEX_SHADER, document.getElementById('vertexShader').textContent);
-      const fragmentShader = createShader(gl.FRAGMENT_SHADER, document.getElementById('fragmentShader').textContent);
-      const program = gl.createProgram();
-      gl.attachShader(program, vertexShader);
-      gl.attachShader(program, fragmentShader);
-      gl.linkProgram(program);
-      gl.useProgram(program);
-
-      const buffer = gl.createBuffer();
-      gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
-      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
-      const position = gl.getAttribLocation(program, 'position');
-      gl.enableVertexAttribArray(position);
-      gl.vertexAttribPointer(position, 2, gl.FLOAT, false, 0, 0);
-      const timeLocation = gl.getUniformLocation(program, 'time');
-      const resolutionLocation = gl.getUniformLocation(program, 'resolution');
-
-      function animate(time) {
-        time *= 0.001;
-        gl.uniform1f(timeLocation, time);
-        gl.uniform2f(resolutionLocation, canvas.width, canvas.height);
-        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-        requestAnimationFrame(animate);
-      }
-      requestAnimationFrame(animate);
-
-      // Language button
-      const btn = document.getElementById('langBtn');
-      const menu = document.getElementById('langMenu');
-      function setLabel(lang) {
-        const label = document.getElementById('langLabel');
-        if (!label) return;
-        const map = { ko:'한국어', en:'English', zh:'中文', ja:'日本語', es:'Español', fr:'Français', de:'Deutsch', ru:'Русский', ar:'العربية', hi:'हिन्दी', vi:'Tiếng Việt' };
-        label.textContent = map[lang] || 'Auto';
-      }
-      if (btn && menu) {
-        setLabel(document.documentElement.lang || 'auto');
-        btn.addEventListener('click', () => {
-          if (menu.hasAttribute('hidden')) menu.removeAttribute('hidden');
-          else menu.setAttribute('hidden', '');
-        });
-        menu.querySelectorAll('button[data-lang]').forEach(item => {
-          item.addEventListener('click', async () => {
-            let lang = item.getAttribute('data-lang');
-            if (lang === 'auto') lang = window.i18n.detectLanguage();
-            await window.i18n.changeLanguage(lang);
-            setLabel(lang);
-            menu.setAttribute('hidden', '');
-          });
-        });
-        document.addEventListener('click', (e) => {
-          if (!menu.contains(e.target) && !btn.contains(e.target)) menu.setAttribute('hidden', '');
-        });
-      }
-    });
-  </script>
+  <!-- WebGL 배경 · 내비게이션 · 언어 메뉴 · 번역 초기화: /scripts/common.js -->
 </body>
 </html>

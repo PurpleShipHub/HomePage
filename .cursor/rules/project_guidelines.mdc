@@ -13,7 +13,7 @@ HomePage/
 ├── index.html              # 메인 홈페이지
 ├── images/                 # 이미지 리소스
 │   ├── ic_movit_512_alpha.png
-│   └── ic_movit.png
+│   └── ic_stampit_alpha.png
 ├── privacy/                # 개인정보처리방침
 ├── locales/                # 다국어 지원
 ├── .cursor/rules/          # 프로젝트 가이드라인

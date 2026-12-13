@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" dir="ltr" data-i18n-title="hero.title hero.subtitle" data-i18n-description="hero.description">
 <head>
   <meta charset="UTF-8"/>
   <!-- Google Search Console 인증 -->
@@ -9,18 +9,26 @@
   <meta name="description" content="Movit - 탐험 기반 지도 앱. GPS를 통해 검은 영역을 밝혀나가며 자신만의 탐험 기록을 만드는 혁신적인 모바일 애플리케이션입니다.">
   <meta name="keywords" content="Movit, 탐험 앱, 지도 앱, GPS 추적, 개인정보 보호, 모바일 앱, 탐험 기록, 위치 추적">
   <meta name="author" content="Purpleship">
+  <link rel="canonical" href="https://purpleship.io/movit/">
 
   <!-- Open Graph 태그 -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Purpleship">
+  <meta property="og:locale" content="ko_KR">
   <meta property="og:title" content="Movit - 탐험 기반 지도 앱">
   <meta property="og:description" content="GPS를 통해 검은 영역을 밝혀나가며 자신만의 탐험 기록을 만드는 혁신적인 모바일 애플리케이션">
-  <meta property="og:image" content="https://purpleship.io/images/ic_movit_512_alpha.png">
   <meta property="og:url" content="https://purpleship.io/movit/">
+  <meta property="og:image" content="https://purpleship.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Purpleship 대표 이미지">
 
   <!-- Twitter 카드 -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Movit - 탐험 기반 지도 앱">
   <meta name="twitter:description" content="GPS를 통해 검은 영역을 밝혀나가며 자신만의 탐험 기록을 만드는 혁신적인 모바일 애플리케이션">
-  <meta name="twitter:image" content="https://purpleship.io/images/ic_movit_512_alpha.png">
+  <meta name="twitter:image" content="https://purpleship.io/images/og-image.png">
+  <meta name="twitter:image:alt" content="Purpleship 대표 이미지">
 
   <!-- 파비콘 -->
   <link rel="icon" href="../images/ic_movit_512_alpha.png">
@@ -33,7 +41,11 @@
     "name": "Movit",
     "description": "탐험 기반 지도 생성 모바일 애플리케이션",
     "applicationCategory": "MapApplication",
-    "operatingSystem": "Android",
+    "operatingSystem": "Android, iOS",
+    "sameAs": [
+      "https://play.google.com/store/apps/details?id=com.purpleship.projectf",
+      "https://apps.apple.com/us/app/id6747708096"
+    ],
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -57,16 +69,16 @@
   </script>
 
   <title>Movit - 탐험 기반 지도 앱</title>
-  <canvas id="bgCanvas"></canvas>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles/common.css">
-  <script src="../locales/i18n-loader.js"></script>
+  <script src="/locales/i18n-loader.js" defer></script>
+  <script src="/scripts/common.js" defer></script>
   <script src="/pulse.js" defer></script>
 
   <style>
-    body { --page-accent: var(--movit-accent); }
+    body { --page-accent: var(--movit-accent); --page-accent-ink: var(--movit-accent-ink); }
 
     /* Shimmer animation */
     @keyframes textShimmer {
@@ -125,7 +137,7 @@
 
     .hero-text {
       flex: 1;
-      text-align: left;
+      text-align: start;
     }
 
     .hero-text h1 {
@@ -155,7 +167,7 @@
       color: var(--text-secondary);
       line-height: 1.8;
       text-shadow: none;
-      text-align: left;
+      text-align: start;
       max-width: 500px;
       margin-bottom: 0;
     }
@@ -213,21 +225,22 @@
     }
   </style>
 </head>
-<body>
+<body data-i18n-app="movit">
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
   <!-- Navigation -->
   <nav class="main-nav">
     <div class="nav-container">
       <a href="../" class="nav-brand">
-        <img src="../images/ic_movit_512_alpha.png" alt="Movit" class="brand-icon">
+        <img src="../images/ic_movit_512_alpha.png" alt="Movit" class="brand-icon" width="32" height="32">
         <span class="brand-text" data-i18n="title">Movit</span>
       </a>
-      <nav class="nav-menu">
-        <a href="../" data-i18n="nav.home">홈</a>
-        <a href="#download" data-i18n="nav.download">설치</a>
+      <nav class="nav-menu nav-menu--app">
+        <a href="../" class="nav-link-home" data-i18n="nav.home">홈</a>
+        <a href="#download" class="nav-install" data-i18n="nav.download">설치</a>
       </nav>
       <div class="language-selector">
-        <button class="lang-button" id="langBtn">🌐 <span id="langLabel">Auto</span></button>
-        <div class="lang-menu" id="langMenu" hidden>
+        <button type="button" class="lang-button" id="langBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu">🌐 <span id="langLabel">Auto</span></button>
+        <div class="lang-menu" id="langMenu" role="menu" aria-labelledby="langBtn" hidden>
           <button data-lang="auto">🌐 Auto</button>
           <button data-lang="ko">🇰🇷 한국어</button>
           <button data-lang="en">🇺🇸 English</button>
@@ -250,13 +263,13 @@
     <div class="hero-layout">
       <div class="hero-icon-area">
         <div class="app-icon-container sda-scale-reveal">
-          <img src="../images/ic_movit_512_alpha.png" alt="Movit App Icon" class="app-icon">
+          <img src="../images/ic_movit_512_alpha.png" alt="Movit App Icon" class="app-icon" width="180" height="180">
         </div>
       </div>
       <div class="hero-text">
         <h1 class="sda-fade-right sda-delay-1" data-i18n="hero.title">Movit</h1>
         <div class="subtitle sda-fade-right sda-delay-2" data-i18n="hero.subtitle">탐험 기반 지도 앱</div>
-        <p class="sda-fade-right sda-delay-3" data-i18n="hero.description">실제 세계를 탐험하며 자신만의 지도를 만들어가는 혁신적인 모바일 애플리케이션입니다. GPS를 통해 검은 영역으로 덮힌 지도를 밝혀나가며, 당신이 어디를 탐험했는지 기록합니다.</p>
+        <p class="sda-fade-right sda-delay-3" data-i18n="hero.description">실제 세계를 탐험하며 자신만의 지도를 만들어가는 혁신적인 모바일 애플리케이션입니다. GPS를 통해 검은 영역으로 덮인 지도를 밝혀나가며, 당신이 어디를 탐험했는지 기록합니다.</p>
       </div>
     </div>
   </div>
@@ -277,8 +290,8 @@
       </div>
       <div class="feature-card sda-card-enter sda-delay-3">
         <span class="feature-icon">🔒</span>
-        <h3 class="feature-title" data-i18n="features.privacy.title">완전한 개인정보 보호</h3>
-        <p class="feature-description" data-i18n="features.privacy.description">모든 데이터는 사용자 기기에만 저장됩니다. 회사 서버에는 어떤 개인정보도 저장되지 않습니다.</p>
+        <h3 class="feature-title" data-i18n="features.privacy.title">이동 기록은 내 기기에</h3>
+        <p class="feature-description" data-i18n="features.privacy.description">위치와 이동 기록은 사용자 기기에 저장되며 Purpleship 서버로 업로드되지 않습니다. Purpleship 통계 서버에는 하루 한 번 앱 사용 통계(무작위 설치 식별자, 앱 버전, 운영체제 등)만 전송됩니다. 선택적 Google Drive 백업과 지도·광고 서비스의 정보 처리는 개인정보처리방침에서 확인할 수 있습니다.</p>
       </div>
       <div class="feature-card sda-card-enter sda-delay-4">
         <span class="feature-icon">📊</span>
@@ -291,7 +304,7 @@
   <!-- Download -->
   <div class="section" id="download">
     <h2 class="sda-text-reveal" data-i18n="download.title">지금 설치하세요</h2>
-    <p class="sda-fade-up sda-delay-1" data-i18n="download.description">Android에서 지금 바로 Movit을 설치하여 탐험을 시작하세요!</p>
+    <p class="sda-fade-up sda-delay-1" data-i18n="download.description">Android와 iOS에서 지금 바로 Movit을 설치하여 탐험을 시작하세요!</p>
     <div class="download-buttons sda-scale-reveal sda-delay-2">
       <a class="download-btn" data-i18n="download.android" href="https://play.google.com/store/apps/details?id=com.purpleship.projectf" target="_blank" rel="noopener noreferrer">Android 설치</a>
       <a class="download-btn" data-i18n="download.ios" href="https://apps.apple.com/us/app/id6747708096" target="_blank" rel="noopener noreferrer">iOS 설치</a>
@@ -300,88 +313,11 @@
 
   <footer>
     <p><span data-i18n="footer.copyright">© 2025 Purpleship. All rights reserved.</span></p>
-    <p><span data-i18n="footer.contact">Contact: captain@purpleship.io</span></p>
+    <p><span data-i18n="footer.contact" data-linkify>문의: captain@purpleship.io</span></p>
     <p><a href="/privacy/" data-i18n="footer.privacy">개인정보처리방침</a></p>
     <p><a href="/terms/" data-i18n="footer.termsConditions">이용약관</a></p>
   </footer>
 
-  <!-- WebGL -->
-  <script id="vertexShader" type="x-shader/x-vertex">
-    attribute vec2 position;
-    void main() { gl_Position = vec4(position, 0.0, 1.0); }
-  </script>
-  <script id="fragmentShader" type="x-shader/x-fragment">
-    precision highp float;
-    uniform vec2 resolution;
-    uniform float time;
-    void main(){
-      vec2 uv = gl_FragCoord.xy / resolution.xy;
-      float aa = max(0.001, 3.0 / resolution.x);
-      float e1 = uv.x+sin(uv.y*5.0+time+2.0/2.0)/20.0-0.31;
-      float e2 = uv.x+sin(uv.y*5.0+time+3.0/2.5)/20.0-0.32;
-      float e3 = uv.x+sin(uv.y*5.0+time/3.0)/20.0-0.32;
-      float l1 = smoothstep(0.5-aa,0.5,e1) - smoothstep(0.5,0.5+aa,e1);
-      float l2 = smoothstep(0.5-aa,0.5,e2) - smoothstep(0.5,0.5+aa,e2);
-      float l3 = smoothstep(0.5-aa,0.5,e3) - smoothstep(0.5,0.5+aa,e3);
-      float l = l1 + l2 + l3;
-      gl_FragColor = vec4(l, l, l, 1.0);
-    }
-  </script>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', async () => {
-      await window.i18n.init('movit');
-      // Scroll Animation Init
-      const SDA = CSS.supports('animation-timeline', 'view()');
-      const so = new IntersectionObserver(es => {
-        es.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
-      }, { threshold: SDA ? 0.05 : 0.15 });
-      document.querySelectorAll('.section').forEach(s => so.observe(s));
-      if (!SDA) {
-        const eo = new IntersectionObserver(es => {
-          es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in-view'); eo.unobserve(e.target); } });
-        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-        document.querySelectorAll('[class*="sda-"]').forEach(el => eo.observe(el));
-      }
-
-      // Nav scroll
-      const nav = document.querySelector('.main-nav');
-      const bgCanvas = document.getElementById('bgCanvas');
-      window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) nav.classList.add('scrolled');
-        else nav.classList.remove('scrolled');
-        bgCanvas.style.opacity = Math.max(0.3, 0.7 - window.scrollY / 2000);
-      });
-
-      // WebGL
-      const canvas = document.getElementById('bgCanvas');
-      const gl = canvas.getContext('webgl');
-      function resizeCanvas(){ canvas.width=window.innerWidth; canvas.height=window.innerHeight; gl.viewport(0,0,canvas.width,canvas.height); }
-      window.addEventListener('resize', resizeCanvas); resizeCanvas();
-      function createShader(type, source){ const s=gl.createShader(type); gl.shaderSource(s,source); gl.compileShader(s); return s; }
-      const vs=createShader(gl.VERTEX_SHADER, document.getElementById('vertexShader').textContent);
-      const fs=createShader(gl.FRAGMENT_SHADER, document.getElementById('fragmentShader').textContent);
-      const program=gl.createProgram(); gl.attachShader(program,vs); gl.attachShader(program,fs); gl.linkProgram(program); gl.useProgram(program);
-      const buffer=gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER,buffer);
-      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1,1,-1,-1,1,1,1]), gl.STATIC_DRAW);
-      const position=gl.getAttribLocation(program,'position'); gl.enableVertexAttribArray(position);
-      gl.vertexAttribPointer(position,2,gl.FLOAT,false,0,0);
-      const tLoc=gl.getUniformLocation(program,'time'), rLoc=gl.getUniformLocation(program,'resolution');
-      function animate(t){ t*=0.001; gl.uniform1f(tLoc,t); gl.uniform2f(rLoc,canvas.width,canvas.height); gl.drawArrays(gl.TRIANGLE_STRIP,0,4); requestAnimationFrame(animate); }
-      requestAnimationFrame(animate);
-
-      // Language
-      const btn=document.getElementById('langBtn'), menu=document.getElementById('langMenu');
-      function setLabel(lang){ const label=document.getElementById('langLabel'); if(!label)return; const map={ko:'한국어',en:'English',zh:'中文',ja:'日本語',es:'Español',fr:'Français',de:'Deutsch',ru:'Русский',ar:'العربية',hi:'हिन्दी',vi:'Tiếng Việt'}; label.textContent=map[lang]||'Auto'; }
-      if(btn&&menu){
-        setLabel(document.documentElement.lang||'auto');
-        btn.addEventListener('click',()=>{ if(menu.hasAttribute('hidden'))menu.removeAttribute('hidden'); else menu.setAttribute('hidden',''); });
-        menu.querySelectorAll('button[data-lang]').forEach(item=>{
-          item.addEventListener('click',async()=>{ let lang=item.getAttribute('data-lang'); if(lang==='auto')lang=window.i18n.detectLanguage(); await window.i18n.changeLanguage(lang,'movit'); setLabel(lang); menu.setAttribute('hidden',''); });
-        });
-        document.addEventListener('click',(e)=>{ if(!menu.contains(e.target)&&!btn.contains(e.target))menu.setAttribute('hidden',''); });
-      }
-    });
-  </script>
+  <!-- WebGL 배경 · 내비게이션 · 언어 메뉴 · 번역 초기화: /scripts/common.js (앱 네임스페이스: body[data-i18n-app]) -->
 </body>
 </html>

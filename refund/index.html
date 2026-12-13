@@ -1,15 +1,30 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" dir="ltr" data-i18n-title="refundPage.title" data-i18n-description="refundPage.subtitle">
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Purpleship 환불정책 - 유료 상품 및 가상재화(Purple 등) 환불/청약철회 기준을 안내합니다.">
   <meta name="author" content="Purpleship">
+  <link rel="canonical" href="https://purpleship.io/refund/">
 
   <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Purpleship">
+  <meta property="og:locale" content="ko_KR">
   <meta property="og:title" content="Purpleship - 환불정책">
   <meta property="og:description" content="유료 상품 및 가상재화(Purple 등) 환불/청약철회 기준을 안내합니다.">
   <meta property="og:url" content="https://purpleship.io/refund/">
+  <meta property="og:image" content="https://purpleship.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Purpleship 대표 이미지">
+
+  <!-- Twitter 카드 -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Purpleship - 환불정책">
+  <meta name="twitter:description" content="유료 상품 및 가상재화(Purple 등) 환불/청약철회 기준을 안내합니다.">
+  <meta name="twitter:image" content="https://purpleship.io/images/og-image.png">
+  <meta name="twitter:image:alt" content="Purpleship 대표 이미지">
 
   <!-- 파비콘 -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
@@ -24,12 +39,12 @@
   </script>
   <base href="/">
   <title>환불정책 - Purpleship</title>
-  <canvas id="bgCanvas"></canvas>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles/common.css">
-  <script src="/locales/i18n-loader.js"></script>
+  <script src="/locales/i18n-loader.js" defer></script>
+  <script src="/scripts/common.js" defer></script>
   <style>
     body { --page-accent: var(--brand-purple-light); }
     main { max-width: 900px; margin: 0 auto; padding: 120px 28px 64px; position: relative; z-index: 2; }
@@ -41,7 +56,7 @@
     .legal-section { margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: 1px solid var(--surface-glass-border); }
     .legal-section h2 { font-size: 1.1rem; color: var(--brand-purple-light); margin-bottom: var(--space-md); letter-spacing: -0.03em; }
     .legal-section p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; margin-bottom: var(--space-sm); }
-    .legal-section ul { padding-left: 20px; margin: var(--space-sm) 0; }
+    .legal-section ul { padding-inline-start: 20px; margin: var(--space-sm) 0; }
     .legal-section li { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.7; margin: var(--space-xs) 0; }
     .highlight-box { background: rgba(167, 139, 250, 0.06); border: 1px solid rgba(167, 139, 250, 0.2); border-radius: var(--radius-md); padding: var(--space-lg); margin: var(--space-md) 0; }
     .highlight-box p { margin: 0; color: var(--text-primary); font-weight: 500; }
@@ -52,6 +67,7 @@
   </style>
 </head>
 <body>
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
 
   <!-- Navigation -->
   <nav class="main-nav">
@@ -66,11 +82,11 @@
         <a href="/refund/" aria-current="page" data-i18n="nav.refund">환불정책</a>
         <a href="/support/" data-i18n="nav.support">고객 지원</a>
       </nav>
-      <button class="nav-burger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+      <button type="button" class="nav-burger" aria-label="메뉴" data-i18n-aria-label="a11y.menu" aria-expanded="false" aria-controls="mobileMenu">☰</button>
       <div class="nav-actions">
         <div class="language-selector">
-          <button class="lang-button" id="langBtn">🌐 <span id="langLabel">Auto</span></button>
-          <div class="lang-menu" id="langMenu" hidden>
+          <button type="button" class="lang-button" id="langBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu">🌐 <span id="langLabel">Auto</span></button>
+          <div class="lang-menu" id="langMenu" role="menu" aria-labelledby="langBtn" hidden>
             <button data-lang="auto">🌐 Auto</button>
             <button data-lang="ko">🇰🇷 한국어</button>
             <button data-lang="en">🇺🇸 English</button>
@@ -96,7 +112,7 @@
   </nav>
 
   <!-- Main Content -->
-  <main>
+  <main data-linkify>
     <div class="page-header">
       <h1 data-i18n="refundPage.title">Purpleship 환불정책</h1>
       <p class="subtitle" data-i18n="refundPage.subtitle">유료 상품 및 가상재화(Purple 등) 환불/청약철회 기준을 안내합니다.</p>
@@ -105,11 +121,23 @@
 
     <div class="legal-card">
 
-      <!-- Section 2: 14일 환불 보장 -->
+      <!-- Section 1: 적용 범위 및 구매 경로별 환불 절차 -->
+      <div class="legal-section" style="margin-top:0; padding-top:0; border-top:none;">
+        <h2 data-i18n="refundPage.section1.title">1. 적용 범위 및 구매 경로별 환불 절차</h2>
+        <p data-i18n="refundPage.section1.p1">본 정책은 Purpleship이 제공하는 유료 상품(앱 내 구매 및 웹 결제 상품)의 환불 기준을 안내합니다. 결제와 환불은 구매한 경로에 따라 아래와 같이 처리됩니다.</p>
+        <ul>
+          <li data-i18n="refundPage.section1.li1">Apple App Store 구매(iOS 앱 내 구매): Apple이 결제와 환불을 처리합니다. 환불은 Apple의 문제 신고 페이지(https://reportaproblem.apple.com)에서 요청해 주세요. 환불 가능 여부와 처리 기간은 Apple의 정책에 따릅니다.</li>
+          <li data-i18n="refundPage.section1.li2">Google Play 구매(Android 앱 내 구매): Google Play가 결제와 환불을 처리합니다. 환불은 Google Play 환불 정책에 따라 Google Play 고객센터(https://support.google.com/googleplay/answer/2479637)에서 요청해 주세요.</li>
+          <li data-i18n="refundPage.section1.li3">웹 결제(Paddle): 웹사이트에서 Paddle을 통해 결제한 상품은 Paddle.com이 판매자(Merchant of Record)로서 결제, 세금 처리, 환불을 담당합니다. 환불은 Paddle의 구매자 약관과 아래 2조~5조에 따라 처리됩니다.</li>
+        </ul>
+        <p data-i18n="refundPage.section1.p2">아래 2조~5조의 14일 환불 보장, 추가 환불 사유, 제한사항, 요청 방법은 웹 결제(Paddle) 구매에 적용됩니다. App Store와 Google Play 구매에는 해당 스토어의 환불 정책이 적용되며, 스토어 절차로 해결되지 않는 경우에만 주문 정보와 함께 captain@purpleship.io로 문의해 주세요.</p>
+      </div>
+
+      <!-- Section 2: 14일 환불 보장(웹 결제) -->
       <div class="legal-section">
-        <h2 data-i18n="refundPage.section2.title">2. 14일 환불 보장</h2>
+        <h2 data-i18n="refundPage.section2.title">2. 14일 환불 보장(웹 결제)</h2>
         <div class="highlight-box">
-          <p data-i18n="refundPage.section2.highlight">구매일로부터 14일 이내에 별도의 이유 없이 환불을 요청할 수 있습니다.</p>
+          <p data-i18n="refundPage.section2.highlight">웹 결제(Paddle) 구매는 구매일로부터 14일 이내에 별도의 이유 없이 환불을 요청할 수 있습니다.</p>
         </div>
         <p data-i18n="refundPage.section2.p1">환불 기간은 결제 완료일로부터 14일 후에 만료됩니다. 14일 기간이 만료되기 전에 환불 의사를 전달하면 환불 요청이 유효합니다.</p>
         <p data-i18n="refundPage.section2.p2">이 환불 보장은 소비자 권리 보호를 위한 것으로, 최초 구매에 적용됩니다.</p>
@@ -138,10 +166,11 @@
       <!-- Section 5: 환불 요청 방법 -->
       <div class="legal-section">
         <h2 data-i18n="refundPage.section5.title">5. 환불 요청 방법</h2>
-        <p data-i18n="refundPage.section5.intro">환불을 요청하려면 다음 방법 중 하나를 이용해 주세요:</p>
+        <p data-i18n="refundPage.section5.intro">구매 경로에 따라 다음 방법으로 환불을 요청해 주세요:</p>
         <ul>
-          <li data-i18n="refundPage.section5.li1">Paddle 고객지원: paddle.net에서 직접 환불 요청</li>
-          <li data-i18n="refundPage.section5.li2">이메일 문의: captain@purpleship.io로 구매 내역(영수증/결제 정보)과 함께 요청</li>
+          <li data-i18n="refundPage.section5.li1">웹 결제(Paddle) — Paddle 고객지원: paddle.net에서 직접 환불 요청</li>
+          <li data-i18n="refundPage.section5.li2">웹 결제(Paddle) — 이메일 문의: captain@purpleship.io로 구매 내역(영수증/결제 정보)과 함께 요청</li>
+          <li data-i18n="refundPage.section5.li3">App Store·Google Play 구매: 위 1조에 안내한 해당 스토어의 환불 절차를 이용해 주세요.</li>
         </ul>
         <p data-i18n="refundPage.section5.p1">환불 요청 시 즉시 처리를 위해 구매 시 사용한 이메일 주소와 결제 정보를 함께 제공해 주세요.</p>
         <p data-i18n="refundPage.section5.p2">접수 후 합리적인 기간 내에 확인 및 처리 결과를 안내합니다. 결제 수단에 따라 환불 처리 기간이 다를 수 있습니다.</p>
@@ -156,131 +185,6 @@
     </div>
   </main>
 
-  <!-- WebGL Shaders -->
-  <script id="vertexShader" type="x-shader/x-vertex">
-    attribute vec2 position;
-    void main() {
-      gl_Position = vec4(position, 0.0, 1.0);
-    }
-  </script>
-
-  <script id="fragmentShader" type="x-shader/x-fragment">
-    precision highp float;
-    uniform vec2 resolution;
-    uniform float time;
-    void main(){
-      vec2 uv = gl_FragCoord.xy / resolution.xy;
-      float aa = max(0.001, 3.0 / resolution.x);
-      float e1 = uv.x+sin(uv.y*5.0+time+2.0/2.0)/20.0-0.31;
-      float e2 = uv.x+sin(uv.y*5.0+time+3.0/2.5)/20.0-0.32;
-      float e3 = uv.x+sin(uv.y*5.0+time/3.0)/20.0-0.32;
-      float l1 = smoothstep(0.5-aa,0.5,e1) - smoothstep(0.5,0.5+aa,e1);
-      float l2 = smoothstep(0.5-aa,0.5,e2) - smoothstep(0.5,0.5+aa,e2);
-      float l3 = smoothstep(0.5-aa,0.5,e3) - smoothstep(0.5,0.5+aa,e3);
-      float l = l1 + l2 + l3;
-      gl_FragColor = vec4(l, l, l, 1.0);
-    }
-  </script>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', async () => {
-      await window.i18n.init();
-
-      // Nav scroll state
-      const nav = document.querySelector('.main-nav');
-      const bgCanvas = document.getElementById('bgCanvas');
-      window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) nav.classList.add('scrolled');
-        else nav.classList.remove('scrolled');
-        const fade = Math.max(0.3, 0.7 - window.scrollY / 2000);
-        bgCanvas.style.opacity = fade;
-      });
-
-      // Mobile menu toggle
-      const burger = document.querySelector('.nav-burger');
-      const panel = document.getElementById('mobileMenu');
-      if (burger && panel) {
-        burger.addEventListener('click', () => {
-          const isOpen = burger.getAttribute('aria-expanded') === 'true';
-          burger.setAttribute('aria-expanded', String(!isOpen));
-          if (panel.hasAttribute('hidden')) panel.removeAttribute('hidden');
-          else panel.setAttribute('hidden', '');
-        });
-      }
-
-      // WebGL
-      const canvas = document.getElementById('bgCanvas');
-      const gl = canvas.getContext('webgl');
-      function resizeCanvas() {
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
-        gl.viewport(0, 0, canvas.width, canvas.height);
-      }
-      window.addEventListener('resize', resizeCanvas);
-      resizeCanvas();
-
-      function createShader(type, source) {
-        const shader = gl.createShader(type);
-        gl.shaderSource(shader, source);
-        gl.compileShader(shader);
-        return shader;
-      }
-
-      const vertexShader = createShader(gl.VERTEX_SHADER, document.getElementById('vertexShader').textContent);
-      const fragmentShader = createShader(gl.FRAGMENT_SHADER, document.getElementById('fragmentShader').textContent);
-      const program = gl.createProgram();
-      gl.attachShader(program, vertexShader);
-      gl.attachShader(program, fragmentShader);
-      gl.linkProgram(program);
-      gl.useProgram(program);
-
-      const buffer = gl.createBuffer();
-      gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
-      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
-      const position = gl.getAttribLocation(program, 'position');
-      gl.enableVertexAttribArray(position);
-      gl.vertexAttribPointer(position, 2, gl.FLOAT, false, 0, 0);
-      const timeLocation = gl.getUniformLocation(program, 'time');
-      const resolutionLocation = gl.getUniformLocation(program, 'resolution');
-
-      function animate(time) {
-        time *= 0.001;
-        gl.uniform1f(timeLocation, time);
-        gl.uniform2f(resolutionLocation, canvas.width, canvas.height);
-        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-        requestAnimationFrame(animate);
-      }
-      requestAnimationFrame(animate);
-
-      // Language button
-      const btn = document.getElementById('langBtn');
-      const menu = document.getElementById('langMenu');
-      function setLabel(lang) {
-        const label = document.getElementById('langLabel');
-        if (!label) return;
-        const map = { ko:'한국어', en:'English', zh:'中文', ja:'日本語', es:'Español', fr:'Français', de:'Deutsch', ru:'Русский', ar:'العربية', hi:'हिन्दी', vi:'Tiếng Việt' };
-        label.textContent = map[lang] || 'Auto';
-      }
-      if (btn && menu) {
-        setLabel(document.documentElement.lang || 'auto');
-        btn.addEventListener('click', () => {
-          if (menu.hasAttribute('hidden')) menu.removeAttribute('hidden');
-          else menu.setAttribute('hidden', '');
-        });
-        menu.querySelectorAll('button[data-lang]').forEach(item => {
-          item.addEventListener('click', async () => {
-            let lang = item.getAttribute('data-lang');
-            if (lang === 'auto') lang = window.i18n.detectLanguage();
-            await window.i18n.changeLanguage(lang);
-            setLabel(lang);
-            menu.setAttribute('hidden', '');
-          });
-        });
-        document.addEventListener('click', (e) => {
-          if (!menu.contains(e.target) && !btn.contains(e.target)) menu.setAttribute('hidden', '');
-        });
-      }
-    });
-  </script>
+  <!-- WebGL 배경 · 내비게이션 · 언어 메뉴 · 링크화 · 번역 초기화: /scripts/common.js -->
 </body>
 </html>

@@ -1,16 +1,31 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" dir="ltr" data-i18n-title="supportPage.title" data-i18n-description="supportPage.subtitle">
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Purpleship 고객 지원 - 앱 문의, 버그 신고, 데이터 삭제 요청, 환불 방법을 안내합니다.">
   <meta name="author" content="Purpleship">
   <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://purpleship.io/support/">
 
   <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Purpleship">
+  <meta property="og:locale" content="ko_KR">
   <meta property="og:title" content="Purpleship - 고객 지원">
   <meta property="og:description" content="Purpleship 앱 이용 중 문의·버그 신고·삭제 요청·환불 안내를 한곳에 모았습니다.">
   <meta property="og:url" content="https://purpleship.io/support/">
+  <meta property="og:image" content="https://purpleship.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Purpleship 대표 이미지">
+
+  <!-- Twitter 카드 -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Purpleship - 고객 지원">
+  <meta name="twitter:description" content="Purpleship 앱 이용 중 문의·버그 신고·삭제 요청·환불 안내를 한곳에 모았습니다.">
+  <meta name="twitter:image" content="https://purpleship.io/images/og-image.png">
+  <meta name="twitter:image:alt" content="Purpleship 대표 이미지">
 
   <!-- 파비콘 -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
@@ -25,12 +40,12 @@
   </script>
   <base href="/">
   <title>고객 지원 - Purpleship</title>
-  <canvas id="bgCanvas"></canvas>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles/common.css">
-  <script src="/locales/i18n-loader.js"></script>
+  <script src="/locales/i18n-loader.js" defer></script>
+  <script src="/scripts/common.js" defer></script>
   <style>
     body { --page-accent: var(--brand-purple-light); }
     main { max-width: 900px; margin: 0 auto; padding: 120px 28px 64px; position: relative; z-index: 2; }
@@ -42,11 +57,11 @@
     .legal-section { margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: 1px solid var(--surface-glass-border); }
     .legal-section h2 { font-size: 1.1rem; color: var(--brand-purple-light); margin-bottom: var(--space-md); letter-spacing: -0.03em; }
     .legal-section p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; margin-bottom: var(--space-sm); }
-    .legal-section ul { padding-left: 20px; margin: var(--space-sm) 0; }
+    .legal-section ul { padding-inline-start: 20px; margin: var(--space-sm) 0; }
     .legal-section li { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.7; margin: var(--space-xs) 0; }
     .highlight-box { background: rgba(167, 139, 250, 0.06); border: 1px solid rgba(167, 139, 250, 0.2); border-radius: var(--radius-md); padding: var(--space-lg); margin: var(--space-md) 0; }
     .highlight-box p { margin: 0; color: var(--text-primary); font-weight: 500; }
-    .contact-info { background: rgba(167, 139, 250, 0.05); border-left: 3px solid var(--brand-purple-light); padding: var(--space-lg); border-radius: var(--radius-sm); margin: var(--space-md) 0; }
+    .contact-info { background: rgba(167, 139, 250, 0.05); border-inline-start: 3px solid var(--brand-purple-light); padding: var(--space-lg); border-radius: var(--radius-sm); margin: var(--space-md) 0; }
     .contact-info p { margin: var(--space-xs) 0; color: var(--text-secondary); font-size: 0.9rem; }
     .legal-section a { color: var(--brand-purple-light); text-decoration: underline; }
     .legal-footer { margin-top: var(--space-2xl); text-align: center; }
@@ -56,6 +71,7 @@
   </style>
 </head>
 <body>
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
 
   <!-- Navigation -->
   <nav class="main-nav">
@@ -70,11 +86,11 @@
         <a href="/refund/" data-i18n="nav.refund">환불정책</a>
         <a href="/support/" aria-current="page" data-i18n="nav.support">고객 지원</a>
       </nav>
-      <button class="nav-burger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+      <button type="button" class="nav-burger" aria-label="메뉴" data-i18n-aria-label="a11y.menu" aria-expanded="false" aria-controls="mobileMenu">☰</button>
       <div class="nav-actions">
         <div class="language-selector">
-          <button class="lang-button" id="langBtn">🌐 <span id="langLabel">Auto</span></button>
-          <div class="lang-menu" id="langMenu" hidden>
+          <button type="button" class="lang-button" id="langBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu">🌐 <span id="langLabel">Auto</span></button>
+          <div class="lang-menu" id="langMenu" role="menu" aria-labelledby="langBtn" hidden>
             <button data-lang="auto">🌐 Auto</button>
             <button data-lang="ko">🇰🇷 한국어</button>
             <button data-lang="en">🇺🇸 English</button>
@@ -100,11 +116,11 @@
   </nav>
 
   <!-- Main Content -->
-  <main>
+  <main data-linkify>
     <div class="page-header">
       <h1 data-i18n="supportPage.title">Purpleship 고객 지원</h1>
       <p class="subtitle" data-i18n="supportPage.subtitle">Purpleship 앱 이용 중 문의·버그 신고·삭제 요청·환불 안내를 한곳에 모았습니다.</p>
-      <p class="meta" data-i18n="supportPage.lastUpdated">최종 수정: 2026년 11월 27일</p>
+      <p class="meta" data-i18n="supportPage.lastUpdated">최종 수정: 2026년 12월 13일</p>
     </div>
 
     <div class="legal-card">
@@ -143,9 +159,15 @@
       <!-- Section 3: 데이터 삭제 요청 -->
       <div class="legal-section">
         <h2 data-i18n="supportPage.deletion.title">3. 데이터 삭제 요청</h2>
-        <p data-i18n="supportPage.deletion.p1">Squadron Rush와 Mural Meow는 계정이 없으며, 게임 진행 정보는 기기에만 저장됩니다. 앱을 삭제하면 기기에 저장된 데이터도 함께 삭제됩니다.</p>
-        <p data-i18n="supportPage.deletion.p2">광고를 위해 Google이 보유한 정보는 기기의 Google 설정(광고 ID 재설정·삭제)과 Google이 제공하는 도구에서 관리할 수 있습니다.</p>
-        <p data-i18n="supportPage.deletion.p3">회사가 보관 중인 문의 메일의 삭제를 원하시면 메일 제목을 “데이터 삭제 요청”으로 하여 captain@purpleship.io로 보내 주세요. 회사는 개인정보처리방침에 따라 지체 없이 처리합니다.</p>
+        <p data-i18n="supportPage.deletion.intro">데이터는 저장된 곳에 따라 삭제 방법이 다릅니다. 앱을 삭제하면 기기에 저장된 데이터는 지워지지만, 개인 클라우드·기기 백업, 광고 제공사가 처리한 정보, Purpleship 통계 서버의 기록, 문의 메일, 결제 기록은 아래와 같이 따로 처리됩니다.</p>
+        <ul>
+          <li data-i18n="supportPage.deletion.p1">기기에 저장된 데이터: Movit의 위치·이동 기록, Stampit의 회원권·스탬프 기록, Qnote의 노트, RoboEscape·Squadron Rush·Mural Meow의 게임 진행 정보는 기기에만 저장되며 Purpleship 서버로 전송되지 않습니다. 앱을 삭제하거나 앱 데이터를 지우면 기기에서 삭제됩니다. 회사는 이 데이터를 보관하지 않으므로 대신 삭제해 드릴 수 없습니다.</li>
+          <li data-i18n="supportPage.deletion.backup">개인 클라우드·기기 백업: 사용자가 선택한 백업(Movit의 Google Drive 백업, Stampit의 iCloud·Google Drive 백업, Qnote의 개인 클라우드 저장·파일 내보내기)과 기기 자동 백업(Squadron Rush·Mural Meow의 Android Google 계정 백업, Mural Meow의 iCloud·컴퓨터 백업)은 사용자 본인의 계정이나 컴퓨터에 저장되며 Purpleship으로 전송되지 않습니다. 앱을 삭제해도 백업본은 남을 수 있으므로 Google Drive, iCloud, 기기의 백업 설정에서 직접 삭제해 주세요. RoboEscape는 Android 자동 백업을 사용하지 않습니다.</li>
+          <li data-i18n="supportPage.deletion.p2">광고 제공사(Google) 정보: Movit, RoboEscape, Squadron Rush, Mural Meow의 광고 요청으로 Google이 처리하는 정보는 Google이 보관·관리합니다. Android에서는 기기 설정에서 광고 ID를 재설정하거나 삭제할 수 있고, iOS의 Movit은 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 추적 허용을 끌 수 있습니다. 그 밖의 정보는 Google 개인정보처리방침(https://policies.google.com/privacy)에 안내된 Google 도구에서 관리할 수 있습니다. 앱을 삭제하면 이후의 전송은 멈춥니다.</li>
+          <li data-i18n="supportPage.deletion.stats">Purpleship 통계: 앱 사용 통계와 웹사이트 이용 통계에 쓰이는 무작위 식별자는 앱을 삭제하거나 앱 데이터를 지우면(웹사이트는 브라우저의 사이트 데이터를 지우면) 기기에서 삭제됩니다. 다만 백업에서 기기를 복원하면 앱의 식별자가 새 기기로 이어질 수 있습니다. 통계 서버의 일별 기록에는 이름, 이메일, 위치 좌표가 포함되지 않으며, 통계 목적이 유지되는 동안 보관한 뒤 서비스 종료 등 목적이 달성되면 지체 없이 파기합니다.</li>
+          <li data-i18n="supportPage.deletion.p3">문의 메일: 회사가 보관 중인 문의 메일의 삭제를 원하시면 메일 제목을 “데이터 삭제 요청”으로 하여 captain@purpleship.io로 보내 주세요. 회사는 개인정보처리방침에 따라 지체 없이 처리합니다. 다만 소비자 불만·분쟁 처리 기록처럼 법령에 따라 보관해야 하는 기록(3년)은 그 기간이 지난 뒤 파기합니다.</li>
+          <li data-i18n="supportPage.deletion.payment">결제 기록: 앱 내 구매의 결제·주문 기록은 Google Play 또는 Apple이 보관하므로 해당 스토어에서 확인하거나 삭제를 요청해 주세요.</li>
+        </ul>
         <p><a href="/privacy/" data-i18n="supportPage.deletion.privacyLink">개인정보처리방침 보기</a></p>
       </div>
 
@@ -178,13 +200,17 @@
       <!-- Section 6: 앱별 개인정보 안내 -->
       <div class="legal-section">
         <h2 data-i18n="supportPage.appPrivacy.title">6. 앱별 개인정보 안내</h2>
-        <p data-i18n="supportPage.appPrivacy.intro">각 앱의 개인정보 처리 내용은 개인정보처리방침의 앱별 칸에서 확인할 수 있습니다.</p>
+        <p data-i18n="supportPage.appPrivacy.intro">각 앱과 웹사이트의 개인정보 처리 내용은 개인정보처리방침의 해당 칸에서 확인할 수 있습니다.</p>
         <ul>
-          <li><a href="/privacy/#muralmeow" data-i18n="supportPage.appPrivacy.muralmeow">Mural Meow</a></li>
-          <li><a href="/privacy/#squadronrush" data-i18n="supportPage.appPrivacy.squadronrush">Squadron Rush</a></li>
-          <li><a href="/privacy/#roboescape" data-i18n="supportPage.appPrivacy.roboescape">RoboEscape</a></li>
+          <li><a href="/privacy/#webStats" data-i18n="supportPage.appPrivacy.website">purpleship.io 웹사이트 (이용 통계)</a></li>
+          <li><a href="/privacy/#serviceStampit" data-i18n="supportPage.appPrivacy.stampit">Stampit</a></li>
           <li><a href="/privacy/#serviceMovit" data-i18n="supportPage.appPrivacy.movit">Movit</a></li>
+          <li><a href="/privacy/#serviceQnote" data-i18n="supportPage.appPrivacy.qnote">Qnote</a></li>
+          <li><a href="/privacy/#roboescape" data-i18n="supportPage.appPrivacy.roboescape">RoboEscape</a></li>
+          <li><a href="/privacy/#squadronrush" data-i18n="supportPage.appPrivacy.squadronrush">Squadron Rush</a></li>
+          <li><a href="/privacy/#muralmeow" data-i18n="supportPage.appPrivacy.muralmeow">Mural Meow</a></li>
         </ul>
+        <p data-i18n="supportPage.appPrivacy.contact">위 앱과 웹사이트에 관한 문의·삭제 요청은 메일 제목에 앱 이름을 적어 captain@purpleship.io로 보내 주세요.</p>
       </div>
 
     </div>
@@ -195,131 +221,6 @@
     </div>
   </main>
 
-  <!-- WebGL Shaders -->
-  <script id="vertexShader" type="x-shader/x-vertex">
-    attribute vec2 position;
-    void main() {
-      gl_Position = vec4(position, 0.0, 1.0);
-    }
-  </script>
-
-  <script id="fragmentShader" type="x-shader/x-fragment">
-    precision highp float;
-    uniform vec2 resolution;
-    uniform float time;
-    void main(){
-      vec2 uv = gl_FragCoord.xy / resolution.xy;
-      float aa = max(0.001, 3.0 / resolution.x);
-      float e1 = uv.x+sin(uv.y*5.0+time+2.0/2.0)/20.0-0.31;
-      float e2 = uv.x+sin(uv.y*5.0+time+3.0/2.5)/20.0-0.32;
-      float e3 = uv.x+sin(uv.y*5.0+time/3.0)/20.0-0.32;
-      float l1 = smoothstep(0.5-aa,0.5,e1) - smoothstep(0.5,0.5+aa,e1);
-      float l2 = smoothstep(0.5-aa,0.5,e2) - smoothstep(0.5,0.5+aa,e2);
-      float l3 = smoothstep(0.5-aa,0.5,e3) - smoothstep(0.5,0.5+aa,e3);
-      float l = l1 + l2 + l3;
-      gl_FragColor = vec4(l, l, l, 1.0);
-    }
-  </script>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', async () => {
-      await window.i18n.init();
-
-      // Nav scroll state
-      const nav = document.querySelector('.main-nav');
-      const bgCanvas = document.getElementById('bgCanvas');
-      window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) nav.classList.add('scrolled');
-        else nav.classList.remove('scrolled');
-        const fade = Math.max(0.3, 0.7 - window.scrollY / 2000);
-        bgCanvas.style.opacity = fade;
-      });
-
-      // Mobile menu toggle
-      const burger = document.querySelector('.nav-burger');
-      const panel = document.getElementById('mobileMenu');
-      if (burger && panel) {
-        burger.addEventListener('click', () => {
-          const isOpen = burger.getAttribute('aria-expanded') === 'true';
-          burger.setAttribute('aria-expanded', String(!isOpen));
-          if (panel.hasAttribute('hidden')) panel.removeAttribute('hidden');
-          else panel.setAttribute('hidden', '');
-        });
-      }
-
-      // WebGL
-      const canvas = document.getElementById('bgCanvas');
-      const gl = canvas.getContext('webgl');
-      function resizeCanvas() {
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
-        gl.viewport(0, 0, canvas.width, canvas.height);
-      }
-      window.addEventListener('resize', resizeCanvas);
-      resizeCanvas();
-
-      function createShader(type, source) {
-        const shader = gl.createShader(type);
-        gl.shaderSource(shader, source);
-        gl.compileShader(shader);
-        return shader;
-      }
-
-      const vertexShader = createShader(gl.VERTEX_SHADER, document.getElementById('vertexShader').textContent);
-      const fragmentShader = createShader(gl.FRAGMENT_SHADER, document.getElementById('fragmentShader').textContent);
-      const program = gl.createProgram();
-      gl.attachShader(program, vertexShader);
-      gl.attachShader(program, fragmentShader);
-      gl.linkProgram(program);
-      gl.useProgram(program);
-
-      const buffer = gl.createBuffer();
-      gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
-      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
-      const position = gl.getAttribLocation(program, 'position');
-      gl.enableVertexAttribArray(position);
-      gl.vertexAttribPointer(position, 2, gl.FLOAT, false, 0, 0);
-      const timeLocation = gl.getUniformLocation(program, 'time');
-      const resolutionLocation = gl.getUniformLocation(program, 'resolution');
-
-      function animate(time) {
-        time *= 0.001;
-        gl.uniform1f(timeLocation, time);
-        gl.uniform2f(resolutionLocation, canvas.width, canvas.height);
-        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-        requestAnimationFrame(animate);
-      }
-      requestAnimationFrame(animate);
-
-      // Language button
-      const btn = document.getElementById('langBtn');
-      const menu = document.getElementById('langMenu');
-      function setLabel(lang) {
-        const label = document.getElementById('langLabel');
-        if (!label) return;
-        const map = { ko:'한국어', en:'English', zh:'中文', ja:'日本語', es:'Español', fr:'Français', de:'Deutsch', ru:'Русский', ar:'العربية', hi:'हिन्दी', vi:'Tiếng Việt' };
-        label.textContent = map[lang] || 'Auto';
-      }
-      if (btn && menu) {
-        setLabel(document.documentElement.lang || 'auto');
-        btn.addEventListener('click', () => {
-          if (menu.hasAttribute('hidden')) menu.removeAttribute('hidden');
-          else menu.setAttribute('hidden', '');
-        });
-        menu.querySelectorAll('button[data-lang]').forEach(item => {
-          item.addEventListener('click', async () => {
-            let lang = item.getAttribute('data-lang');
-            if (lang === 'auto') lang = window.i18n.detectLanguage();
-            await window.i18n.changeLanguage(lang);
-            setLabel(lang);
-            menu.setAttribute('hidden', '');
-          });
-        });
-        document.addEventListener('click', (e) => {
-          if (!menu.contains(e.target) && !btn.contains(e.target)) menu.setAttribute('hidden', '');
-        });
-      }
-    });
-  </script>
+  <!-- WebGL 배경 · 내비게이션 · 언어 메뉴 · 링크화 · 번역 초기화: /scripts/common.js -->
 </body>
 </html>
