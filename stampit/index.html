@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" dir="ltr" data-i18n-title="hero.title hero.subtitle" data-i18n-description="hero.description">
 <head>
   <meta charset="UTF-8"/>
   <!-- Google Search Console 인증 -->
@@ -9,18 +9,26 @@
   <meta name="description" content="Stampit - 회원권 관리 앱. 선불 회원권, 쿠폰, 이용권 등 횟수 제한이 있는 상품을 간편하게 관리하는 스마트한 모바일 애플리케이션입니다.">
   <meta name="keywords" content="Stampit, 회원권 관리, 쿠폰 관리, 이용권, 횟수 관리, 모바일 앱, 선불 회원권, 멤버십">
   <meta name="author" content="Purpleship">
+  <link rel="canonical" href="https://purpleship.io/stampit/">
 
   <!-- Open Graph 태그 -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Purpleship">
+  <meta property="og:locale" content="ko_KR">
   <meta property="og:title" content="Stampit - 회원권 관리 앱">
   <meta property="og:description" content="선불 회원권, 쿠폰, 이용권 등 횟수 제한이 있는 상품을 간편하게 관리하는 스마트한 모바일 애플리케이션">
-  <meta property="og:image" content="https://purpleship.io/images/ic_stampit_alpha.png">
   <meta property="og:url" content="https://purpleship.io/stampit/">
+  <meta property="og:image" content="https://purpleship.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Purpleship 대표 이미지">
 
   <!-- Twitter 카드 -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Stampit - 회원권 관리 앱">
   <meta name="twitter:description" content="선불 회원권, 쿠폰, 이용권 등 횟수 제한이 있는 상품을 간편하게 관리하는 스마트한 모바일 애플리케이션">
-  <meta name="twitter:image" content="https://purpleship.io/images/ic_stampit_alpha.png">
+  <meta name="twitter:image" content="https://purpleship.io/images/og-image.png">
+  <meta name="twitter:image:alt" content="Purpleship 대표 이미지">
 
   <!-- 파비콘 -->
   <link rel="icon" href="../images/ic_stampit_alpha.png">
@@ -34,6 +42,10 @@
     "description": "회원권 및 이용권 관리 모바일 애플리케이션",
     "applicationCategory": "LifestyleApplication",
     "operatingSystem": "Android, iOS",
+    "sameAs": [
+      "https://play.google.com/store/apps/details?id=io.purpleship.stampit",
+      "https://apps.apple.com/app/id6753583567"
+    ],
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -57,16 +69,16 @@
   </script>
 
   <title>Stampit - 회원권 관리 앱</title>
-  <canvas id="bgCanvas"></canvas>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles/common.css">
-  <script src="../locales/i18n-loader.js"></script>
+  <script src="/locales/i18n-loader.js" defer></script>
+  <script src="/scripts/common.js" defer></script>
   <script src="/pulse.js" defer></script>
 
   <style>
-    body { --page-accent: var(--stampit-accent); }
+    body { --page-accent: var(--stampit-accent); --page-accent-ink: var(--stampit-accent-ink); }
 
     /* Shimmer animation */
     @keyframes textShimmer {
@@ -125,7 +137,7 @@
 
     .hero-text {
       flex: 1;
-      text-align: left;
+      text-align: start;
     }
 
     .hero-text h1 {
@@ -155,7 +167,7 @@
       color: var(--text-secondary);
       line-height: 1.8;
       text-shadow: none;
-      text-align: left;
+      text-align: start;
       max-width: 500px;
       margin-bottom: 0;
     }
@@ -169,8 +181,9 @@
       letter-spacing: -0.03em;
     }
 
+    /* 카드 폭이 좁아지면 3열 → 2열 → 1열로 자동 전환 (긴 번역 제목 잘림 방지) */
     .features-grid {
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
     }
 
     /* Download full-width banner */
@@ -216,26 +229,27 @@
       }
 
       .features-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
       }
     }
   </style>
 </head>
-<body>
+<body data-i18n-app="stampit">
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
   <!-- Navigation -->
   <nav class="main-nav">
     <div class="nav-container">
       <a href="../" class="nav-brand">
-        <img src="../images/ic_stampit_alpha.png" alt="Stampit" class="brand-icon">
+        <img src="../images/ic_stampit_alpha.png" alt="Stampit" class="brand-icon" width="32" height="32">
         <span class="brand-text" data-i18n="title">Stampit</span>
       </a>
-      <nav class="nav-menu">
-        <a href="../" data-i18n="nav.home">홈</a>
-        <a href="#download" data-i18n="nav.download">설치</a>
+      <nav class="nav-menu nav-menu--app">
+        <a href="../" class="nav-link-home" data-i18n="nav.home">홈</a>
+        <a href="#download" class="nav-install" data-i18n="nav.download">설치</a>
       </nav>
       <div class="language-selector">
-        <button class="lang-button" id="langBtn">🌐 <span id="langLabel">Auto</span></button>
-        <div class="lang-menu" id="langMenu" hidden>
+        <button type="button" class="lang-button" id="langBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu">🌐 <span id="langLabel">Auto</span></button>
+        <div class="lang-menu" id="langMenu" role="menu" aria-labelledby="langBtn" hidden>
           <button data-lang="auto">🌐 Auto</button>
           <button data-lang="ko">🇰🇷 한국어</button>
           <button data-lang="en">🇺🇸 English</button>
@@ -258,7 +272,7 @@
     <div class="hero-layout">
       <div class="hero-icon-area">
         <div class="app-icon-container sda-scale-reveal">
-          <img src="../images/ic_stampit_alpha.png" alt="Stampit App Icon" class="app-icon">
+          <img src="../images/ic_stampit_alpha.png" alt="Stampit App Icon" class="app-icon" width="180" height="180">
         </div>
       </div>
       <div class="hero-text">
@@ -275,33 +289,33 @@
     <div class="features-grid">
       <div class="feature-card sda-card-enter sda-delay-1">
         <span class="feature-icon">🎫</span>
-        <h3 class="feature-title" data-i18n="features.register.title">회원권 등록</h3>
-        <p class="feature-description" data-i18n="features.register.description">선불 회원권, 쿠폰, 이용권 등 다양한 종류의 회원권을 간편하게 등록하고 관리하세요.</p>
+        <h3 class="feature-title" data-i18n="features.register.title">회원권 등록 및 관리</h3>
+        <p class="feature-description" data-i18n="features.register.description">선불 결제한 회원권, 이용권, 쿠폰 등을 간편하게 등록하고 한 곳에서 관리하세요.</p>
       </div>
       <div class="feature-card sda-card-enter sda-delay-2">
         <span class="feature-icon">✅</span>
         <h3 class="feature-title" data-i18n="features.check.title">사용 체크</h3>
-        <p class="feature-description" data-i18n="features.check.description">회원권 사용 시 간편하게 체크하여 남은 횟수를 자동으로 차감합니다.</p>
+        <p class="feature-description" data-i18n="features.check.description">방문할 때마다 간편하게 체크하여 사용 횟수를 기록하고, 남은 횟수를 실시간으로 확인할 수 있습니다.</p>
       </div>
       <div class="feature-card sda-card-enter sda-delay-3">
         <span class="feature-icon">🔢</span>
-        <h3 class="feature-title" data-i18n="features.remaining.title">남은 횟수 관리</h3>
-        <p class="feature-description" data-i18n="features.remaining.description">각 회원권의 남은 횟수를 한눈에 확인하고 놓치지 않도록 관리합니다.</p>
+        <h3 class="feature-title" data-i18n="features.remaining.title">남은 횟수 확인</h3>
+        <p class="feature-description" data-i18n="features.remaining.description">각 회원권의 남은 횟수를 한눈에 파악하여 더 이상 헷갈리지 않게 관리할 수 있습니다.</p>
       </div>
       <div class="feature-card sda-card-enter sda-delay-4">
         <span class="feature-icon">📋</span>
-        <h3 class="feature-title" data-i18n="features.integration.title">통합 관리</h3>
-        <p class="feature-description" data-i18n="features.integration.description">여러 매장의 회원권을 한 곳에서 통합하여 체계적으로 관리할 수 있습니다.</p>
+        <h3 class="feature-title" data-i18n="features.integration.title">다양한 회원권 통합 관리</h3>
+        <p class="feature-description" data-i18n="features.integration.description">여러 종류의 회원권과 이용권을 한 앱에서 통합 관리하여 편리하게 확인할 수 있습니다.</p>
       </div>
       <div class="feature-card sda-card-enter sda-delay-5">
         <span class="feature-icon">⏰</span>
         <h3 class="feature-title" data-i18n="features.expiry.title">만료일 알림</h3>
-        <p class="feature-description" data-i18n="features.expiry.description">회원권 만료일이 다가오면 알림을 받아 소중한 이용권을 놓치지 마세요.</p>
+        <p class="feature-description" data-i18n="features.expiry.description">회원권 만료일이 다가오면 알림을 받아 유효기간을 놓치지 않고 활용할 수 있습니다.</p>
       </div>
       <div class="feature-card sda-card-enter sda-delay-6">
         <span class="feature-icon">📊</span>
-        <h3 class="feature-title" data-i18n="features.history.title">이용 내역</h3>
-        <p class="feature-description" data-i18n="features.history.description">회원권 사용 이력을 상세히 기록하고 통계로 확인할 수 있습니다.</p>
+        <h3 class="feature-title" data-i18n="features.history.title">사용 히스토리</h3>
+        <p class="feature-description" data-i18n="features.history.description">언제 어떤 회원권을 사용했는지 기록을 확인하고, 사용 패턴을 분석할 수 있습니다.</p>
       </div>
     </div>
   </div>
@@ -318,88 +332,11 @@
 
   <footer>
     <p><span data-i18n="footer.copyright">© 2025 Purpleship. All rights reserved.</span></p>
-    <p><span data-i18n="footer.contact">Contact: captain@purpleship.io</span></p>
+    <p><span data-i18n="footer.contact" data-linkify>문의: captain@purpleship.io</span></p>
     <p><a href="/privacy/" data-i18n="footer.privacy">개인정보처리방침</a></p>
     <p><a href="/terms/" data-i18n="footer.termsConditions">이용약관</a></p>
   </footer>
 
-  <!-- WebGL -->
-  <script id="vertexShader" type="x-shader/x-vertex">
-    attribute vec2 position;
-    void main() { gl_Position = vec4(position, 0.0, 1.0); }
-  </script>
-  <script id="fragmentShader" type="x-shader/x-fragment">
-    precision highp float;
-    uniform vec2 resolution;
-    uniform float time;
-    void main(){
-      vec2 uv = gl_FragCoord.xy / resolution.xy;
-      float aa = max(0.001, 3.0 / resolution.x);
-      float e1 = uv.x+sin(uv.y*5.0+time+2.0/2.0)/20.0-0.31;
-      float e2 = uv.x+sin(uv.y*5.0+time+3.0/2.5)/20.0-0.32;
-      float e3 = uv.x+sin(uv.y*5.0+time/3.0)/20.0-0.32;
-      float l1 = smoothstep(0.5-aa,0.5,e1) - smoothstep(0.5,0.5+aa,e1);
-      float l2 = smoothstep(0.5-aa,0.5,e2) - smoothstep(0.5,0.5+aa,e2);
-      float l3 = smoothstep(0.5-aa,0.5,e3) - smoothstep(0.5,0.5+aa,e3);
-      float l = l1 + l2 + l3;
-      gl_FragColor = vec4(l, l, l, 1.0);
-    }
-  </script>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', async () => {
-      await window.i18n.init('stampit');
-      // Scroll Animation Init
-      const SDA = CSS.supports('animation-timeline', 'view()');
-      const so = new IntersectionObserver(es => {
-        es.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
-      }, { threshold: SDA ? 0.05 : 0.15 });
-      document.querySelectorAll('.section').forEach(s => so.observe(s));
-      if (!SDA) {
-        const eo = new IntersectionObserver(es => {
-          es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in-view'); eo.unobserve(e.target); } });
-        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-        document.querySelectorAll('[class*="sda-"]').forEach(el => eo.observe(el));
-      }
-
-      // Nav scroll
-      const nav = document.querySelector('.main-nav');
-      const bgCanvas = document.getElementById('bgCanvas');
-      window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) nav.classList.add('scrolled');
-        else nav.classList.remove('scrolled');
-        bgCanvas.style.opacity = Math.max(0.3, 0.7 - window.scrollY / 2000);
-      });
-
-      // WebGL
-      const canvas = document.getElementById('bgCanvas');
-      const gl = canvas.getContext('webgl');
-      function resizeCanvas(){ canvas.width=window.innerWidth; canvas.height=window.innerHeight; gl.viewport(0,0,canvas.width,canvas.height); }
-      window.addEventListener('resize', resizeCanvas); resizeCanvas();
-      function createShader(type, source){ const s=gl.createShader(type); gl.shaderSource(s,source); gl.compileShader(s); return s; }
-      const vs=createShader(gl.VERTEX_SHADER, document.getElementById('vertexShader').textContent);
-      const fs=createShader(gl.FRAGMENT_SHADER, document.getElementById('fragmentShader').textContent);
-      const program=gl.createProgram(); gl.attachShader(program,vs); gl.attachShader(program,fs); gl.linkProgram(program); gl.useProgram(program);
-      const buffer=gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER,buffer);
-      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1,1,-1,-1,1,1,1]), gl.STATIC_DRAW);
-      const position=gl.getAttribLocation(program,'position'); gl.enableVertexAttribArray(position);
-      gl.vertexAttribPointer(position,2,gl.FLOAT,false,0,0);
-      const tLoc=gl.getUniformLocation(program,'time'), rLoc=gl.getUniformLocation(program,'resolution');
-      function animate(t){ t*=0.001; gl.uniform1f(tLoc,t); gl.uniform2f(rLoc,canvas.width,canvas.height); gl.drawArrays(gl.TRIANGLE_STRIP,0,4); requestAnimationFrame(animate); }
-      requestAnimationFrame(animate);
-
-      // Language
-      const btn=document.getElementById('langBtn'), menu=document.getElementById('langMenu');
-      function setLabel(lang){ const label=document.getElementById('langLabel'); if(!label)return; const map={ko:'한국어',en:'English',zh:'中文',ja:'日本語',es:'Español',fr:'Français',de:'Deutsch',ru:'Русский',ar:'العربية',hi:'हिन्दी',vi:'Tiếng Việt'}; label.textContent=map[lang]||'Auto'; }
-      if(btn&&menu){
-        setLabel(document.documentElement.lang||'auto');
-        btn.addEventListener('click',()=>{ if(menu.hasAttribute('hidden'))menu.removeAttribute('hidden'); else menu.setAttribute('hidden',''); });
-        menu.querySelectorAll('button[data-lang]').forEach(item=>{
-          item.addEventListener('click',async()=>{ let lang=item.getAttribute('data-lang'); if(lang==='auto')lang=window.i18n.detectLanguage(); await window.i18n.changeLanguage(lang,'stampit'); setLabel(lang); menu.setAttribute('hidden',''); });
-        });
-        document.addEventListener('click',(e)=>{ if(!menu.contains(e.target)&&!btn.contains(e.target))menu.setAttribute('hidden',''); });
-      }
-    });
-  </script>
+  <!-- WebGL 배경 · 내비게이션 · 언어 메뉴 · 번역 초기화: /scripts/common.js (앱 네임스페이스: body[data-i18n-app]) -->
 </body>
 </html>

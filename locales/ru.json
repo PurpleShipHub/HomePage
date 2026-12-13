@@ -1,7 +1,9 @@
 {
   "title": "Purpleship",
+  "a11y": {
+    "menu": "Меню"
+  },
   "nav": {
-    "apps": "Продукт",
     "privacy": "Политика конфиденциальности",
     "terms": "Условия использования",
     "refund": "Политика возврата",
@@ -9,15 +11,13 @@
   },
   "navMenu": {
     "movit": "Movit",
-    "stampit": "Stampit",
-    "worldcanvas": "WorldCanvas"
+    "stampit": "Stampit"
   },
   "products": {
     "title": "Наши продукты",
     "learnMore": "Подробнее",
     "movitSummary": "Исследуйте реальный мир и создайте свою собственную карту.",
-    "stampitSummary": "Умное управление абонементами, купонами и ваучерами.",
-    "worldcanvasSummary": "Рисуйте пиксели вместе с людьми со всего мира на общем холсте."
+    "stampitSummary": "Умно управляйте своими предоплаченными абонементами, купонами и ваучерами."
   },
   "description": {
     "line1": "Мы организация, которая открывает и разрабатывает приложения, которых нет в мире.",
@@ -46,8 +46,8 @@
         "description": "Точное GPS-наблюдение моментально открывает посещённые области и фиксирует каждый шаг."
       },
       "privacy": {
-        "title": "Полная защита конфиденциальности",
-        "description": "Все данные хранятся только на вашем устройстве; на серверах компании личная информация не сохраняется."
+        "title": "Ваши маршруты остаются на вашем устройстве",
+        "description": "Данные о местоположении и записи передвижений хранятся на вашем устройстве и не загружаются на серверы Purpleship. На сервер статистики Purpleship раз в день отправляется только статистика использования приложения (случайный идентификатор установки, версия приложения, операционная система и т. п.). Как обрабатываются данные при необязательном резервном копировании в Google Drive и в картографических и рекламных сервисах, объяснено в Политике конфиденциальности."
       },
       "record": {
         "title": "Личный журнал исследований",
@@ -56,7 +56,7 @@
     },
     "download": {
       "title": "Установить сейчас",
-      "description": "Установите Movit на Android и начните своё исследование!",
+      "description": "Установите Movit на Android и iOS уже сегодня и начните своё исследование!",
       "android": "Скачать для Android",
       "ios": "Скачать для iOS"
     },
@@ -64,8 +64,7 @@
       "copyright": "© 2025 Purpleship. Все права защищены.",
       "contact": "Контакт: captain@purpleship.io",
       "privacy": "Политика конфиденциальности",
-      "termsConditions": "Условия использования",
-      "refund": "Политика возврата"
+      "termsConditions": "Условия использования"
     }
   },
   "vision": {
@@ -80,109 +79,14 @@
     "line1": "Наше исследование только начинается.",
     "line2": "Свяжитесь с нами, если хотите вместе исследовать неизвестную вселенную.",
     "line3": "Мы приветствуем тех, кто увлечен открытием новых миров.",
-    "passionate": "Мы ждем увлеченных людей"
+    "passionate": "Предложения о сотрудничестве и идеи присылайте на captain@purpleship.io."
   },
   "donation": "Сделать Пожертвование",
   "footer": {
     "copyright": "© 2025 Purpleship. Все права защищены.",
     "contact": "Контакт: captain@purpleship.io",
-    "pricing": "Цены",
     "privacy": "Политика конфиденциальности",
-    "termsConditions": "Условия использования",
-    "refund": "Политика возврата"
-  },
-  "worldcanvas": {
-    "title": "WorldCanvas",
-    "nav": {
-      "home": "Главная",
-      "download": "Начать"
-    },
-    "hero": {
-      "title": "WorldCanvas",
-      "subtitle": "Совместный холст",
-      "description": "Размещайте пиксели на общем холсте с людьми со всего мира и вместе завершите произведение."
-    },
-    "features": {
-      "title": "Ключевые возможности",
-      "collab": {
-        "title": "Совместная работа в реальном времени",
-        "description": "Работайте одновременно на одном холсте с мгновенными обновлениями."
-      },
-      "palette": {
-        "title": "Палитра и пиксели",
-        "description": "Выбирайте цвета, ставьте пиксели и заполняйте огромный холст вместе с сообществом."
-      },
-      "fast": {
-        "title": "Быстрое управление",
-        "description": "Плавный интерфейс, чтобы быстро перемещаться и работать в нужной области."
-      }
-    },
-    "download": {
-      "title": "Начать сейчас",
-      "description": "WorldCanvas уже доступен. Размещайте свои пиксели на холсте, общем для людей со всего мира.",
-      "cta": "Открыть холст →"
-    },
-    "footer": {
-      "copyright": "© 2025 Purpleship. Все права защищены.",
-      "contact": "Контакт: captain@purpleship.io",
-      "pricing": "Цены",
-      "privacy": "Политика конфиденциальности",
-      "termsConditions": "Условия использования",
-      "refund": "Политика возврата"
-    }
-  },
-  "qroom": {
-    "hero": {
-      "title": "P2P-обмен файлами без следов",
-      "description": "Создайте комнату с 6-значным PIN-кодом и делитесь файлами. Ничего не сохраняется на серверах — файлы передаются напрямую между браузерами. Покиньте комнату, и все следы исчезнут."
-    },
-    "cta": "Использовать",
-    "nav": {
-      "home": "Главная",
-      "try": "Использовать"
-    }
-  },
-  "qnote": {
-    "hero": {
-      "title": "Мгновенная доска заметок для «прямо сейчас»",
-      "description": "Создайте 6‑значный код и поделитесь ссылкой — любой сможет писать и упорядочивать в одном пространстве. Никаких сложных настроек: быстро начали — легко завершили."
-    },
-    "tagline": "Создайте 6‑значный код и поделитесь ссылкой — любой сможет писать и упорядочивать в одном пространстве. Никаких сложных настроек: быстро начали — легко завершили.",
-    "cta": "Использовать",
-    "nav": {
-      "home": "Главная",
-      "try": "Использовать"
-    }
-  },
-  "pricingPage": {
-    "brand": "Purpleship",
-    "title": "Цены",
-    "subtitle": "Цены на пакеты виртуальной валюты (Purple) для WorldCanvas. (До запуска; могут измениться.)",
-    "lastUpdated": "Последнее обновление: 15 декабря 2025 г.",
-    "backToHome": "← Вернуться на главную",
-    "nav": {},
-    "plans": {
-      "starter": {
-        "title": "Starter",
-        "price": "$5",
-        "desc": "25 000 Purple"
-      },
-      "standard": {
-        "title": "Standard",
-        "price": "$30",
-        "desc": "150 000 Purple + 5% бонус (всего 157 500 Purple)"
-      },
-      "pro": {
-        "title": "Pro",
-        "price": "$50",
-        "desc": "250 000 Purple + 10% бонус (всего 275 000 Purple)"
-      },
-      "common": {
-        "li1": "Используется для расширения цветов/слотов палитры и т. п.",
-        "li2": "Используется для увеличения лимита массовой расстановки пикселей и т. п."
-      }
-    },
-    "note": "Указанные цены являются ориентировочными; итоговая сумма может отличаться в зависимости от налогов, курса валют и способа оплаты."
+    "termsConditions": "Условия использования"
   },
   "stampit": {
     "title": "Stampit",
@@ -192,14 +96,14 @@
     },
     "hero": {
       "title": "Stampit",
-      "subtitle": "Приложение для управления абонементами",
-      "description": "Умное мобильное приложение для простой организации предоплаченных абонементов, купонов и сертификатов с ограниченным количеством посещений. Храните все программы в одном месте и всегда знайте, сколько использований осталось."
+      "subtitle": "Приложение для учёта абонементов и карт",
+      "description": "Умное мобильное приложение для простого учёта ваших предоплаченных абонементов, купонов и сертификатов с ограниченным количеством посещений. Храните все свои абонементы в одном месте и всегда знайте, сколько использований осталось."
     },
     "features": {
       "title": "Ключевые возможности",
       "register": {
-        "title": "Регистрация и управление абонементами",
-        "description": "Легко регистрируйте и управляйте предоплаченными абонементами, ваучерами и купонами в одном месте."
+        "title": "Регистрация и учёт абонементов",
+        "description": "Легко добавляйте свои предоплаченные абонементы, ваучеры и купоны и храните их в одном месте."
       },
       "check": {
         "title": "Отметка использования",
@@ -232,30 +136,35 @@
       "copyright": "© 2025 Purpleship. Все права защищены.",
       "contact": "Контакт: captain@purpleship.io",
       "privacy": "Политика конфиденциальности",
-      "termsConditions": "Условия использования",
-      "refund": "Политика возврата"
+      "termsConditions": "Условия использования"
     }
   },
   "privacyPage": {
-    "brand": "Purpleship",
     "title": "Политика конфиденциальности Purpleship",
     "subtitle": "Политика в отношении сбора, использования и управления персональными данными для сервисов Purpleship.",
     "effectiveDate": "Дата вступления в силу: 10 ноября 2026 г.",
     "backToHome": "← Вернуться на главную",
     "section1": {
       "title": "1. Область применения и основные принципы",
-      "p1": "Данная политика применяется к Purpleship (далее \"Компания\") и всем сервисам, управляемым Компанией (например, Stampit, Movit, Qnote, WorldCanvas и др.).",
+      "p1": "Настоящая политика устанавливает стандарты обработки персональных данных, которые применяются в целом к веб-сайту purpleship.io и приложениям Movit, Stampit, Qnote, RoboEscape, Squadron Rush и Mural Meow, управляемым Purpleship (далее «Компания»).",
       "p2": "Компания собирает только минимально необходимые персональные данные для предоставления услуг. Специфические требования каждого сервиса указаны отдельно в разделе \"Уведомления для отдельных сервисов\"."
     },
     "section2": {
       "title": "2. Собираемая информация и цели использования (Общие)",
       "intro": "Компания собирает только минимально необходимую информацию для предоставления услуг и поддержки клиентов.",
-      "li1": "Использование веб-сайта: Журналы доступа, информация о браузере/ОС, история использования через cookies и аналогичные технологии (для статистики и улучшения сервиса)",
+      "li1": "Использование веб-сайта: Журналы доступа, информация о браузере/ОС, история использования сервиса через cookie Google Analytics и собственная статистика использования сайта Purpleship на основе случайного идентификатора в хранилище браузера (localStorage) (см. п. 2.2) — для статистики и улучшения сервиса",
       "li2": "Обработка запросов: Имя, email и содержание запроса, полученные через каналы связи (email и т.д.)",
       "li3": "Технические журналы: Журналы ошибок, информация об устройстве (модель, версия ОС и т.д.) для анализа стабильности",
       "analytics": {
         "title": "2.1 Инструменты веб/приложений аналитики",
-        "p1": "Мы можем собирать анонимизированную статистику использования с помощью аналитических инструментов, таких как Google Analytics. Мы применяем анонимизацию IP и не идентифицируем лиц напрямую."
+        "p1": "Сайт может собирать анонимизированную статистику использования с помощью Google Analytics (использует cookie). Мы применяем анонимизацию и псевдонимизацию IP-адресов и не идентифицируем лиц напрямую. Отдельно мы ведём собственную статистику использования сайта Purpleship, которая вместо cookie использует случайный идентификатор в хранилище браузера (localStorage); см. п. 2.2 ниже. Статистика использования приложений описана в разделе каждого приложения в п. 8."
+      },
+      "webStats": {
+        "title": "2.2 Статистика использования сайта (purpleship.io)",
+        "dates": "Опубликовано: 13 декабря 2026 г. · Применяется к главной странице и страницам Movit и Stampit на purpleship.io",
+        "p1": "Чтобы понимать, как посещают сайт, Компания использует собственный скрипт статистики (pulse.js) на главной странице и страницах Movit и Stampit сайта purpleship.io. При первом посещении скрипт создаёт случайный идентификатор (UUID, не формируемый на основе данных устройства или учётной записи) и сохраняет его не в cookie, а в localStorage вашего браузера (ключ: purpleship:pulse:install_id); чтобы отправлять данные только раз в день, он также сохраняет дату последней попытки отправки (UTC). Затем не чаще одного раза в сутки по UTC он отправляет этот идентификатор, фиксированное значение, обозначающее сайт Purpleship, строку версии сайта, определённое в браузере семейство операционной системы (android/ios/windows/macos/linux/other), значение платформы (web) и версию формата данных на сервер статистики Purpleship (pulse-api.purpleshiphub.workers.dev, работает на Cloudflare Workers и D1). Если хранилище браузера недоступно, данные не отправляются.",
+        "p2": "Сервер статистики не хранит IP-адрес. Вместо этого он сохраняет в виде ежедневной записи для каждого идентификатора код страны, определённый по IP-адресу в сети Cloudflare, а также семейство браузера, тип устройства (мобильное/планшет/настольное) и признак того, что страница открыта во встроенном в приложение webview, — всё это определяется по заголовку User-Agent запроса; исходная строка User-Agent не сохраняется. Запросы автоматических поисковых роботов исключаются из статистики. Содержимое страниц, посещённые URL, имена и адреса электронной почты не собираются.",
+        "p3": "Если очистить данные сайта (localStorage) в браузере, идентификатор будет удалён из браузера; при повторном посещении этих страниц будет создан новый. Ежедневные записи на сервере хранятся, пока сохраняется цель сбора статистики, и без промедления уничтожаются после её достижения, например при прекращении работы сервиса. Эта статистика ведётся отдельно от Google Analytics, описанного в п. 2.1."
       }
     },
     "section3": {
@@ -270,7 +179,7 @@
       "p1": "В принципе, Компания не предоставляет персональные данные пользователей третьим лицам. Однако данные могут быть предоставлены в исключительных случаях:",
       "li1": "Когда пользователь дал предварительное явное согласие",
       "li2": "Когда есть правовое основание или законный запрос от следственных органов",
-      "p2": "Information transfers by the external map and advertising services used by Movit on iOS, and by the optional Google Drive backup, are described separately in “Additional notice for Movit on iOS” below.",
+      "p2": "Передача информации внешними картографическими и рекламными сервисами, используемыми в Movit на iOS, а также при необязательном резервном копировании в Google Drive описана отдельно ниже, в разделе ‘Дополнительное уведомление для Movit на iOS’.",
       "p3": "Трансграничная передача данных компании Google LLC (США) через рекламный SDK приложения RoboEscape описана ниже в разделе ‘RoboEscape’.",
       "p4": "Трансграничная передача данных компании Google LLC (США) через рекламный SDK приложения Movit (iOS и Android) описана ниже в разделе ‘Movit’.",
       "p5": "Трансграничная передача данных компании Google LLC (США) через рекламный SDK приложения Squadron Rush (iOS и Android) описана ниже в разделе ‘Squadron Rush’.",
@@ -305,17 +214,17 @@
       "toggleDetails": "Подробнее",
       "collapseDetails": "Свернуть",
       "stampit": {
-        "title": "Stampit (Управление членством)",
-        "summary": "Приложение для управления членством и использованием купонов. Данные по умолчанию хранятся локально на устройстве.",
-        "li1": "Собираемая информация: Название магазина/членства, записи штампов/посещений, настройки уведомлений",
+        "title": "Stampit (Учёт абонементов)",
+        "summary": "Приложение для учёта ваших абонементов, купонов и оставшихся использований. Данные по умолчанию хранятся локально на устройстве.",
+        "li1": "Собираемая информация: Название магазина/абонемента, записи штампов/посещений, настройки уведомлений",
         "li2": "Место хранения: Хранится локально на устройстве пользователя и не передается на серверы Компании. Однако описанная ниже статистика использования приложения раз в день отправляется на сервер статистики Purpleship.",
         "li3": "Резервное копирование/Синхронизация: При выборе пользователем сохраняется в формате файла в личный iCloud/Google Drive.",
         "stats": {
-          "title": "Stampit app usage statistics (Android and iOS)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, Stampit sends once per day (by UTC date) on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and its version, the platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Test builds that are not production releases also send a build-environment label. Store and membership names, stamp and visit records, notification settings, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "Статистика использования приложения Stampit (Android и iOS)",
+          "dates": "Опубликовано: 11 декабря 2026 г. · Применяется начиная с версии приложения, в которой есть эта статистика",
+          "p1": "Чтобы понимать, как используется каждая версия, Stampit раз в день (по дате UTC) в дни, когда приложение открывается, отправляет на сервер статистики Purpleship: случайный идентификатор установки, созданный при первом запуске (не формируемый на основе данных устройства или учётной записи), версию приложения, операционную систему и её версию, платформу (Android/iOS) и версию формата данных. Тестовые сборки, не являющиеся официальными релизами, также отправляют метку среды сборки. Названия магазинов и абонементов, записи штампов и посещений, настройки уведомлений, рекламные идентификаторы и данные учётной записи не отправляются.",
+          "p2": "Сервер статистики не хранит IP-адрес. Вместе с ежедневной записью для каждого идентификатора установки он сохраняет код страны, определённый по IP-адресу подключения, и тип устройства, определённый по фиксированной идентификационной строке приложения. Сервер статистики работает на инфраструктуре Cloudflare.",
+          "p3": "Идентификатор установки удаляется с устройства при удалении приложения или очистке его данных, но может перейти на новое устройство при восстановлении устройства из резервной копии. Ежедневные записи на сервере хранятся, пока сохраняется цель сбора статистики, и без промедления удаляются после её достижения, например при прекращении работы сервиса."
         }
       },
       "movit": {
@@ -327,23 +236,23 @@
         "li4": "Резервное копирование/синхронизация: данные о местоположении сохраняются в личном облаке пользователя (например, Google Drive) только по его явному запросу.",
         "li5": "При использовании сторонних SDK карт или геолокации для навигации также применяется политика конфиденциальности соответствующего поставщика.",
         "ios": {
-          "title": "Additional notice for Movit on iOS",
-          "locationTitle": "Location records and optional backup",
-          "locationP1": "When you allow location access, Movit stores your movement records on your device. On iOS the app requests “While Using the App” location permission; while recording, it uses background location updates and the system location indicator. You can stop recording from the app menu or withdraw location permission in iOS Settings. Movement records are not uploaded to Purpleship servers. If you choose a Google Drive backup, the backup file is sent to your own Google Drive account.",
-          "mapTitle": "Map display — MapTiler",
-          "mapP1": "Movit displays the map with map tiles fetched from MapTiler’s servers. For this, the tile coordinates and zoom level of the map area being displayed, your IP address and an app identification string are sent to MapTiler. The purpose is to deliver the requested map images. The app does not upload your stored movement record files to MapTiler. The displayed map area may correspond to your current location. MapTiler’s privacy policy is available at https://www.maptiler.com/privacy-policy/.",
-          "adsTitle": "Advertising and consent management — Google",
-          "adsP1": "Movit uses Google AdMob banner ads, optional rewarded ads and the Google User Messaging Platform (UMP). Ad requests are sent to Google. The ad SDK processing items published by Google are: IP address and the approximate location derived from it, app- or developer-scoped device identifiers, ad impression, video view and interaction information, and error and performance information. The purposes are third-party ad delivery, measurement and analytics, and diagnosis and improvement of the ad SDK. Processing of each item depends on device permissions, consent status and Google’s ad processing. The app does not put GPS coordinates or stored movement records directly into ad requests.",
-          "adsP2": "The app updates consent information through UMP, shows any required form, and requests ads only once ad requests are allowed. If UMP requires a privacy options entry point, you can reopen it from the app menu. Purpleship does not use this advertising data for its own marketing or to promote other apps. Google’s data processing is governed by the Google Privacy Policy (https://policies.google.com/privacy).",
+          "title": "Дополнительное уведомление для Movit на iOS",
+          "locationTitle": "Записи о местоположении и необязательное резервное копирование",
+          "locationP1": "Если вы разрешаете доступ к местоположению, Movit хранит записи ваших передвижений на вашем устройстве. На iOS приложение запрашивает разрешение на доступ к геопозиции «При использовании приложения»; во время записи оно использует обновления местоположения в фоновом режиме и системный индикатор геолокации. Вы можете остановить запись в меню приложения или отозвать разрешение на доступ к геопозиции в Настройках iOS. Записи передвижений не загружаются на серверы Purpleship. Если вы выбираете резервное копирование в Google Drive, файл резервной копии отправляется в ваш собственный аккаунт Google Drive.",
+          "mapTitle": "Отображение карты — MapTiler",
+          "mapP1": "Movit отображает карту с помощью картографических тайлов, загружаемых с серверов MapTiler. Для этого в MapTiler передаются координаты тайлов и уровень масштаба отображаемой области карты, ваш IP-адрес и идентификационная строка приложения. Цель — доставка запрошенных изображений карты. Приложение не загружает в MapTiler сохранённые у вас файлы с записями передвижений. Отображаемая область карты может соответствовать вашему текущему местоположению. Политика конфиденциальности MapTiler (https://www.maptiler.com/privacy-policy/) доступна на его сайте.",
+          "adsTitle": "Реклама и управление согласием — Google",
+          "adsP1": "Movit использует баннерную рекламу Google AdMob, необязательную рекламу с вознаграждением и Google User Messaging Platform (UMP). Рекламные запросы отправляются в Google. Элементы обработки рекламным SDK, опубликованные Google: IP-адрес и определённое по нему приблизительное местоположение, идентификаторы устройства в рамках приложения или разработчика, сведения о показах рекламы, просмотрах видео и взаимодействиях, а также сведения об ошибках и производительности. Цели: показ, измерение и анализ рекламы третьих лиц, а также диагностика и улучшение рекламного SDK. Обработка каждого элемента зависит от разрешений устройства, статуса согласия и способа обработки рекламных данных Google. Приложение не передаёт GPS-координаты и сохранённые записи передвижений напрямую в рекламных запросах.",
+          "adsP2": "Приложение обновляет сведения о согласии через UMP, показывает необходимую форму и запрашивает рекламу только после того, как рекламные запросы разрешены. Если UMP требует точку входа в параметры конфиденциальности, вы можете снова открыть её из меню приложения. Purpleship не использует эти рекламные данные для собственного маркетинга или продвижения других приложений. Обработка данных Google регулируется Политикой конфиденциальности Google (https://policies.google.com/privacy).",
           "transferTitle": "Трансграничная передача — Google (iOS)",
           "transfer": "Получатель — Google LLC (США; вопросы конфиденциальности: https://support.google.com/policies/contact/general_privacy_form). Передаются указанные выше данные рекламного SDK (IP-адрес и определённое по нему приблизительное местоположение, идентификаторы устройства в рамках приложения или разработчика, показы рекламы, просмотры видео и взаимодействия, данные об ошибках и производительности), а также рекламный идентификатор (IDFA), если вы разрешили отслеживание. Цели: показ, измерение и анализ рекламы, а также диагностика и улучшение рекламного SDK. Данные передаются по сети при запросе рекламы во время использования приложения и хранятся согласно правилам Google (https://policies.google.com/technologies/retention). Компания осуществляет эту передачу, раскрывая эти сведения в настоящей политике (п. 3 ч. 1 ст. 28-8 「개인정보 보호법」 (Закон о защите персональной информации)).",
           "refuse": "Как отказаться и к чему это приведёт: (1) Выберите «Попросить приложение не отслеживать» при первом запросе или отключите отслеживание для Movit в Настройки iOS > Конфиденциальность и безопасность > Отслеживание. Тогда рекламный идентификатор (IDFA) не передаётся, а персонализированная реклама ограничивается. Однако часть данных, например IP-адрес и диагностические данные, по-прежнему отправляется при запросе рекламы; приложением можно пользоваться. (2) Если удалить приложение, вся передача прекращается."
         },
         "stats": {
-          "title": "Movit app usage statistics (Android and iOS)",
-          "p1": "To understand how each version is used, Movit sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Movement records, GPS location coordinates, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is removed from the device when the app is deleted or its data is cleared. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "Статистика использования приложения Movit (Android и iOS)",
+          "p1": "Чтобы понимать, как используется каждая версия, Movit раз в день в дни, когда приложение открывается, отправляет на сервер статистики Purpleship: случайный идентификатор установки, созданный при первом запуске (не формируемый на основе данных устройства или учётной записи), версию приложения, операционную систему и платформу (Android/iOS) и версию формата данных. Записи передвижений, GPS-координаты местоположения, рекламные идентификаторы и данные учётной записи не отправляются.",
+          "p2": "Сервер статистики не хранит IP-адрес. Вместе с ежедневной записью для каждого идентификатора установки он сохраняет код страны, определённый по IP-адресу подключения, и тип устройства, определённый по фиксированной идентификационной строке приложения. Сервер статистики работает на инфраструктуре Cloudflare.",
+          "p3": "Идентификатор установки удаляется с устройства при удалении приложения или очистке его данных. Ежедневные записи на сервере хранятся, пока сохраняется цель сбора статистики, и без промедления удаляются после её достижения, например при прекращении работы сервиса."
         },
         "android": {
           "ads": "Реклама (Android): приложение для Android содержит Google Mobile Ads SDK (AdMob) и Google User Messaging Platform (UMP) и показывает рекламу.",
@@ -373,11 +282,11 @@
         "analytics": "Инструменты аналитики: аналитика сайта из раздела 2.1, например Google Analytics, относится к веб-сайту, а не к приложению RoboEscape. Игровой журнал приложения остаётся на устройстве и не передаётся. Статистика использования приложения, отправляемая на сервер статистики Purpleship, описана ниже.",
         "inAppLink": "Уведомление в приложении: ссылка на эту политику будет добавлена на экран настроек приложения.",
         "stats": {
-          "title": "RoboEscape app usage statistics (Android)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, RoboEscape sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "Статистика использования приложения RoboEscape (Android)",
+          "dates": "Опубликовано: 11 декабря 2026 г. · Применяется начиная с версии приложения, в которой есть эта статистика",
+          "p1": "Чтобы понимать, как используется каждая версия, RoboEscape раз в день в дни, когда приложение открывается, отправляет на сервер статистики Purpleship: случайный идентификатор установки, созданный при первом запуске (не формируемый на основе данных устройства или учётной записи), версию приложения, операционную систему и платформу (Android) и версию формата данных. Прогресс игры, записи о прохождении, рекламные идентификаторы и данные учётной записи не отправляются.",
+          "p2": "Сервер статистики не хранит IP-адрес. Вместе с ежедневной записью для каждого идентификатора установки он сохраняет код страны, определённый по IP-адресу подключения, и тип устройства, определённый по фиксированной идентификационной строке приложения. Сервер статистики работает на инфраструктуре Cloudflare.",
+          "p3": "Идентификатор установки удаляется с устройства при удалении приложения или очистке его данных, но может перейти на новое устройство при восстановлении устройства из резервной копии. Ежедневные записи на сервере хранятся, пока сохраняется цель сбора статистики, и без промедления удаляются после её достижения, например при прекращении работы сервиса."
         }
       },
       "squadronrush": {
@@ -396,11 +305,11 @@
         "analytics": "Инструменты аналитики: аналитика сайта из раздела 2.1, например Google Analytics, относится к веб-сайту, а не к приложению Squadron Rush. К приложению не подключён ни один сторонний сервис аналитики, и оно не отправляет игровые данные. Статистика использования приложения, отправляемая на сервер статистики Purpleship, описана ниже.",
         "inAppLink": "Уведомление в приложении: экран настроек приложения содержит ссылку на этот раздел (https://purpleship.io/privacy/#squadronrush). Обращения можно направлять по контакту, указанному в разделе 9 (captain@purpleship.io).",
         "stats": {
-          "title": "Squadron Rush app usage statistics (Android and iOS)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, Squadron Rush sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "Статистика использования приложения Squadron Rush (Android и iOS)",
+          "dates": "Опубликовано: 11 декабря 2026 г. · Применяется начиная с версии приложения, в которой есть эта статистика",
+          "p1": "Чтобы понимать, как используется каждая версия, Squadron Rush раз в день в дни, когда приложение открывается, отправляет на сервер статистики Purpleship: случайный идентификатор установки, созданный при первом запуске (не формируемый на основе данных устройства или учётной записи), версию приложения, операционную систему и платформу (Android/iOS) и версию формата данных. Прогресс игры, записи о прохождении, рекламные идентификаторы и данные учётной записи не отправляются.",
+          "p2": "Сервер статистики не хранит IP-адрес. Вместе с ежедневной записью для каждого идентификатора установки он сохраняет код страны, определённый по IP-адресу подключения, и тип устройства, определённый по фиксированной идентификационной строке приложения. Сервер статистики работает на инфраструктуре Cloudflare.",
+          "p3": "Идентификатор установки удаляется с устройства при удалении приложения или очистке его данных, но может перейти на новое устройство при восстановлении устройства из резервной копии. Ежедневные записи на сервере хранятся, пока сохраняется цель сбора статистики, и без промедления удаляются после её достижения, например при прекращении работы сервиса."
         }
       },
       "muralmeow": {
@@ -419,11 +328,11 @@
         "analytics": "Инструменты аналитики: аналитика сайта из раздела 2.1, например Google Analytics, относится к веб-сайту, а не к приложению Mural Meow. В приложении нет сторонних SDK аналитики и отчётов о сбоях; Unity Analytics, отчёты о сбоях и отчёты о производительности в проекте отключены. Статистика использования приложения, отправляемая на сервер статистики Purpleship, описана ниже.",
         "inAppLink": "Уведомление в приложении: экран настроек приложения содержит ссылку на этот раздел (https://purpleship.io/privacy/#muralmeow). Информация о поддержке доступна по адресу https://purpleship.io/support/; обращения можно направлять по контакту, указанному в разделе 9 (captain@purpleship.io).",
         "stats": {
-          "title": "Mural Meow app usage statistics (Android and iOS)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, Mural Meow sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "Статистика использования приложения Mural Meow (Android и iOS)",
+          "dates": "Опубликовано: 11 декабря 2026 г. · Применяется начиная с версии приложения, в которой есть эта статистика",
+          "p1": "Чтобы понимать, как используется каждая версия, Mural Meow раз в день в дни, когда приложение открывается, отправляет на сервер статистики Purpleship: случайный идентификатор установки, созданный при первом запуске (не формируемый на основе данных устройства или учётной записи), версию приложения, операционную систему и платформу (Android/iOS) и версию формата данных. Прогресс игры, записи о прохождении, рекламные идентификаторы и данные учётной записи не отправляются.",
+          "p2": "Сервер статистики не хранит IP-адрес. Вместе с ежедневной записью для каждого идентификатора установки он сохраняет код страны, определённый по IP-адресу подключения, и тип устройства, определённый по фиксированной идентификационной строке приложения. Сервер статистики работает на инфраструктуре Cloudflare.",
+          "p3": "Идентификатор установки удаляется с устройства при удалении приложения или очистке его данных, но может перейти на новое устройство при восстановлении устройства из резервной копии. Ежедневные записи на сервере хранятся, пока сохраняется цель сбора статистики, и без промедления удаляются после её достижения, например при прекращении работы сервиса."
         }
       }
     },
@@ -452,20 +361,15 @@
       "li6": "Опубликовано 14 ноября 2026 г.: добавлен раздел Squadron Rush",
       "li7": "Опубликовано 27 ноября 2026 г.: добавлен раздел Mural Meow",
       "li8": "Опубликовано 11 декабря 2026 г.: дополнительное уведомление о статистике использования приложений Mural Meow, Squadron Rush и RoboEscape",
-      "li9": "Опубликовано 11 декабря 2026 г.: дополнительное уведомление о статистике использования приложения Stampit"
+      "li9": "Опубликовано 11 декабря 2026 г.: дополнительное уведомление о статистике использования приложения Stampit",
+      "li10": "Опубликовано 13 декабря 2026 г.: добавлено уведомление о статистике использования сайта (purpleship.io); обновлён абзац об области применения"
     }
   },
   "termsPage": {
-    "brand": "Purpleship",
     "title": "Условия использования Purpleship",
     "subtitle": "Эти условия регулируют использование веб-сайта Purpleship и связанных услуг.",
     "effectiveDate": "Дата вступления в силу: 15 декабря 2025 г.",
     "backToHome": "← Вернуться на главную",
-    "nav": {
-      "privacy": "Политика конфиденциальности",
-      "refund": "Политика возврата",
-      "pricing": "Цены"
-    },
     "section1": {
       "title": "1. Информация о компании",
       "li1": "Юридическое название: Purpleship",
@@ -487,7 +391,7 @@
     },
     "section5": {
       "title": "5. Отказ от ответственности и ограничение ответственности",
-      "p1": "В пределах, разрешенных законом, мы можем ограничить ответственность за косвенный или косвенный ущерб. Сервис может предоставляться «как есть»."
+      "p1": "В пределах, разрешенных законом, мы можем ограничить ответственность за косвенный или сопутствующий ущерб. Сервис может предоставляться «как есть»."
     },
     "section6": {
       "title": "6. Изменения условий",
@@ -498,33 +402,25 @@
       "p1": "Этот раздел устанавливает основные принципы, которые обычно применяются к платным услугам, предоставляемым Purpleship.",
       "li1": "Платежи обрабатываются через надежных сторонних поставщиков платежных услуг.",
       "li2": "Для политик возврата, пожалуйста, обратитесь к отдельной странице Политики возврата.",
-      "li3": "Конкретные условия покупки, виртуальная валюта и детали предоставления для каждой услуги регулируются условиями покупки этой услуги, которые имеют приоритет над этими условиями.",
-      "p2": "Условия покупки по услуге:",
-      "worldcanvas": {
-        "title": "WorldCanvas",
-        "desc": "Подробные условия покупки платных продуктов и виртуальной валюты (Purple) в WorldCanvas.",
-        "link": "Просмотреть условия покупки →"
-      }
+      "li3": "Конкретные условия покупки, виртуальная валюта и детали предоставления для каждой услуги регулируются условиями покупки этой услуги, которые имеют приоритет над этими условиями."
     }
   },
   "refundPage": {
-    "brand": "Purpleship",
     "title": "Политика возврата Purpleship",
     "subtitle": "Эта политика описывает правила возврата/отзыва для платных предметов и виртуальной валюты (например, Purple).",
     "effectiveDate": "Дата вступления в силу: 10 января 2026 г.",
     "backToHome": "← Вернуться на главную",
-    "nav": {
-      "terms": "Условия использования",
-      "privacy": "Политика конфиденциальности",
-      "pricing": "Цены"
-    },
     "section1": {
-      "title": "1. Сфера применения",
-      "p1": "Эта политика применяется ко всем платным услугам, предоставляемым Purpleship, включая WorldCanvas. Все платежи обрабатываются Paddle.com в качестве Merchant of Record, обеспечивая безопасную обработку платежей и защиту прав потребителей."
+      "title": "1. Сфера применения и возвраты по каналам покупки",
+      "p1": "Эта политика описывает правила возврата за платные предметы, предлагаемые Purpleship (покупки в приложениях и покупки на сайте). Платежи и возвраты обрабатываются следующим образом в зависимости от того, где вы совершили покупку.",
+      "li1": "Покупки в Apple App Store (встроенные покупки на iOS): платёж и возврат обрабатывает Apple. Запросите возврат на странице Apple «Сообщить о проблеме» (https://reportaproblem.apple.com). Предоставление возврата и сроки его рассмотрения определяются правилами Apple.",
+      "li2": "Покупки в Google Play (встроенные покупки на Android): платёж и возврат обрабатывает Google Play. Запросите возврат через Справочный центр Google Play (https://support.google.com/googleplay/answer/2479637) в соответствии с правилами возврата Google Play.",
+      "li3": "Покупки на сайте (Paddle): для товаров, купленных на нашем сайте через Paddle, Paddle.com выступает в качестве Merchant of Record и занимается платежами, налогами и возвратами. Возвраты обрабатываются в соответствии с условиями Paddle для покупателей и разделами 2–5 ниже.",
+      "p2": "14-дневная гарантия возврата, дополнительные случаи возврата, ограничения и способы запроса из разделов 2–5 ниже применяются к покупкам на сайте через Paddle. Покупки в App Store и Google Play регулируются правилами возврата соответствующего магазина; только если процедура магазина не решила проблему, напишите на captain@purpleship.io, указав данные заказа."
     },
     "section2": {
-      "title": "2. 14-дневная гарантия возврата",
-      "highlight": "Вы можете запросить возврат в течение 14 дней с даты покупки без указания причин.",
+      "title": "2. 14-дневная гарантия возврата (покупки на сайте)",
+      "highlight": "Для покупок на сайте через Paddle вы можете запросить возврат в течение 14 дней с даты покупки без указания причин.",
       "p1": "Период возврата истекает через 14 дней после даты завершения платежа. Чтобы уложиться в срок отмены, достаточно отправить запрос на возврат до истечения 14-дневного периода.",
       "p2": "Эта гарантия возврата предназначена для защиты прав потребителей и применяется к первоначальным покупкам."
     },
@@ -542,26 +438,18 @@
     },
     "section5": {
       "title": "5. Как запросить возврат",
-      "intro": "Чтобы запросить возврат, воспользуйтесь одним из следующих способов:",
-      "li1": "Служба поддержки Paddle: Запросите возврат напрямую на paddle.net",
-      "li2": "Электронная почта: Свяжитесь с captain@purpleship.io с деталями покупки (квитанция/информация об оплате)",
+      "intro": "Запросите возврат способом, соответствующим каналу вашей покупки:",
+      "li1": "Покупки на сайте (Paddle) — служба поддержки Paddle: запросите возврат напрямую на paddle.net",
+      "li2": "Покупки на сайте (Paddle) — электронная почта: свяжитесь с captain@purpleship.io, указав данные покупки (квитанция/платёжные данные)",
+      "li3": "Покупки в App Store и Google Play: воспользуйтесь процедурой возврата соответствующего магазина, описанной выше в разделе 1.",
       "p1": "Для немедленной обработки при запросе возврата укажите адрес электронной почты, использованный при покупке, и платежную информацию.",
-      "p2": "Мы рассмотрим и ответим в разумные сроки. Время завершения возврата может варьироваться в зависимости от способа оплаты/поставщика."
-    },
-    "section6": {
-      "title": "6. Политики возврата для конкретных услуг",
-      "intro": "В зависимости от сервиса могут применяться различные политики возврата.",
-      "worldcanvas": {
-        "title": "WorldCanvas",
-        "desc": "Дополнительные сведения о покупках WorldCanvas и обработке платежей Paddle.",
-        "link": "Подробнее →"
-      }
+      "p2": "Мы рассмотрим и ответим в разумные сроки. Время завершения возврата может варьироваться в зависимости от способа оплаты."
     }
   },
   "supportPage": {
     "title": "Поддержка Purpleship",
     "subtitle": "Вопросы, сообщения об ошибках, запросы на удаление и информация о возврате средств для приложений Purpleship — всё в одном месте.",
-    "lastUpdated": "Последнее обновление: 27 ноября 2026 г.",
+    "lastUpdated": "Последнее обновление: 13 декабря 2026 г.",
     "backToHome": "← Вернуться на главную",
     "contact": {
       "title": "1. Связаться с нами",
@@ -586,9 +474,13 @@
     },
     "deletion": {
       "title": "3. Запросы на удаление данных",
-      "p1": "В Squadron Rush и Mural Meow нет учётных записей, а прогресс игры хранится только на вашем устройстве. При удалении приложения удаляются и данные, сохранённые на устройстве.",
-      "p2": "Данными, которые Google хранит для рекламы, можно управлять в настройках Google на устройстве (сброс или удаление рекламного идентификатора) и с помощью инструментов, которые предоставляет Google.",
-      "p3": "Чтобы мы удалили хранящиеся у нас письма с обращениями, отправьте запрос на captain@purpleship.io с темой «Запрос на удаление данных» (데이터 삭제 요청). Мы обработаем его без промедления в соответствии с нашей Политикой конфиденциальности.",
+      "intro": "Порядок удаления данных зависит от места их хранения. Удаление приложения удаляет данные, хранящиеся на устройстве, но личные облачные и резервные копии устройства, информация, обрабатываемая рекламным провайдером, записи на сервере статистики Purpleship, письма с обращениями и платёжные записи обрабатываются отдельно, как описано ниже.",
+      "p1": "Данные на вашем устройстве: записи о местоположении и передвижениях Movit, записи Stampit об абонементах и штампах, заметки Qnote и игровой прогресс в RoboEscape, Squadron Rush и Mural Meow хранятся только на вашем устройстве и не отправляются на серверы Purpleship. Они удаляются с устройства, когда вы удаляете приложение или очищаете его данные. Поскольку эти данные не хранятся у Компании, мы не можем удалить их за вас.",
+      "backup": "Личное облако и резервные копии устройства: резервные копии, которые вы создаёте по своему выбору (резервная копия Movit в Google Drive, резервная копия Stampit в iCloud/Google Drive, личное облачное хранилище Qnote или экспорт в файл), и автоматические резервные копии устройства (резервная копия аккаунта Google на Android для Squadron Rush и Mural Meow, а также резервная копия iCloud или на компьютере для Mural Meow) хранятся в вашем собственном аккаунте или на вашем компьютере и не отправляются в Purpleship. Резервные копии могут сохраниться после удаления приложения, поэтому удалите их самостоятельно в Google Drive, iCloud или в настройках резервного копирования устройства. RoboEscape не использует автоматическое резервное копирование Android.",
+      "p2": "Информация у рекламного провайдера (Google): информация, которую Google обрабатывает через рекламные запросы в Movit, RoboEscape, Squadron Rush и Mural Meow, хранится и управляется Google. На Android можно сбросить или удалить рекламный идентификатор в настройках устройства; для Movit на iOS можно отключить отслеживание в Настройки > Конфиденциальность и безопасность > Отслеживание. Другой информацией можно управлять с помощью инструментов Google, описанных в Политике конфиденциальности Google (https://policies.google.com/privacy). После удаления приложения дальнейшая передача прекращается.",
+      "stats": "Статистика Purpleship: случайные идентификаторы, используемые для статистики использования приложений и сайта, удаляются с вашего устройства, когда вы удаляете приложение или очищаете его данные (для сайта — когда вы очищаете данные сайта в браузере). Однако идентификатор приложения может перейти на новое устройство, если оно восстанавливается из резервной копии. Ежедневные записи на сервере статистики не содержат имён, адресов электронной почты и координат местоположения; они хранятся, пока сохраняется цель сбора статистики, и без промедления уничтожаются после её достижения, например при прекращении работы сервиса.",
+      "p3": "Письма с обращениями: чтобы мы удалили хранящиеся у нас письма с обращениями, отправьте запрос на captain@purpleship.io с темой «Запрос на удаление данных» (데이터 삭제 요청). Мы обработаем его без промедления в соответствии с нашей Политикой конфиденциальности. Однако записи, которые необходимо хранить по закону, например записи о жалобах потребителей или урегулировании споров (3 года), уничтожаются по истечении этого срока.",
+      "payment": "Платёжные записи: записи о платежах и заказах по встроенным покупкам хранит Google Play или Apple, поэтому проверьте их или запросите удаление в соответствующем магазине.",
       "privacyLink": "Открыть Политику конфиденциальности"
     },
     "refund": {
@@ -621,90 +513,15 @@
     },
     "appPrivacy": {
       "title": "6. Информация о конфиденциальности по приложениям",
-      "intro": "Как каждое приложение обрабатывает персональные данные, описано в соответствующем разделе Политики конфиденциальности.",
-      "muralmeow": "Mural Meow",
-      "squadronrush": "Squadron Rush",
+      "intro": "Как каждое приложение и сайт обрабатывают персональные данные, описано в соответствующем разделе Политики конфиденциальности.",
+      "website": "Сайт purpleship.io (статистика использования)",
+      "stampit": "Stampit",
+      "movit": "Movit",
+      "qnote": "Qnote",
       "roboescape": "RoboEscape",
-      "movit": "Movit"
-    }
-  },
-  "worldcanvasTermsPage": {
-    "brand": "WorldCanvas",
-    "title": "Условия покупки WorldCanvas",
-    "subtitle": "Этот раздел устанавливает дополнительные условия покупки и использования платных продуктов и виртуальной валюты (Purple) в WorldCanvas.",
-    "effectiveDate": "Дата вступления в силу: 15 декабря 2025 г.",
-    "backToTerms": "← Вернуться к условиям",
-    "section1": {
-      "title": "1. Определения",
-      "d1": "«Платные продукты» означают цифровой контент, разрешения или виртуальную валюту, предоставляемые через оплату.",
-      "d2": "«Purple» относится к виртуальной валюте (баллы/кредиты), которая может использоваться в сервисах WorldCanvas и не может быть обменяна на наличные.",
-      "d3": "«Потребление» означает использование Purple для покупки функций/предметов или увеличения лимитов использования."
-    },
-    "section2": {
-      "title": "2. Использование Purple",
-      "p1": "Пользователи могут приобрести Purple для использования функций в WorldCanvas. Конкретные варианты использования отображаются в интерфейсе сервиса.",
-      "li1": "Пример: расширение цвета палитры (слот палитры)",
-      "li2": "Пример: увеличение «лимита размещения пикселей» для массового размещения пикселей",
-      "li3": "Пример: другие платные предметы/функции (могут быть добавлены в будущем)"
-    },
-    "section3": {
-      "title": "3. Оплата и доставка",
-      "p1": "Цены, содержание, способы оплаты и время выставления счетов отображаются в процессе покупки. Purple или разрешения предоставляются немедленно (или в разумные сроки) после оплаты.",
-      "li1": "Платежи могут обрабатываться через сторонних поставщиков платежных услуг.",
-      "li2": "История покупок и детали платежа могут быть проверены в сервисе или в квитанции об оплате.",
-      "li3": "Для получения подробной информации о ценах см. страницу с ценами."
-    },
-    "section4": {
-      "title": "4. Отзыв (возвраты) и исключения",
-      "p1": "Цифровой контент/виртуальная валюта могут быть доступны для использования сразу после предоставления, и отзыв может быть ограничен в пределах, разрешенных законом. Однако возвраты или компенсации могут быть предоставлены в следующих случаях:",
-      "li1": "Случаи, когда есть вина компании (недоставка, неправильная доставка и т.д.)",
-      "li2": "Случаи с законными причинами (ошибки оплаты, двойные платежи и т.д.)",
-      "li3": "Случаи, требуемые законом",
-      "li4": "Если Purple уже был потреблен, обработка может исключить потребленную часть (в пределах, не ограниченных законом).",
-      "li5": "Для получения подробной политики возврата см. страницу политики возврата."
-    },
-    "section5": {
-      "title": "5. Платежи несовершеннолетних",
-      "p1": "Платежи несовершеннолетних могут требовать согласия законного опекуна, и запросы на отмену (возврат) могут быть возможны в соответствии с законом."
-    },
-    "section6": {
-      "title": "6. Ограничения использования и восстановление",
-      "p1": "Если подтверждаются мошеннические платежи, взлом/злоупотребление или нарушения условий, мы можем восстановить предоставленные Purple/разрешения или ограничить использование аккаунта в соответствии с применимыми законами и политиками сервиса."
-    }
-  },
-  "worldcanvasRefundPage": {
-    "brand": "WorldCanvas",
-    "title": "Политика возврата WorldCanvas",
-    "subtitle": "Информация о возврате через платежную систему Paddle",
-    "effectiveDate": "Дата вступления в силу: 1 января 2026 г.",
-    "backToRefund": "← Вернуться к политике возврата",
-    "section1": {
-      "title": "1. Обработка платежей",
-      "p1": "Все платежи для WorldCanvas обрабатываются Paddle.com в качестве Merchant of Record (продавца). Paddle — авторизованный поставщик платежных услуг, который обрабатывает платежи, налоги и возвраты.",
-      "p2": "К покупкам применяются условия оплаты Paddle, квитанции и запросы по платежам обрабатываются через Paddle."
-    },
-    "section2": {
-      "title": "2. 14-дневная гарантия возврата",
-      "highlight": "Вы можете запросить возврат в течение 14 дней с даты покупки без указания причин.",
-      "p1": "Период возврата истекает через 14 дней после даты завершения платежа. Чтобы уложиться в срок отмены, достаточно отправить запрос на возврат до истечения 14-дневного периода.",
-      "p2": "Эта гарантия возврата предназначена для защиты прав потребителей и применяется к первоначальным покупкам."
-    },
-    "section3": {
-      "title": "3. Как запросить возврат",
-      "intro": "Чтобы запросить возврат, воспользуйтесь одним из следующих способов:",
-      "li1": "Служба поддержки Paddle: Запросите возврат напрямую на paddle.net",
-      "li2": "Электронная почта: Свяжитесь с captain@purpleship.io с деталями покупки (квитанция/информация об оплате)",
-      "p1": "Для немедленной обработки при запросе возврата укажите адрес электронной почты, использованный при покупке, и платежную информацию."
-    },
-    "section4": {
-      "title": "4. Ограничения на возврат средств после 14 дней",
-      "li1": "После 14-дневного периода, если виртуальная валюта (Purple) уже использована, возвраты могут быть обработаны за исключением использованной части.",
-      "li2": "Время обработки возврата может варьироваться в зависимости от способа оплаты. (Карточные платежи: до 120 дней, PayPal: до 179 дней)",
-      "li3": "Возврат может быть отклонен в случаях мошеннических платежей, злоупотреблений или нарушений условий."
-    },
-    "section5": {
-      "title": "5. Контакты",
-      "p1": "По дополнительным вопросам о возвратах и платежах свяжитесь с нами:"
+      "squadronrush": "Squadron Rush",
+      "muralmeow": "Mural Meow",
+      "contact": "По вопросам или запросам на удаление данных по любому из этих приложений или сайту напишите на captain@purpleship.io, указав название приложения в теме письма."
     }
   }
 }

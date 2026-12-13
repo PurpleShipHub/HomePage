@@ -1,14 +1,121 @@
 <!DOCTYPE html>
-<html>
+<html lang="ko" dir="ltr">
 <head>
-    <meta charset="utf-8">
-    <title>Redirecting...</title>
-    <script>
-        // GitHub Pages에서 SPA 지원을 위한 리다이렉트
-        sessionStorage.redirect = location.href;
-    </script>
-    <meta http-equiv="refresh" content="0;URL='/'">
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="요청하신 페이지를 찾을 수 없습니다. Page not found.">
+  <title>페이지를 찾을 수 없습니다 · Page not found - Purpleship</title>
+
+  <!-- 파비콘 -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PQGB9Q3SNE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PQGB9Q3SNE');
+  </script>
+
+  <!-- GitHub Pages는 존재하지 않는 모든 경로에서 이 파일을 보여 주므로 모든 리소스는 절대 경로로 지정합니다. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/common.css">
+  <style>
+    main {
+      position: relative;
+      z-index: 2;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: calc(var(--header-height) + var(--space-xl)) var(--space-lg) var(--space-2xl);
+    }
+    .notfound .notfound-code {
+      font-size: clamp(4rem, 14vw, 8rem);
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -0.06em;
+      background: linear-gradient(135deg, var(--text-primary) 0%, var(--brand-purple-light) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: var(--space-md);
+    }
+    .notfound h1 {
+      font-size: clamp(1.5rem, 4vw, 2.2rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin-bottom: var(--space-xs);
+    }
+    .notfound .notfound-en-title {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      font-weight: 500;
+      margin-bottom: var(--space-lg);
+    }
+    .notfound p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      max-width: 560px;
+      margin: 0 auto var(--space-sm);
+    }
+    .notfound p[lang="en"] { color: var(--text-muted); font-size: 0.9rem; }
+    .notfound-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      justify-content: center;
+      margin-top: var(--space-xl);
+    }
+    .notfound-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 12px 24px;
+      border-radius: var(--radius-xl);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: var(--transition-smooth);
+    }
+    .notfound-links .primary {
+      background: var(--brand-purple-light);
+      color: var(--page-accent-ink);
+    }
+    .notfound-links .secondary {
+      color: var(--text-primary);
+      border: 1px solid var(--surface-glass-border-hover);
+      background: var(--surface-glass);
+    }
+    .notfound-links a:hover { transform: translateY(-2px); box-shadow: var(--glow-purple); }
+  </style>
 </head>
 <body>
+  <nav class="main-nav">
+    <div class="nav-container">
+      <a href="/" class="nav-brand">
+        <span style="font-size:1.375rem;" aria-hidden="true">🚀</span>
+        <span class="brand-text">Purpleship</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="notfound">
+    <p class="notfound-code" aria-hidden="true">404</p>
+    <h1>페이지를 찾을 수 없습니다</h1>
+    <p class="notfound-en-title" lang="en">Page not found</p>
+    <p>요청하신 주소의 페이지가 없거나 다른 곳으로 옮겨졌습니다. 주소를 다시 확인하거나 아래 링크를 이용해 주세요.</p>
+    <p lang="en">The page you requested doesn't exist or has moved. Please check the address or use the links below.</p>
+    <div class="notfound-links">
+      <a href="/" class="primary">홈으로 <span lang="en">· Home</span></a>
+      <a href="/support/" class="secondary">고객 지원 <span lang="en">· Support</span></a>
+    </div>
+  </main>
 </body>
-</html> 
+</html>

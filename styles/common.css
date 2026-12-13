@@ -1,6 +1,6 @@
 /* ============================================
    Purpleship Common Styles - 2026 Edition
-   Shared across all 5 pages
+   Shared across all pages
    Premium Black Design Trend
    ============================================ */
 
@@ -12,25 +12,28 @@ html { overflow-x: clip; }
   /* Brand - Enhanced Vivid Purple */
   --brand-purple: #7C3AED;
   --brand-purple-light: #A78BFA;
-  --brand-purple-dark: #5B21B6;
 
   /* Backgrounds - Deeper Black Palette with Blue Tint */
   --bg-primary: #060610;
-  --bg-secondary: #0a0a14;
-  --bg-tertiary: #0f0f18;
-  --bg-quaternary: #14141c;
 
-  /* Text - Warm Off-White */
+  /* Text - Warm Off-White
+     --text-muted #7E7E85: 5.0:1 on --bg-primary (WCAG AA 4.5:1 이상) */
   --text-primary: #F0F0F0;
   --text-secondary: #9898A0;
-  --text-muted: #6B6B70;
+  --text-muted: #7E7E85;
 
   /* Product accents - Enhanced */
   --movit-accent: #10B981;
   --stampit-accent: #F59E0B;
 
+  /* Text on accent backgrounds (WCAG AA)
+     #022C22 on #10B981 = 5.97:1, #451A03 on #F59E0B = 6.97:1, #1E1338 on #A78BFA = 6.4:1 */
+  --movit-accent-ink: #022C22;
+  --stampit-accent-ink: #451A03;
+
   /* Page accent (overridden per page) */
   --page-accent: var(--brand-purple-light);
+  --page-accent-ink: #1E1338;
 
   /* Glass surfaces - Purple Tinted */
   --surface-glass: rgba(139, 92, 246, 0.03);
@@ -42,19 +45,13 @@ html { overflow-x: clip; }
   --glow-purple: 0 0 20px rgba(167, 139, 250, 0.2), 0 0 40px rgba(167, 139, 250, 0.08);
   --glow-purple-strong: 0 0 28px rgba(167, 139, 250, 0.3), 0 0 56px rgba(167, 139, 250, 0.15);
 
-  /* Legacy compat */
-  --accent-gold: #F59E0B;
-  --accent-blue: var(--page-accent);
-
   /* Transitions - Enhanced Curves (Linear-style faster) */
   --transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
   --transition-spring: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
-  --transition-micro: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
 
   /* Shadows - Deeper */
   --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.4);
   --shadow-md: 0 8px 40px rgba(0, 0, 0, 0.5);
-  --shadow-lg: 0 20px 80px rgba(0, 0, 0, 0.6);
 
   /* Radii - Linear-style (less rounded) */
   --radius-sm: 8px;
@@ -70,6 +67,9 @@ html { overflow-x: clip; }
   --space-xl: 40px;
   --space-2xl: 56px;
   --space-3xl: 96px;
+
+  /* Fixed header */
+  --header-height: 64px;
 
   /* Scroll-Driven Animation Tokens */
   --anim-ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
@@ -98,6 +98,11 @@ body {
   -moz-osx-font-smoothing: grayscale;
   word-break: keep-all;
   overflow-wrap: break-word;
+}
+
+/* 고정 헤더에 앵커 대상(개인정보 서비스 칸 등)이 가려지지 않도록 */
+[id] {
+  scroll-margin-top: calc(var(--header-height) + var(--space-md));
 }
 
 /* Dot Grid Pattern Overlay (Linear-style) */
@@ -168,11 +173,6 @@ body::after {
   to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
-@keyframes sda-parallax-up {
-  from { transform: translateY(40px); }
-  to { transform: translateY(-40px); }
-}
-
 /* Text Selection */
 ::selection {
   background: rgba(167, 139, 250, 0.3);
@@ -196,6 +196,8 @@ body::after {
   transition: opacity 0.8s ease;
 }
 
+#bgCanvas[hidden] { display: none; }
+
 /* --- Navigation --- */
 .main-nav {
   position: fixed;
@@ -208,7 +210,7 @@ body::after {
   -webkit-backdrop-filter: blur(30px);
   border-bottom: 1px solid var(--surface-glass-border);
   transition: var(--transition-smooth);
-  height: 64px;
+  height: var(--header-height);
 }
 
 .main-nav.scrolled {
@@ -237,6 +239,7 @@ body::after {
   font-size: 1.125rem;
   text-decoration: none;
   transition: var(--transition-smooth);
+  flex-shrink: 0;
 }
 
 .nav-brand:hover { opacity: 0.8; }
@@ -246,17 +249,6 @@ body::after {
   height: 32px;
   filter: drop-shadow(0 0 12px rgba(167, 139, 250, 0.4));
   animation: iconBreathing 4s ease-in-out infinite;
-}
-
-.brand-icon-emoji {
-  width: 32px;
-  height: 32px;
-  display: grid;
-  place-items: center;
-  border-radius: 10px;
-  background: rgba(167, 139, 250, 0.08);
-  border: 1px solid var(--surface-glass-border);
-  font-size: 18px;
 }
 
 .brand-text {
@@ -334,15 +326,22 @@ body::after {
   background: transparent;
   border: none;
   cursor: pointer;
-  margin-left: 8px;
+  margin-inline-start: 8px;
+  flex-shrink: 0;
 }
+
+/* 번역 문구가 길어 메뉴가 한 줄에 들어가지 않으면 JS가 .nav-overflow를 붙여 햄버거로 전환 */
+.main-nav.nav-overflow .nav-menu { display: none; }
+.main-nav.nav-overflow .nav-burger { display: inline-flex; }
 
 /* Mobile Menu */
 .mobile-menu {
   position: fixed;
-  top: 64px;
+  top: var(--header-height);
   right: 0;
   left: 0;
+  max-height: calc(100vh - var(--header-height));
+  overflow-y: auto;
   background: rgba(0, 0, 0, 0.95);
   backdrop-filter: blur(30px);
   -webkit-backdrop-filter: blur(30px);
@@ -367,7 +366,7 @@ body::after {
 .mobile-menu[hidden] { display: none !important; }
 
 /* --- Language Selector --- */
-.language-selector { position: relative; }
+.language-selector { position: relative; flex-shrink: 0; }
 
 .lang-button {
   display: inline-flex;
@@ -382,6 +381,7 @@ body::after {
   border-radius: var(--radius-sm);
   cursor: pointer;
   transition: var(--transition-smooth);
+  white-space: nowrap;
 }
 
 .lang-button:hover {
@@ -393,7 +393,7 @@ body::after {
 
 .lang-menu {
   position: absolute;
-  right: 0;
+  inset-inline-end: 0;
   top: calc(100% + 8px);
   background: rgba(5, 5, 5, 0.95);
   backdrop-filter: blur(30px);
@@ -404,6 +404,10 @@ body::after {
   display: grid;
   gap: 2px;
   min-width: 150px;
+  /* 12개 항목이 작은 화면(가로 모드 등)에서도 모두 닿도록 내부 스크롤 */
+  max-height: min(480px, calc(100vh - var(--header-height) - 24px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
   z-index: 1001;
   box-shadow: var(--shadow-md), var(--glow-purple);
 }
@@ -411,24 +415,32 @@ body::after {
 .lang-menu[hidden] { display: none !important; }
 
 .lang-menu button {
-  text-align: left;
+  text-align: start;
   background: transparent;
   color: var(--text-secondary);
   border: none;
   padding: 8px 10px;
   border-radius: var(--radius-sm);
   font-size: 13px;
+  font-family: inherit;
   cursor: pointer;
   transition: var(--transition-smooth);
   white-space: nowrap;
 }
 
-.lang-menu button:hover {
+.lang-menu button:hover,
+.lang-menu button:focus-visible {
   background: rgba(167, 139, 250, 0.08);
   color: var(--text-primary);
 }
 
-/* --- Section Layout --- */
+.lang-menu button[aria-checked="true"] {
+  background: rgba(167, 139, 250, 0.14);
+  color: var(--text-primary);
+}
+
+/* --- Section Layout ---
+   콘텐츠는 기본적으로 항상 보입니다. 페이드 효과는 JS 초기화 후 html.reveal-ready에서만 적용됩니다. */
 .section {
   min-height: 100vh;
   display: flex;
@@ -439,15 +451,6 @@ body::after {
   position: relative;
   z-index: 2;
   padding: var(--space-3xl) var(--space-lg);
-  opacity: 0;
-  transform: translateY(40px);
-  transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1),
-              transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.section.active {
-  opacity: 1;
-  transform: translateY(0);
 }
 
 .section-content {
@@ -469,20 +472,32 @@ p {
   line-height: 1.8;
 }
 
-/* --- Glass Card --- */
-.glass-card, .feature-card, .card {
+/* 본문 안에서 자동으로 만든 URL/이메일 링크 */
+a.auto-link {
+  color: var(--brand-purple-light);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  overflow-wrap: anywhere;
+}
+
+a.auto-link:hover { color: var(--text-primary); }
+
+/* --- Feature Card (Glass) --- */
+.feature-card {
   background: var(--surface-glass);
   border: 1px solid transparent;
   border-radius: var(--radius-lg);
-  padding: var(--space-xl);
+  padding: var(--space-2xl);
   transition: var(--transition-smooth);
   position: relative;
   overflow: hidden;
   will-change: transform;
+  text-align: start;
+  min-width: 0;
 }
 
 /* Gradient Border Effect */
-.glass-card::before, .feature-card::before, .card::before {
+.feature-card::before {
   content: '';
   position: absolute;
   inset: 0;
@@ -497,32 +512,25 @@ p {
   transition: opacity 0.3s ease;
 }
 
-.glass-card:hover, .feature-card:hover, .card:hover {
+.feature-card:hover {
   background: var(--surface-glass-hover);
   transform: translateY(-4px) scale(1.01);
   box-shadow: var(--shadow-md), var(--glow-purple);
 }
 
-.glass-card:hover::before, .feature-card:hover::before, .card:hover::before {
+.feature-card:hover::before {
   background: linear-gradient(135deg, rgba(167, 139, 250, 0.4), rgba(167, 139, 250, 0.1) 50%, rgba(167, 139, 250, 0.4));
 }
 
 /* --- Feature Grid --- */
 .features-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-lg);
   max-width: 900px;
   margin: 0 auto;
   padding: var(--space-xl) 0;
   width: 100%;
-}
-
-.feature-card {
-  text-align: left;
-  padding: var(--space-2xl);
-  position: relative;
-  overflow: hidden;
 }
 
 /* Sequential entrance for cards */
@@ -553,13 +561,17 @@ p {
   background: rgba(167, 139, 250, 0.15);
 }
 
+/* 긴 번역(de/ru/fr)도 잘리지 않도록 줄바꿈 허용 */
 .feature-title, .feature-card h3 {
   font-size: 1.2rem;
   font-weight: 600;
   color: var(--text-primary);
   margin-bottom: var(--space-md);
   letter-spacing: -0.06em;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  -webkit-hyphens: auto;
+  hyphens: auto;
 }
 
 .feature-description {
@@ -578,11 +590,11 @@ p {
   flex-wrap: wrap;
 }
 
-.download-btn, .cta {
+.download-btn {
   padding: 18px 40px;
   border-radius: var(--radius-xl);
   background: var(--page-accent);
-  color: white;
+  color: var(--page-accent-ink);
   text-decoration: none;
   font-weight: 600;
   font-size: 1rem;
@@ -599,7 +611,7 @@ p {
   white-space: nowrap;
 }
 
-.download-btn::before, .cta::before {
+.download-btn::before {
   content: '';
   position: absolute;
   top: 0;
@@ -610,29 +622,18 @@ p {
   transition: left 0.6s ease;
 }
 
-.download-btn:hover:not(.coming-soon):not(:disabled),
-.cta:hover {
+.download-btn:hover {
   transform: translateY(-2px);
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4), var(--glow-purple-strong);
   filter: brightness(1.15);
 }
 
-.download-btn:hover:not(.coming-soon):not(:disabled)::before,
-.cta:hover::before {
+.download-btn:hover::before {
   left: 100%;
 }
 
-.download-btn:active:not(.coming-soon):not(:disabled),
-.cta:active {
+.download-btn:active {
   transform: translateY(-1px) scale(1.01);
-}
-
-.download-btn.coming-soon,
-.download-btn:disabled {
-  background: var(--bg-tertiary);
-  color: var(--text-muted);
-  cursor: not-allowed;
-  box-shadow: none;
 }
 
 /* --- Footer --- */
@@ -682,7 +683,7 @@ footer a::after {
   content: '';
   position: absolute;
   bottom: -2px;
-  left: 0;
+  inset-inline-start: 0;
   width: 0;
   height: 1px;
   background: var(--page-accent);
@@ -711,6 +712,13 @@ footer a:hover::after {
 }
 
 /* --- Responsive --- */
+/* 태블릿(769~1024px): 메뉴 간격을 줄여 4개 정책 메뉴가 한 줄에 들어가도록.
+   그래도 넘치는 긴 번역은 JS(.nav-overflow)가 햄버거 메뉴로 전환합니다. */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .nav-menu { gap: var(--space-xs); }
+  .nav-menu a { padding: 8px 12px; }
+}
+
 @media (max-width: 768px) {
   :root {
     --space-3xl: 64px;
@@ -723,14 +731,32 @@ footer a:hover::after {
   .nav-menu { display: none; }
   .nav-burger { display: inline-flex; }
 
+  /* 앱 페이지(Movit/Stampit): 모바일에서도 설치 바로가기를 헤더에 유지 */
+  .nav-menu.nav-menu--app {
+    display: flex;
+    gap: 0;
+    margin-inline-start: auto;
+  }
+  .nav-menu--app .nav-link-home { display: none; }
+  .nav-menu--app .nav-install {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    color: var(--text-primary);
+    border: 1px solid var(--page-accent);
+    border-radius: 999px;
+  }
+  .nav-menu--app .nav-install::after { display: none; }
+
   a.nav-brand::before {
     content: '‹';
     font-size: 1.3em;
-    font-weight: 300;
+    font-weight: 400;
     opacity: 0.4;
-    margin-right: 2px;
+    margin-inline-end: 2px;
     transition: opacity 0.2s ease;
   }
+
+  [dir="rtl"] a.nav-brand::before { content: '›'; }
 
   a.nav-brand:active::before {
     opacity: 0.8;
@@ -742,7 +768,7 @@ footer a:hover::after {
   }
 
   .features-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     padding: var(--space-md) 0;
     gap: var(--space-md);
   }
@@ -766,36 +792,37 @@ footer a:hover::after {
 }
 
 @media (max-width: 480px) {
+  .nav-container { gap: 8px; }
   .nav-actions { gap: var(--space-sm); }
+  .nav-burger { margin-inline-start: 0; }
   .lang-button { padding: 4px 8px; height: 28px; font-size: 11px; }
 
-  .download-btn, .cta {
+  .download-btn {
     padding: 16px 24px;
     min-width: auto;
   }
 }
 
+@media (max-width: 400px) {
+  /* 좁은 화면의 앱 페이지: 아이콘(대체 텍스트 포함)만 남겨 설치 버튼과 언어 버튼 공간 확보 */
+  a.nav-brand .brand-text { display: none; }
+}
+
 /* ============================================
    Scroll-Driven Animation System
-   - Native CSS SDA with IntersectionObserver fallback
+   - Native CSS SDA (JS 불필요) 또는 IntersectionObserver 폴백
+   - 폴백은 html.reveal-ready (JS 초기화 성공 후)에서만 요소를 숨깁니다.
    - GPU-accelerated (transform, opacity, filter only)
    ============================================ */
 
 /* --- SDA Path: Native CSS Scroll-Driven Animations --- */
 @supports (animation-timeline: view()) {
-  .section {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
-
   .sda-fade-up,
   .sda-fade-left,
   .sda-fade-right,
   .sda-scale-reveal,
   .sda-text-reveal,
-  .sda-card-enter,
-  .sda-parallax-up {
+  .sda-card-enter {
     animation-fill-mode: backwards;
     animation-timing-function: var(--anim-ease-out-expo);
     animation-duration: var(--anim-duration-enter);
@@ -809,10 +836,6 @@ footer a:hover::after {
   .sda-scale-reveal { animation-name: sda-scale-reveal; }
   .sda-text-reveal { animation-name: sda-text-reveal; }
   .sda-card-enter { animation-name: sda-card-enter; }
-  .sda-parallax-up {
-    animation-name: sda-parallax-up;
-    animation-range: entry 0% exit 100%;
-  }
 
   .sda-delay-1 { animation-range: entry 5% entry 100%; }
   .sda-delay-2 { animation-range: entry 10% entry 100%; }
@@ -824,50 +847,62 @@ footer a:hover::after {
   .feature-card:nth-child(n) { transition-delay: 0s; }
 }
 
-/* --- Fallback: IntersectionObserver-based animations --- */
+/* --- Fallback: IntersectionObserver-based animations (JS가 reveal-ready를 붙인 뒤에만) --- */
 @supports not (animation-timeline: view()) {
-  .sda-fade-up,
-  .sda-fade-left,
-  .sda-fade-right,
-  .sda-scale-reveal,
-  .sda-text-reveal,
-  .sda-card-enter {
+  .reveal-ready .section {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+                transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .reveal-ready .section.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .reveal-ready .sda-fade-up,
+  .reveal-ready .sda-fade-left,
+  .reveal-ready .sda-fade-right,
+  .reveal-ready .sda-scale-reveal,
+  .reveal-ready .sda-text-reveal,
+  .reveal-ready .sda-card-enter {
     opacity: 0;
     transition: opacity var(--anim-duration-enter) var(--anim-ease-out-expo),
                 transform var(--anim-duration-enter) var(--anim-ease-out-expo),
                 filter var(--anim-duration-enter) var(--anim-ease-out-expo);
   }
 
-  .sda-fade-up { transform: translateY(60px); }
-  .sda-fade-left { transform: translateX(-80px); }
-  .sda-fade-right { transform: translateX(80px); }
-  .sda-scale-reveal { transform: scale(0.85); filter: blur(8px); }
-  .sda-text-reveal { transform: translateY(100%); filter: blur(4px); }
-  .sda-card-enter { transform: translateY(40px) scale(0.95); }
+  .reveal-ready .sda-fade-up { transform: translateY(60px); }
+  .reveal-ready .sda-fade-left { transform: translateX(-80px); }
+  .reveal-ready .sda-fade-right { transform: translateX(80px); }
+  .reveal-ready .sda-scale-reveal { transform: scale(0.85); filter: blur(8px); }
+  .reveal-ready .sda-text-reveal { transform: translateY(100%); filter: blur(4px); }
+  .reveal-ready .sda-card-enter { transform: translateY(40px) scale(0.95); }
 
-  .section.active .sda-fade-up,
-  .section.active .sda-fade-left,
-  .section.active .sda-fade-right,
-  .section.active .sda-scale-reveal,
-  .section.active .sda-text-reveal,
-  .section.active .sda-card-enter,
-  .sda-fade-up.in-view,
-  .sda-fade-left.in-view,
-  .sda-fade-right.in-view,
-  .sda-scale-reveal.in-view,
-  .sda-text-reveal.in-view,
-  .sda-card-enter.in-view {
+  .reveal-ready .section.active .sda-fade-up,
+  .reveal-ready .section.active .sda-fade-left,
+  .reveal-ready .section.active .sda-fade-right,
+  .reveal-ready .section.active .sda-scale-reveal,
+  .reveal-ready .section.active .sda-text-reveal,
+  .reveal-ready .section.active .sda-card-enter,
+  .reveal-ready .sda-fade-up.in-view,
+  .reveal-ready .sda-fade-left.in-view,
+  .reveal-ready .sda-fade-right.in-view,
+  .reveal-ready .sda-scale-reveal.in-view,
+  .reveal-ready .sda-text-reveal.in-view,
+  .reveal-ready .sda-card-enter.in-view {
     opacity: 1;
     transform: none;
     filter: blur(0);
   }
 
-  .sda-delay-1 { transition-delay: calc(var(--anim-stagger) * 1); }
-  .sda-delay-2 { transition-delay: calc(var(--anim-stagger) * 2); }
-  .sda-delay-3 { transition-delay: calc(var(--anim-stagger) * 3); }
-  .sda-delay-4 { transition-delay: calc(var(--anim-stagger) * 4); }
-  .sda-delay-5 { transition-delay: calc(var(--anim-stagger) * 5); }
-  .sda-delay-6 { transition-delay: calc(var(--anim-stagger) * 6); }
+  .reveal-ready .sda-delay-1 { transition-delay: calc(var(--anim-stagger) * 1); }
+  .reveal-ready .sda-delay-2 { transition-delay: calc(var(--anim-stagger) * 2); }
+  .reveal-ready .sda-delay-3 { transition-delay: calc(var(--anim-stagger) * 3); }
+  .reveal-ready .sda-delay-4 { transition-delay: calc(var(--anim-stagger) * 4); }
+  .reveal-ready .sda-delay-5 { transition-delay: calc(var(--anim-stagger) * 5); }
+  .reveal-ready .sda-delay-6 { transition-delay: calc(var(--anim-stagger) * 6); }
 }
 
 /* --- Mobile: simplify directional animations --- */
@@ -877,14 +912,11 @@ footer a:hover::after {
     .sda-fade-right {
       animation-name: sda-fade-up;
     }
-    .sda-parallax-up {
-      animation: none;
-    }
   }
 
   @supports not (animation-timeline: view()) {
-    .sda-fade-left,
-    .sda-fade-right {
+    .reveal-ready .sda-fade-left,
+    .reveal-ready .sda-fade-right {
       transform: translateY(60px);
     }
   }
@@ -892,13 +924,22 @@ footer a:hover::after {
 
 /* --- Accessibility: respect reduced motion --- */
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  body::after,
+  .brand-icon,
+  .hero-text h1,
+  .scroll-indicator {
+    animation: none !important;
+  }
+
   .sda-fade-up,
   .sda-fade-left,
   .sda-fade-right,
   .sda-scale-reveal,
   .sda-text-reveal,
   .sda-card-enter,
-  .sda-parallax-up {
+  .reveal-ready .section {
     animation: none !important;
     opacity: 1 !important;
     transform: none !important;

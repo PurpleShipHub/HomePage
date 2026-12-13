@@ -1,7 +1,9 @@
 {
   "title": "Purpleship",
+  "a11y": {
+    "menu": "メニュー"
+  },
   "nav": {
-    "apps": "プロダクト",
     "privacy": "プライバシーポリシー",
     "terms": "利用規約",
     "refund": "返金ポリシー",
@@ -9,15 +11,13 @@
   },
   "navMenu": {
     "movit": "Movit",
-    "stampit": "Stampit",
-    "worldcanvas": "WorldCanvas"
+    "stampit": "Stampit"
   },
   "products": {
     "title": "プロダクト",
     "learnMore": "詳しく見る",
     "movitSummary": "現実世界を探検して自分だけの地図を作りましょう。",
-    "stampitSummary": "会員券、クーポン、利用券をスマートに管理しましょう。",
-    "worldcanvasSummary": "世界中の人々と一緒にキャンバスにピクセルを描きましょう。"
+    "stampitSummary": "前払いの会員券、クーポン、利用券をスマートに管理しましょう。"
   },
   "description": {
     "line1": "私たちは、世界に存在しないアプリを発見し開発する団体です。",
@@ -46,8 +46,8 @@
         "description": "正確なGPS位置追跡で、歩いたエリアがリアルタイムで解放され、すべての足跡が記録されます。"
       },
       "privacy": {
-        "title": "完全なプライバシー保護",
-        "description": "データはすべてデバイス内にのみ保存され、当社サーバーには一切保存されません。"
+        "title": "移動記録はあなたの端末の中に",
+        "description": "位置情報と移動記録はお使いの端末に保存され、Purpleshipのサーバーにはアップロードされません。Purpleshipの統計サーバーには、1日1回、アプリ利用統計（ランダムなインストール識別子、アプリのバージョン、OSなど）のみが送信されます。任意のGoogle Driveバックアップや、地図・広告サービスでの情報の取り扱いについては、プライバシーポリシーでご確認いただけます。"
       },
       "record": {
         "title": "個人の探検記録",
@@ -56,7 +56,7 @@
     },
     "download": {
       "title": "今すぐインストール",
-      "description": "AndroidにMovitをインストールして探検を始めましょう！",
+      "description": "AndroidとiOSで今すぐMovitをインストールして、探検を始めましょう！",
       "android": "Androidでインストール",
       "ios": "iOSでインストール"
     },
@@ -64,8 +64,7 @@
       "copyright": "© 2025 Purpleship. 全著作権所有。",
       "contact": "連絡先：captain@purpleship.io",
       "privacy": "プライバシーポリシー",
-      "termsConditions": "利用規約",
-      "refund": "返金ポリシー"
+      "termsConditions": "利用規約"
     }
   },
   "vision": {
@@ -80,109 +79,14 @@
     "line1": "私たちの探検はまだ始まったばかりです。",
     "line2": "未知の宇宙を一緒に探検したい方はいつでもご連絡ください。",
     "line3": "新しい世界の発見に情熱を持つ方をお待ちしています。",
-    "passionate": "情熱あふれる方々をお待ちしています"
+    "passionate": "共同開発のご提案やアイデアは captain@purpleship.io までお送りください。"
   },
   "donation": "寄付する",
   "footer": {
     "copyright": "© 2025 Purpleship. 全著作権所有。",
     "contact": "連絡先：captain@purpleship.io",
-    "pricing": "価格",
     "privacy": "プライバシーポリシー",
-    "termsConditions": "利用規約",
-    "refund": "返金ポリシー"
-  },
-  "worldcanvas": {
-    "title": "WorldCanvas",
-    "nav": {
-      "home": "ホーム",
-      "download": "はじめる"
-    },
-    "hero": {
-      "title": "WorldCanvas",
-      "subtitle": "コラボキャンバス",
-      "description": "世界中の人と同じキャンバスにピクセルを打ち、作品を一緒に完成させましょう。"
-    },
-    "features": {
-      "title": "主な機能",
-      "collab": {
-        "title": "リアルタイム協業",
-        "description": "複数人が同じキャンバスで同時に作業し、変化が即座に反映されます。"
-      },
-      "palette": {
-        "title": "パレット & ピクセル",
-        "description": "色を選んでピクセルを置き、コミュニティと共に巨大なキャンバスを埋めていきます。"
-      },
-      "fast": {
-        "title": "素早い操作",
-        "description": "快適なUIで、見たいエリアへ素早く移動して作業できます。"
-      }
-    },
-    "download": {
-      "title": "今すぐはじめる",
-      "description": "WorldCanvasは公開中です。世界中で共有されるキャンバスにあなたのピクセルを置きましょう。",
-      "cta": "キャンバスを開く →"
-    },
-    "footer": {
-      "copyright": "© 2025 Purpleship. 全著作権所有。",
-      "contact": "連絡先：captain@purpleship.io",
-      "pricing": "価格",
-      "privacy": "プライバシーポリシー",
-      "termsConditions": "利用規約",
-      "refund": "返金ポリシー"
-    }
-  },
-  "qroom": {
-    "hero": {
-      "title": "記録が残らないP2Pファイル共有",
-      "description": "6桁のPINでルームを作成し、ファイルを共有。サーバーに保存されず、ブラウザ間で直接転送されます。ルームを出ればすべての痕跡が消えます。"
-    },
-    "cta": "使用する",
-    "nav": {
-      "home": "ホーム",
-      "try": "使用する"
-    }
-  },
-  "qnote": {
-    "hero": {
-      "title": "“いま”のための即席メモボード",
-      "description": "6桁コードを作成してリンクを共有すれば、誰でも同じスペースで一緒にメモして整理できます。面倒な設定なしで素早く開始し、終わったらすっきりクローズ。"
-    },
-    "tagline": "6桁コードを作成してリンクを共有すれば、誰でも同じスペースで一緒にメモして整理できます。面倒な設定なしで素早く開始し、終わったらすっきりクローズ。",
-    "cta": "使用する",
-    "nav": {
-      "home": "ホーム",
-      "try": "使用する"
-    }
-  },
-  "pricingPage": {
-    "brand": "Purpleship",
-    "title": "価格",
-    "subtitle": "WorldCanvas の仮想通貨（Purple）パッケージの価格案内です。（公開前のため、変更される可能性があります）",
-    "lastUpdated": "最終更新：2025年12月15日",
-    "backToHome": "← ホームに戻る",
-    "nav": {},
-    "plans": {
-      "starter": {
-        "title": "Starter",
-        "price": "$5",
-        "desc": "25,000 Purple"
-      },
-      "standard": {
-        "title": "Standard",
-        "price": "$30",
-        "desc": "150,000 Purple + 5% ボーナス（合計 157,500 Purple）"
-      },
-      "pro": {
-        "title": "Pro",
-        "price": "$50",
-        "desc": "250,000 Purple + 10% ボーナス（合計 275,000 Purple）"
-      },
-      "common": {
-        "li1": "パレットの色/スロット拡張などに使用",
-        "li2": "ピクセル一括配置の上限拡張などに使用"
-      }
-    },
-    "note": "表示価格は参考であり、税金・為替レート・決済手段により最終決済金額が異なる場合があります。"
+    "termsConditions": "利用規約"
   },
   "stampit": {
     "title": "Stampit",
@@ -192,14 +96,14 @@
     },
     "hero": {
       "title": "Stampit",
-      "subtitle": "会員管理アプリ",
-      "description": "回数制のプリペイド会員やクーポン、チケットをスマートに管理できるモバイルアプリです。複雑な会員情報も1か所で整理し、残り回数の把握を逃しません。"
+      "subtitle": "会員券・回数券管理アプリ",
+      "description": "回数制限のあるプリペイド会員券やクーポン、利用券をかんたんに管理できるスマートなモバイルアプリです。複雑な会員券の管理を1か所で整理し、残り回数を見逃さずに把握できます。"
     },
     "features": {
       "title": "主な機能",
       "register": {
-        "title": "会員の登録と管理",
-        "description": "プリペイド会員、バウチャー、クーポンをひとつの場所で簡単に登録・管理できます。"
+        "title": "会員券の登録と管理",
+        "description": "前払いした会員券、利用券、クーポンなどを簡単に登録し、1か所で管理できます。"
       },
       "check": {
         "title": "利用チェック",
@@ -207,24 +111,24 @@
       },
       "remaining": {
         "title": "残り回数の確認",
-        "description": "各会員の残り回数がひと目で分かり、混乱することがありません。"
+        "description": "各会員券の残り回数がひと目で分かり、混乱することがありません。"
       },
       "integration": {
-        "title": "一元管理",
-        "description": "多様な会員・バウチャーをひとつの統合アプリで便利に管理します。"
+        "title": "さまざまな会員券を一元管理",
+        "description": "複数の種類の会員券や利用券をひとつのアプリでまとめて管理し、便利に確認できます。"
       },
       "expiry": {
         "title": "有効期限アラート",
-        "description": "期限が近づくと通知が届き、使い忘れを防ぎます。"
+        "description": "会員券の有効期限が近づくと通知が届き、使い忘れを防げます。"
       },
       "history": {
         "title": "利用履歴",
-        "description": "いつどの会員を使ったのか記録を確認し、利用パターンを分析できます。"
+        "description": "いつどの会員券を使ったかの記録を確認し、利用パターンを分析できます。"
       }
     },
     "download": {
       "title": "今すぐインストール",
-      "description": "AndroidとiOSで今すぐStampitをインストールして、賢く会員管理を始めましょう！",
+      "description": "AndroidとiOSで今すぐStampitをインストールして、会員券の管理を始めましょう！",
       "android": "Androidでインストール",
       "ios": "iOSでインストール"
     },
@@ -232,30 +136,35 @@
       "copyright": "© 2025 Purpleship. 全著作権所有。",
       "contact": "連絡先：captain@purpleship.io",
       "privacy": "プライバシーポリシー",
-      "termsConditions": "利用規約",
-      "refund": "返金ポリシー"
+      "termsConditions": "利用規約"
     }
   },
   "privacyPage": {
-    "brand": "Purpleship",
     "title": "Purpleship プライバシーポリシー",
     "subtitle": "Purpleshipサービスの個人情報の収集、利用、管理に関するポリシーです。",
     "effectiveDate": "施行日：2026年11月10日",
     "backToHome": "← ホームに戻る",
     "section1": {
       "title": "1. 適用範囲と基本原則",
-      "p1": "本ポリシーは、Purpleship（以下「会社」）および会社が運営するすべてのサービス（Stampit、Movit、Qnote、WorldCanvasなど）に適用されます。",
+      "p1": "本ポリシーは、Purpleship（以下「会社」）が運営するウェブサイト purpleship.io、およびMovit、Stampit、Qnote、RoboEscape、Squadron Rush、Mural Meowの各アプリに共通して適用される個人情報の取扱い基準を定めるものです。",
       "p2": "会社はサービス提供に必要な最小限の個人情報のみを収集します。各サービス固有の要件は「サービス別通知」セクションで別途説明します。"
     },
     "section2": {
       "title": "2. 収集項目と利用目的（共通）",
       "intro": "会社はサービス提供とカスタマーサポートに必要な最小限の情報のみを収集します。",
-      "li1": "ウェブサイト利用時：アクセス記録、ブラウザ/OS情報、Cookieなどの技術を通じたサービス利用履歴（統計およびサービス改善目的）",
+      "li1": "ウェブサイト利用時：アクセス記録、ブラウザ/OS情報、Google AnalyticsのCookieを通じたサービス利用履歴、およびブラウザのストレージ（localStorage）に保存したランダムな識別子を用いたPurpleship独自のウェブサイト利用統計（2.2参照）（統計およびサービス改善目的）",
       "li2": "お問い合わせ処理時：問い合わせチャネル（メールなど）で受信した名前、メールアドレス、問い合わせ内容",
       "li3": "技術ログ：エラーログ、デバイス情報（モデル、OSバージョンなど）の安定性分析用",
       "analytics": {
         "title": "2.1 ウェブ/アプリ分析ツール",
-        "p1": "Google Analyticsなどの分析ツールを使用して匿名化された利用統計を収集する場合があります。IP匿名化などの処理を適用し、個人を直接識別しません。"
+        "p1": "ウェブサイトでは、Google Analytics（Cookieを使用）により匿名化された利用統計を収集する場合があります。IP匿名化や仮名化を適用し、個人を直接識別しません。これとは別に、Cookieの代わりにブラウザのストレージ（localStorage）に保存したランダムな識別子を用いる、Purpleship独自のウェブサイト利用統計を運用しています。詳しくは下記2.2をご覧ください。アプリの利用統計については、8の各アプリの欄で説明します。"
+      },
+      "webStats": {
+        "title": "2.2 ウェブサイト利用統計（purpleship.io）",
+        "dates": "掲載日：2026年12月13日 · purpleship.io のホーム、Movit、Stampit ページに適用",
+        "p1": "当社は、ウェブサイトの訪問状況を把握するため、purpleship.io のホーム、Movit、Stampit ページで独自の統計スクリプト（pulse.js）を使用しています。初回訪問時に、このスクリプトはランダムな識別子（UUID。端末やアカウントの情報から生成した値ではありません）を作成し、Cookie ではなくブラウザの localStorage（キー：purpleship:pulse:install_id）に保存します。また、1日1回だけ送信するため、最後に送信を試みた日付（UTC）も保存します。その後、UTC の日付で1日に最大1回、この識別子、Purpleship のウェブサイトを示す固定の区分値、サイトのバージョン文字列、ブラウザで判定した OS の種類（android/ios/windows/macos/linux/other）、プラットフォーム値（web）、データ形式のバージョンを、Purpleship の統計サーバー（pulse-api.purpleshiphub.workers.dev、Cloudflare Workers・D1 で運用）に送信します。ブラウザのストレージを利用できない場合は送信しません。",
+        "p2": "統計サーバーは接続元の IP アドレスを保存しません。代わりに、Cloudflare のネットワークで IP アドレスから判定した国コードと、リクエストの User-Agent ヘッダーから推定したブラウザの種類、端末の種類（モバイル／タブレット／デスクトップ）、アプリ内 WebView で開かれたかどうかを、識別子ごとの日別記録として保存します。User-Agent の原文は保存しません。自動化されたクローラーによるアクセスは統計から除外します。ページの内容、閲覧した URL、氏名、メールアドレスは収集しません。",
+        "p3": "ブラウザのサイトデータ（localStorage）を消去すると、識別子はブラウザから削除され、これらのページを再び訪問すると新しい識別子が作成されます。サーバーの日別記録は統計の目的が続く間保管し、サービス終了など目的が達成された時点で遅滞なく破棄します。この統計は、2.1 の Google Analytics とは別に運用しています。"
       }
     },
     "section3": {
@@ -270,7 +179,7 @@
       "p1": "原則として、会社はユーザーの個人情報を第三者に提供しません。ただし、以下の場合は例外的に提供される場合があります：",
       "li1": "ユーザーが事前に明示的に同意した場合",
       "li2": "法令に基づく場合、または捜査機関からの適法な要請がある場合",
-      "p2": "Information transfers by the external map and advertising services used by Movit on iOS, and by the optional Google Drive backup, are described separately in “Additional notice for Movit on iOS” below.",
+      "p2": "iOS版Movitが利用する外部の地図・広告サービス、および任意のGoogle Driveバックアップによる情報の送信については、下記の「Movit iOSの追加通知」で別途説明します。",
       "p3": "RoboEscapeアプリの広告SDKを通じたGoogle LLC（米国）への国外移転については、下記の「RoboEscape」欄で説明します。",
       "p4": "Movitアプリ（iOS・Android）の広告SDKを通じたGoogle LLC（米国）への国外移転については、下記の「Movit」欄で説明します。",
       "p5": "Squadron Rushアプリ（iOS・Android）の広告SDKを通じたGoogle LLC（米国）への国外移転については、下記の「Squadron Rush」欄で説明します。",
@@ -305,17 +214,17 @@
       "toggleDetails": "詳細を見る",
       "collapseDetails": "閉じる",
       "stampit": {
-        "title": "Stampit（会員権管理）",
-        "summary": "会員権とクーポンの使用を管理するアプリです。データはデフォルトでデバイスにローカル保存されます。",
-        "li1": "収集項目：店舗/会員権名、スタンプ/訪問記録、通知設定",
+        "title": "Stampit（会員券・回数券管理）",
+        "summary": "会員券とクーポンの利用回数を管理するアプリです。データはデフォルトでデバイスにローカル保存されます。",
+        "li1": "収集項目：店舗/会員券名、スタンプ/訪問記録、通知設定",
         "li2": "保存場所：ユーザーのデバイスにローカル保存され、会社サーバーには送信されません。ただし、下記のアプリ利用統計は1日1回Purpleshipの統計サーバーに送信されます。",
         "li3": "バックアップ/同期：ユーザーが選択した場合、個人のiCloud/Google Driveにファイル形式でバックアップされます。",
         "stats": {
-          "title": "Stampit app usage statistics (Android and iOS)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, Stampit sends once per day (by UTC date) on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and its version, the platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Test builds that are not production releases also send a build-environment label. Store and membership names, stamp and visit records, notification settings, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "Stampitアプリ利用統計（AndroidおよびiOS）",
+          "dates": "掲載日：2026年12月11日 · この統計の送信を含むアプリのバージョンから適用",
+          "p1": "Stampitは、バージョンごとの利用状況を把握するため、アプリを起動した日に1日1回（UTCの日付基準）、初回起動時にランダムに作成されるインストール識別子（端末やアカウントの情報から生成した値ではありません）、アプリのバージョン、OSとそのバージョン、プラットフォーム（Android/iOS）、データ形式のバージョンをPurpleshipの統計サーバーに送信します。正式リリースではないテストビルドは、ビルド環境の区分値も併せて送信します。店舗名・会員券名、スタンプ・訪問記録、通知設定、広告識別子、アカウント情報は送信しません。",
+          "p2": "統計サーバーは接続元のIPアドレスを保存しません。インストール識別子ごとの日別記録とあわせて、接続元IPアドレスから判定した国コードと、アプリが送信する固定の識別文字列から分類した端末の種類を保存します。統計サーバーはCloudflareのインフラ上で運用されています。",
+          "p3": "インストール識別子は、アプリを削除するかアプリのデータを消去すると端末から削除されますが、バックアップから端末を復元した場合は新しい端末に引き継がれることがあります。サーバーの日別記録は統計の目的が続く間保管し、サービス終了など目的が達成された時点で遅滞なく破棄します。"
         }
       },
       "movit": {
@@ -327,23 +236,23 @@
         "li4": "バックアップ/同期：ユーザーが明示的に要求した場合に限り、位置データを個人のクラウド（例：Google Drive）にバックアップします。",
         "li5": "地図・経路案内の提供に第三者の地図・位置情報 SDK を使用する場合、その提供者のプライバシーポリシーも適用されます。",
         "ios": {
-          "title": "Additional notice for Movit on iOS",
-          "locationTitle": "Location records and optional backup",
-          "locationP1": "When you allow location access, Movit stores your movement records on your device. On iOS the app requests “While Using the App” location permission; while recording, it uses background location updates and the system location indicator. You can stop recording from the app menu or withdraw location permission in iOS Settings. Movement records are not uploaded to Purpleship servers. If you choose a Google Drive backup, the backup file is sent to your own Google Drive account.",
-          "mapTitle": "Map display — MapTiler",
-          "mapP1": "Movit displays the map with map tiles fetched from MapTiler’s servers. For this, the tile coordinates and zoom level of the map area being displayed, your IP address and an app identification string are sent to MapTiler. The purpose is to deliver the requested map images. The app does not upload your stored movement record files to MapTiler. The displayed map area may correspond to your current location. MapTiler’s privacy policy is available at https://www.maptiler.com/privacy-policy/.",
-          "adsTitle": "Advertising and consent management — Google",
-          "adsP1": "Movit uses Google AdMob banner ads, optional rewarded ads and the Google User Messaging Platform (UMP). Ad requests are sent to Google. The ad SDK processing items published by Google are: IP address and the approximate location derived from it, app- or developer-scoped device identifiers, ad impression, video view and interaction information, and error and performance information. The purposes are third-party ad delivery, measurement and analytics, and diagnosis and improvement of the ad SDK. Processing of each item depends on device permissions, consent status and Google’s ad processing. The app does not put GPS coordinates or stored movement records directly into ad requests.",
-          "adsP2": "The app updates consent information through UMP, shows any required form, and requests ads only once ad requests are allowed. If UMP requires a privacy options entry point, you can reopen it from the app menu. Purpleship does not use this advertising data for its own marketing or to promote other apps. Google’s data processing is governed by the Google Privacy Policy (https://policies.google.com/privacy).",
+          "title": "Movit iOSの追加通知",
+          "locationTitle": "位置情報の記録と任意のバックアップ",
+          "locationP1": "位置情報へのアクセスを許可すると、Movitは移動記録をお使いの端末に保存します。iOSでは「Appの使用中のみ許可」の位置情報の許可をリクエストし、記録中はバックグラウンドでの位置情報の更新とシステムの位置情報インジケーターを使用します。アプリのメニューから記録を停止するか、iOSの設定で位置情報の許可を取り消すことができます。移動記録はPurpleshipのサーバーにはアップロードされません。Google Driveバックアップを選択した場合、バックアップファイルはご自身のGoogle Driveアカウントに送信されます。",
+          "mapTitle": "地図の表示 — MapTiler",
+          "mapP1": "MovitはMapTilerのサーバーから取得した地図タイルを使って地図を表示します。このため、表示する地図エリアのタイル座標とズームレベル、IPアドレス、アプリの識別文字列がMapTilerに送信されます。目的は、リクエストされた地図画像を提供することです。アプリは、保存された移動記録ファイルをMapTilerにアップロードしません。表示される地図エリアが現在地に対応する場合があります。MapTilerのプライバシーポリシーは https://www.maptiler.com/privacy-policy/ でご確認いただけます。",
+          "adsTitle": "広告と同意管理 — Google",
+          "adsP1": "MovitはGoogle AdMobのバナー広告、任意のリワード広告、Google User Messaging Platform（UMP）を使用します。広告リクエストはGoogleに送信されます。Googleが公開している広告SDKの処理項目は、IPアドレスとそこから推定されるおおよその位置、アプリまたは開発者単位の端末識別子、広告の表示・動画視聴・操作情報、エラーおよびパフォーマンス情報です。目的は、第三者広告の配信・測定・分析と、広告SDKの診断・改善です。各項目の処理は、端末の権限、同意の状況、Googleの広告処理によって異なります。アプリは、GPS座標や保存された移動記録を広告リクエストに直接含めません。",
+          "adsP2": "アプリはUMPで同意情報を更新し、必要なフォームを表示したうえで、広告リクエストが許可された状態でのみ広告をリクエストします。UMPがプライバシーオプションの入口を求める場合は、アプリのメニューから再度開くことができます。Purpleshipは、この広告データを自社のマーケティングや他のアプリの宣伝には使用しません。Googleによるデータ処理はGoogleプライバシーポリシー（https://policies.google.com/privacy）に従います。",
           "transferTitle": "国外移転 — Google（iOS）",
           "transfer": "移転先はGoogle LLC（米国、プライバシーに関するお問い合わせ：https://support.google.com/policies/contact/general_privacy_form）です。移転項目は上記の広告SDKの処理項目（IPアドレスおよびそれを用いたおおよその位置、アプリまたは開発者単位の端末識別子、広告表示・動画視聴・操作情報、エラーおよびパフォーマンス情報）で、利用者が「トラッキングを許可」した場合は広告識別子（IDFA）が加わります。目的は広告の配信・測定・分析と広告SDKの診断・改善です。アプリの利用中に広告をリクエストする際にネットワーク経由で送信されます。保有期間はGoogleのポリシーに従います（https://policies.google.com/technologies/retention）。会社はこれらの事項を本ポリシーで公開する方法で移転します（「개인정보 보호법」（個人情報保護法）第28条の8第1項第3号）。",
           "refuse": "拒否の方法と効果：①アプリが最初に尋ねたときに「Appにトラッキングしないように要求」を選ぶか、iOSの設定＞プライバシーとセキュリティ＞トラッキングでMovitのトラッキング許可をオフにすると、広告識別子（IDFA）は提供されず、パーソナライズ広告が制限されます。ただし、IPアドレス、診断情報など一部の情報は広告リクエスト時に引き続き送信され、アプリはそのまま利用できます。②アプリを削除すると、すべての送信が停止します。"
         },
         "stats": {
-          "title": "Movit app usage statistics (Android and iOS)",
-          "p1": "To understand how each version is used, Movit sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Movement records, GPS location coordinates, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is removed from the device when the app is deleted or its data is cleared. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "Movitアプリ利用統計（AndroidおよびiOS）",
+          "p1": "Movitは、バージョンごとの利用状況を把握するため、アプリを起動した日に1日1回、初回起動時にランダムに作成されるインストール識別子（端末やアカウントの情報から生成した値ではありません）、アプリのバージョン、OSとプラットフォーム（Android/iOS）、データ形式のバージョンをPurpleshipの統計サーバーに送信します。移動記録、GPSの位置座標、広告識別子、アカウント情報は送信しません。",
+          "p2": "統計サーバーは接続元のIPアドレスを保存しません。インストール識別子ごとの日別記録とあわせて、接続元IPアドレスから判定した国コードと、アプリが送信する固定の識別文字列から分類した端末の種類を保存します。統計サーバーはCloudflareのインフラ上で運用されています。",
+          "p3": "インストール識別子は、アプリを削除するかアプリのデータを消去すると端末から削除されます。サーバーの日別記録は統計の目的が続く間保管し、サービス終了など目的が達成された時点で遅滞なく破棄します。"
         },
         "android": {
           "ads": "広告（Android）：AndroidアプリにはGoogle Mobile Ads SDK（AdMob）とGoogle User Messaging Platform（UMP）が含まれており、広告を表示します。",
@@ -373,11 +282,11 @@
         "analytics": "分析ツール：2.1のGoogle Analyticsなどのサイト分析はウェブサイトに適用され、RoboEscapeアプリには適用されません。アプリのプレイ記録は端末内にのみ残り、送信されません。Purpleshipの統計サーバーに送信するアプリ利用統計については下記で説明します。",
         "inAppLink": "アプリ内の案内：アプリの設定画面に本ポリシーへのリンクを追加する予定です。",
         "stats": {
-          "title": "RoboEscape app usage statistics (Android)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, RoboEscape sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "RoboEscapeアプリ利用統計（Android）",
+          "dates": "掲載日：2026年12月11日 · この統計の送信を含むアプリのバージョンから適用",
+          "p1": "RoboEscapeは、バージョンごとの利用状況を把握するため、アプリを起動した日に1日1回、初回起動時にランダムに作成されるインストール識別子（端末やアカウントの情報から生成した値ではありません）、アプリのバージョン、OSとプラットフォーム（Android）、データ形式のバージョンをPurpleshipの統計サーバーに送信します。ゲームの進行状況、プレイ記録、広告識別子、アカウント情報は送信しません。",
+          "p2": "統計サーバーは接続元のIPアドレスを保存しません。インストール識別子ごとの日別記録とあわせて、接続元IPアドレスから判定した国コードと、アプリが送信する固定の識別文字列から分類した端末の種類を保存します。統計サーバーはCloudflareのインフラ上で運用されています。",
+          "p3": "インストール識別子は、アプリを削除するかアプリのデータを消去すると端末から削除されますが、バックアップから端末を復元した場合は新しい端末に引き継がれることがあります。サーバーの日別記録は統計の目的が続く間保管し、サービス終了など目的が達成された時点で遅滞なく破棄します。"
         }
       },
       "squadronrush": {
@@ -396,11 +305,11 @@
         "analytics": "分析ツール：2.1のGoogle Analyticsなどのサイト分析はウェブサイトに適用され、Squadron Rushアプリには適用されません。アプリにはサードパーティの分析サービスが接続されておらず、プレイデータを送信しません。Purpleshipの統計サーバーに送信するアプリ利用統計については下記で説明します。",
         "inAppLink": "アプリ内の案内：アプリの設定画面は本欄（https://purpleship.io/privacy/#squadronrush）にリンクしています。お問い合わせは下記9の連絡先（captain@purpleship.io）にお送りいただけます。",
         "stats": {
-          "title": "Squadron Rush app usage statistics (Android and iOS)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, Squadron Rush sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "Squadron Rushアプリ利用統計（AndroidおよびiOS）",
+          "dates": "掲載日：2026年12月11日 · この統計の送信を含むアプリのバージョンから適用",
+          "p1": "Squadron Rushは、バージョンごとの利用状況を把握するため、アプリを起動した日に1日1回、初回起動時にランダムに作成されるインストール識別子（端末やアカウントの情報から生成した値ではありません）、アプリのバージョン、OSとプラットフォーム（Android/iOS）、データ形式のバージョンをPurpleshipの統計サーバーに送信します。ゲームの進行状況、プレイ記録、広告識別子、アカウント情報は送信しません。",
+          "p2": "統計サーバーは接続元のIPアドレスを保存しません。インストール識別子ごとの日別記録とあわせて、接続元IPアドレスから判定した国コードと、アプリが送信する固定の識別文字列から分類した端末の種類を保存します。統計サーバーはCloudflareのインフラ上で運用されています。",
+          "p3": "インストール識別子は、アプリを削除するかアプリのデータを消去すると端末から削除されますが、バックアップから端末を復元した場合は新しい端末に引き継がれることがあります。サーバーの日別記録は統計の目的が続く間保管し、サービス終了など目的が達成された時点で遅滞なく破棄します。"
         }
       },
       "muralmeow": {
@@ -419,11 +328,11 @@
         "analytics": "分析ツール：2.1のGoogle Analyticsなどのサイト分析はウェブサイトに適用され、Mural Meowアプリには適用されません。アプリにはサードパーティの分析・クラッシュレポートSDKがなく、プロジェクトではUnity Analytics、クラッシュレポート、パフォーマンスレポートをオフにしています。Purpleshipの統計サーバーに送信するアプリ利用統計については下記で説明します。",
         "inAppLink": "アプリ内の案内：アプリの設定画面は本欄（https://purpleship.io/privacy/#muralmeow）にリンクしています。サポート情報は https://purpleship.io/support/ でご覧いただけます。お問い合わせは下記9の連絡先（captain@purpleship.io）にお送りいただけます。",
         "stats": {
-          "title": "Mural Meow app usage statistics (Android and iOS)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, Mural Meow sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "Mural Meowアプリ利用統計（AndroidおよびiOS）",
+          "dates": "掲載日：2026年12月11日 · この統計の送信を含むアプリのバージョンから適用",
+          "p1": "Mural Meowは、バージョンごとの利用状況を把握するため、アプリを起動した日に1日1回、初回起動時にランダムに作成されるインストール識別子（端末やアカウントの情報から生成した値ではありません）、アプリのバージョン、OSとプラットフォーム（Android/iOS）、データ形式のバージョンをPurpleshipの統計サーバーに送信します。ゲームの進行状況、プレイ記録、広告識別子、アカウント情報は送信しません。",
+          "p2": "統計サーバーは接続元のIPアドレスを保存しません。インストール識別子ごとの日別記録とあわせて、接続元IPアドレスから判定した国コードと、アプリが送信する固定の識別文字列から分類した端末の種類を保存します。統計サーバーはCloudflareのインフラ上で運用されています。",
+          "p3": "インストール識別子は、アプリを削除するかアプリのデータを消去すると端末から削除されますが、バックアップから端末を復元した場合は新しい端末に引き継がれることがあります。サーバーの日別記録は統計の目的が続く間保管し、サービス終了など目的が達成された時点で遅滞なく破棄します。"
         }
       }
     },
@@ -452,20 +361,15 @@
       "li6": "2026年11月14日掲載：Squadron Rush欄を追加",
       "li7": "2026年11月27日掲載：Mural Meow欄を追加",
       "li8": "2026年12月11日掲載：Mural Meow、Squadron Rush、RoboEscapeアプリ利用統計の追加告知",
-      "li9": "2026年12月11日掲載：Stampitアプリ利用統計の追加告知"
+      "li9": "2026年12月11日掲載：Stampitアプリ利用統計の追加告知",
+      "li10": "2026年12月13日掲載：ウェブサイト利用統計（purpleship.io）の告知を追加、適用範囲の段落を更新"
     }
   },
   "termsPage": {
-    "brand": "Purpleship",
     "title": "Purpleship 利用規約",
     "subtitle": "Purpleship ウェブサイトおよび関連サービスの利用に関する規約です。",
     "effectiveDate": "施行日：2025年12月15日",
     "backToHome": "← ホームに戻る",
-    "nav": {
-      "privacy": "プライバシーポリシー",
-      "refund": "返金ポリシー",
-      "pricing": "価格"
-    },
     "section1": {
       "title": "1. 事業者情報",
       "li1": "法的商号：Purpleship",
@@ -487,7 +391,7 @@
     },
     "section5": {
       "title": "5. 免責および責任の制限",
-      "p1": "当社は関連法令が許容する範囲内で間接損害、特別損害等について責任を制限することができます。サービスの提供は「現状のまま」提供される場合があります。"
+      "p1": "当社は関連法令が許容する範囲内で、間接損害、特別損害等について責任を制限することができます。サービスは「現状有姿」（現状のまま）で提供される場合があります。"
     },
     "section6": {
       "title": "6. 規約の変更",
@@ -498,33 +402,25 @@
       "p1": "本セクションは、Purpleshipが提供する有料サービスに共通して適用される基本原則を定めます。",
       "li1": "決済は、信頼できる第三者決済サービスプロバイダーを通じて処理されます。",
       "li2": "返金ポリシーについては、別途の返金ポリシーページを参照してください。",
-      "li3": "各サービスの具体的な購入条件、仮想通貨、提供内容などは、該当サービスの購入規約が本規約に優先して適用されます。",
-      "p2": "サービス別購入規約:",
-      "worldcanvas": {
-        "title": "WorldCanvas",
-        "desc": "WorldCanvasの有料商品購入および仮想通貨Purpleに関する詳細規約です。",
-        "link": "購入規約を見る →"
-      }
+      "li3": "各サービスの具体的な購入条件、仮想通貨、提供内容などは、該当サービスの購入規約が本規約に優先して適用されます。"
     }
   },
   "refundPage": {
-    "brand": "Purpleship",
     "title": "Purpleship 返金ポリシー",
     "subtitle": "有料商品および仮想財（Purple 等）の返金/撤回基準を案内します。",
     "effectiveDate": "施行日：2026年1月10日",
     "backToHome": "← ホームに戻る",
-    "nav": {
-      "terms": "利用規約",
-      "privacy": "プライバシーポリシー",
-      "pricing": "価格"
-    },
     "section1": {
-      "title": "1. 適用範囲",
-      "p1": "本ポリシーはPurpleshipが提供するすべての有料サービスに適用され、WorldCanvasを含みます。すべての決済はPaddle.comがMerchant of Record（販売者）として処理し、安全な決済と消費者保護を提供します。"
+      "title": "1. 適用範囲と購入経路別の返金",
+      "p1": "本ポリシーは、Purpleshipが提供する有料商品（アプリ内購入およびウェブでの購入）の返金基準を定めます。決済と返金は、購入した経路に応じて以下のとおり処理されます。",
+      "li1": "Apple App Storeでの購入（iOSのアプリ内購入）：決済と返金はAppleが処理します。返金はAppleの「問題を報告」ページ（https://reportaproblem.apple.com）からご請求ください。返金の可否と処理期間はAppleのポリシーに従います。",
+      "li2": "Google Playでの購入（Androidのアプリ内購入）：決済と返金はGoogle Playが処理します。Google Playの払い戻しポリシーに従い、Google Playヘルプ（https://support.google.com/googleplay/answer/2479637）からご請求ください。",
+      "li3": "ウェブでの購入（Paddle）：当社のウェブサイトでPaddleを通じて購入した商品は、Paddle.comがMerchant of Record（販売者）として決済、税務処理、返金を担当します。返金はPaddleの購入者向け規約と下記の第2条〜第5条に従って処理されます。",
+      "p2": "下記の第2条〜第5条の14日間返金保証、追加返金事由、制限事項、申請方法は、Paddleを通じたウェブでの購入に適用されます。App StoreおよびGoogle Playでの購入には各ストアの返金ポリシーが適用されます。ストアの手続きで解決しない場合に限り、注文情報を添えてcaptain@purpleship.ioまでお問い合わせください。"
     },
     "section2": {
-      "title": "2. 14日間返金保証",
-      "highlight": "購入日から14日以内であれば、理由を問わず返金を申請できます。",
+      "title": "2. 14日間返金保証（ウェブでの購入）",
+      "highlight": "Paddleを通じたウェブでの購入は、購入日から14日以内であれば、理由を問わず返金を申請できます。",
       "p1": "返金期間は決済完了日から14日後に終了します。14日間の期限が満了する前に返金の意思を伝えれば、返金申請は有効です。",
       "p2": "この返金保証は消費者の権利保護のためのもので、初回購入に適用されます。"
     },
@@ -542,26 +438,18 @@
     },
     "section5": {
       "title": "5. 返金申請方法",
-      "intro": "返金を申請するには、以下のいずれかの方法をご利用ください：",
-      "li1": "Paddleカスタマーサポート：paddle.netで直接返金を申請",
-      "li2": "メールでのお問い合わせ：captain@purpleship.ioに購入履歴（領収書/決済情報）と共に申請",
+      "intro": "購入経路に応じて、以下の方法で返金をご請求ください：",
+      "li1": "ウェブでの購入（Paddle）— Paddleカスタマーサポート：paddle.netで直接返金を申請",
+      "li2": "ウェブでの購入（Paddle）— メールでのお問い合わせ：captain@purpleship.ioに購入履歴（領収書/決済情報）と共に申請",
+      "li3": "App StoreおよびGoogle Playでの購入：上記の第1条で案内した各ストアの返金手続きをご利用ください。",
       "p1": "迅速な処理のため、返金申請時には購入時に使用したメールアドレスと決済情報を併せてご提供ください。",
       "p2": "受付後、合理的な期間内に確認および処理結果を案内します。決済手段により返金処理期間が異なる場合があります。"
-    },
-    "section6": {
-      "title": "6. サービス別返金ポリシー",
-      "intro": "サービスごとに異なる返金ポリシーが適用される場合があります。",
-      "worldcanvas": {
-        "title": "WorldCanvas",
-        "desc": "WorldCanvas購入およびPaddle決済処理に関する追加詳細情報です。",
-        "link": "詳細を見る →"
-      }
     }
   },
   "supportPage": {
     "title": "Purpleship サポート",
     "subtitle": "Purpleshipアプリのお問い合わせ、不具合の報告、削除のご依頼、返金のご案内をまとめています。",
-    "lastUpdated": "最終更新：2026年11月27日",
+    "lastUpdated": "最終更新：2026年12月13日",
     "backToHome": "← ホームに戻る",
     "contact": {
       "title": "1. お問い合わせ",
@@ -586,9 +474,13 @@
     },
     "deletion": {
       "title": "3. データ削除のご依頼",
-      "p1": "Squadron RushとMural Meowにはアカウントがなく、ゲームの進行状況は端末内にのみ保存されます。アプリを削除すると、端末に保存されたデータも一緒に削除されます。",
-      "p2": "広告のためにGoogleが保有する情報は、端末のGoogle設定（広告IDのリセット・削除）やGoogleが提供するツールで管理できます。",
-      "p3": "会社が保管しているお問い合わせメールの削除をご希望の場合は、件名を「データ削除のご依頼」（데이터 삭제 요청）としてcaptain@purpleship.ioまでお送りください。会社はプライバシーポリシーに従い、遅滞なく対応します。",
+      "intro": "データの削除方法は、保存されている場所によって異なります。アプリを削除すると端末に保存されたデータは消去されますが、個人のクラウドや端末のバックアップ、広告提供事業者が処理した情報、Purpleshipの統計サーバーの記録、お問い合わせメール、決済記録は、以下のとおり別途扱われます。",
+      "p1": "端末に保存されるデータ：Movitの位置情報・移動記録、Stampitの会員券・スタンプの記録、Qnoteのノート、RoboEscape・Squadron Rush・Mural Meowのゲームの進行状況は、端末内にのみ保存され、Purpleshipのサーバーには送信されません。アプリを削除するかアプリのデータを消去すると、端末から削除されます。会社はこれらのデータを保有していないため、代わりに削除することはできません。",
+      "backup": "個人のクラウド・端末のバックアップ：利用者が選択したバックアップ（MovitのGoogle Driveバックアップ、StampitのiCloud・Google Driveバックアップ、Qnoteの個人クラウドへの保存・ファイルのエクスポート）と、端末の自動バックアップ（Squadron RushとMural MeowのAndroidのGoogleアカウントバックアップ、Mural MeowのiCloudまたはコンピュータのバックアップ）は、利用者ご自身のアカウントやコンピュータに保存され、Purpleshipには送信されません。アプリを削除してもバックアップが残る場合があるため、Google Drive、iCloud、端末のバックアップ設定からご自身で削除してください。RoboEscapeはAndroidの自動バックアップを使用していません。",
+      "p2": "広告提供事業者（Google）の情報：Movit、RoboEscape、Squadron Rush、Mural Meowの広告リクエストを通じてGoogleが処理する情報は、Googleが保管・管理します。Androidでは端末の設定で広告IDをリセットまたは削除でき、iOSのMovitでは設定＞プライバシーとセキュリティ＞トラッキングでトラッキングの許可をオフにできます。その他の情報は、Googleプライバシーポリシー（https://policies.google.com/privacy）で案内されているGoogleのツールで管理できます。アプリを削除すると、以降の送信は停止します。",
+      "stats": "Purpleshipの統計：アプリ利用統計とウェブサイト利用統計に使われるランダムな識別子は、アプリを削除するかアプリのデータを消去すると（ウェブサイトの場合は、ブラウザのサイトデータを消去すると）端末から削除されます。ただし、バックアップから端末を復元した場合、アプリの識別子は新しい端末に引き継がれることがあります。統計サーバーの日別記録には、氏名、メールアドレス、位置座標は含まれず、統計の目的が続く間保管し、サービス終了など目的が達成された時点で遅滞なく破棄します。",
+      "p3": "お問い合わせメール：会社が保管しているお問い合わせメールの削除をご希望の場合は、件名を「データ削除のご依頼」（데이터 삭제 요청）としてcaptain@purpleship.ioまでお送りください。会社はプライバシーポリシーに従い、遅滞なく対応します。ただし、消費者の苦情・紛争処理の記録など、法令により保管が必要な記録（3年間）は、その期間の経過後に破棄します。",
+      "payment": "決済記録：アプリ内購入の決済・注文の記録はGoogle PlayまたはAppleが保管しているため、該当するストアでご確認いただくか、削除をご依頼ください。",
       "privacyLink": "プライバシーポリシーを見る"
     },
     "refund": {
@@ -621,90 +513,15 @@
     },
     "appPrivacy": {
       "title": "6. アプリ別の個人情報のご案内",
-      "intro": "各アプリの個人情報の取り扱いは、プライバシーポリシーのアプリ別の欄でご確認いただけます。",
-      "muralmeow": "Mural Meow",
-      "squadronrush": "Squadron Rush",
+      "intro": "各アプリとウェブサイトの個人情報の取り扱いは、プライバシーポリシーの該当する欄でご確認いただけます。",
+      "website": "purpleship.io ウェブサイト（利用統計）",
+      "stampit": "Stampit",
+      "movit": "Movit",
+      "qnote": "Qnote",
       "roboescape": "RoboEscape",
-      "movit": "Movit"
-    }
-  },
-  "worldcanvasTermsPage": {
-    "brand": "WorldCanvas",
-    "title": "WorldCanvas 購入規約",
-    "subtitle": "本セクションは WorldCanvas ウェブサービスで提供される有料商品および仮想財 Purple の購入・使用・返金等に関する追加条件を定めます。",
-    "effectiveDate": "施行日: 2025年12月15日",
-    "backToTerms": "← 利用規約に戻る",
-    "section1": {
-      "title": "1. 定義",
-      "d1": "「有料商品」とは決済を通じて提供されるデジタルコンテンツ/権限/仮想財等を意味します。",
-      "d2": "「Purple」とは WorldCanvas サービス内で使用可能な仮想財（ポイント/クレジット）であり、現金と同等の価値で換金されません。",
-      "d3": "「消費」とは Purple を使用して機能/アイテムを購入したり使用限度を増加させる行為を意味します。"
-    },
-    "section2": {
-      "title": "2. Purple の使用先",
-      "p1": "ユーザーは Purple を購入して WorldCanvas サービス内の機能を利用できます。Purple の具体的な使用先はサービス画面に表示される案内に従います。",
-      "li1": "例：パレットカラー（パレットスロット）拡張",
-      "li2": "例：一度に「配置できるピクセル数の上限」増加（一括配置上限拡張）",
-      "li3": "例：その他の有料アイテム/機能（今後追加される可能性があります）"
-    },
-    "section3": {
-      "title": "3. 決済および提供",
-      "p1": "有料商品の価格、提供内容、決済手段、課金時点は決済画面または購入過程で表示される情報に従います。決済完了後 Purple または該当権限が即時（または合理的な時間内）に提供されます。",
-      "li1": "決済は第三者決済サービスプロバイダーを通じて処理される場合があります。",
-      "li2": "購入履歴および支給履歴はサービス内または決済手段の領収書で確認できます。",
-      "li3": "詳細な価格情報は価格ページをご参照ください。"
-    },
-    "section4": {
-      "title": "4. 撤回（返金）および例外",
-      "p1": "原則としてデジタルコンテンツ/仮想財は提供即時利用が開始される場合があり、関連法令が許容する範囲内で撤回が制限される場合があります。ただし、以下の事由に該当する場合は合理的な範囲で返金または補償手続きを提供します。",
-      "li1": "未支給/誤支給等、当社責任事由がある場合",
-      "li2": "決済エラー/重複決済等、正当な事由がある場合",
-      "li3": "法令上返金が要求される場合",
-      "li4": "Purple がすでに消費された場合、消費された範囲を除いて処理される場合があります（法令上制限がない範囲）。",
-      "li5": "詳細な返金ポリシーは返金ポリシーページをご参照ください。"
-    },
-    "section5": {
-      "title": "5. 未成年者の決済",
-      "p1": "未成年者が決済する場合、法定代理人の同意が必要な場合があり、法令に従ってキャンセル（返金）リクエストが可能な場合があります。"
-    },
-    "section6": {
-      "title": "6. 利用制限および回収",
-      "p1": "不正決済、ハッキング/不正利用、規約違反等が確認された場合、当社は関連法令およびサービスポリシーに従って支給された Purple/権限を回収したりアカウント利用を制限することができます。"
-    }
-  },
-  "worldcanvasRefundPage": {
-    "brand": "WorldCanvas",
-    "title": "WorldCanvas 返金ポリシー",
-    "subtitle": "Paddle決済システムによる返金案内",
-    "effectiveDate": "施行日：2026年1月1日",
-    "backToRefund": "← 返金ポリシーに戻る",
-    "section1": {
-      "title": "1. 決済処理",
-      "p1": "WorldCanvasのすべての決済はPaddle.comがMerchant of Record（販売者）として処理します。Paddleは決済、税務処理、返金を担当する認定決済サービスプロバイダーです。",
-      "p2": "購入時にはPaddleの決済規約が併せて適用され、領収書および決済関連のお問い合わせはPaddleを通じて処理されます。"
-    },
-    "section2": {
-      "title": "2. 14日間返金保証",
-      "highlight": "購入日から14日以内であれば、理由を問わず返金を申請できます。",
-      "p1": "返金期間は決済完了日から14日後に終了します。14日間の期限が満了する前に返金の意思を伝えれば、返金申請は有効です。",
-      "p2": "この返金保証は消費者の権利保護のためのもので、初回購入に適用されます。"
-    },
-    "section3": {
-      "title": "3. 返金申請方法",
-      "intro": "返金を申請するには、以下のいずれかの方法をご利用ください：",
-      "li1": "Paddleカスタマーサポート：paddle.netで直接返金を申請",
-      "li2": "メールでのお問い合わせ：captain@purpleship.ioに購入履歴（領収書/決済情報）と共に申請",
-      "p1": "迅速な処理のため、返金申請時には購入時に使用したメールアドレスと決済情報を併せてご提供ください。"
-    },
-    "section4": {
-      "title": "4. 14日後の返金制限",
-      "li1": "14日間の期間後、仮想通貨（Purple）がすでに使用されている場合、使用された部分を除いて返金が処理される場合があります。",
-      "li2": "決済手段により返金処理期間が異なる場合があります。（カード決済：最大120日以内の取引、PayPal：最大179日以内の取引）",
-      "li3": "不正決済、悪用、規約違反が確認された場合、返金が拒否される場合があります。"
-    },
-    "section5": {
-      "title": "5. お問い合わせ",
-      "p1": "返金および決済に関する追加のお問い合わせは、以下までご連絡ください："
+      "squadronrush": "Squadron Rush",
+      "muralmeow": "Mural Meow",
+      "contact": "上記のアプリおよびウェブサイトに関するお問い合わせ・削除のご依頼は、件名にアプリ名を記入してcaptain@purpleship.ioまでお送りください。"
     }
   }
 }

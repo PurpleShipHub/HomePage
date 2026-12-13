@@ -1,7 +1,9 @@
 {
   "title": "Purpleship",
+  "a11y": {
+    "menu": "Menu"
+  },
   "nav": {
-    "apps": "Sản phẩm",
     "privacy": "Chính Sách Bảo Mật",
     "terms": "Điều Khoản Dịch Vụ",
     "refund": "Chính Sách Hoàn Tiền",
@@ -9,136 +11,18 @@
   },
   "navMenu": {
     "movit": "Movit",
-    "stampit": "Stampit",
-    "worldcanvas": "WorldCanvas"
+    "stampit": "Stampit"
   },
   "products": {
     "title": "Sản phẩm của chúng tôi",
     "learnMore": "Tìm hiểu thêm",
     "movitSummary": "Khám phá thế giới thực và tạo bản đồ cá nhân của riêng bạn.",
-    "stampitSummary": "Quản lý thẻ thành viên, phiếu giảm giá và voucher một cách thông minh.",
-    "worldcanvasSummary": "Đặt pixel cùng mọi người trên toàn thế giới trên canvas chung."
+    "stampitSummary": "Quản lý thẻ hội viên trả trước, phiếu giảm giá và voucher một cách thông minh."
   },
   "description": {
     "line1": "Chúng tôi là tổ chức khám phá và phát triển các ứng dụng chưa từng tồn tại trên thế giới.",
     "line2": "Tìm kiếm những ý tưởng vô hạn từ vũ trụ,",
     "line3": "Chúng tôi hướng đến việc tạo ra điều chưa từng tồn tại."
-  },
-  "vision": {
-    "title": "Tầm Nhìn",
-    "line1": "Thông qua các ý tưởng và công nghệ đổi mới,",
-    "line2": "Purpleship hướng đến việc tạo ra các dịch vụ phá vỡ khuôn khổ hiện tại.",
-    "line3": "Bằng cách hiện thực hóa các ứng dụng chỉ tồn tại trong trí tưởng tượng,",
-    "line4": "Mục tiêu của chúng tôi là mang đến những trải nghiệm mới."
-  },
-  "join": {
-    "title": "Tham Gia Cùng Chúng Tôi",
-    "line1": "Cuộc khám phá của chúng tôi mới chỉ bắt đầu.",
-    "line2": "Hãy liên hệ với chúng tôi nếu bạn muốn cùng khám phá vũ trụ chưa biết.",
-    "line3": "Chúng tôi chào đón những người đam mê khám phá thế giới mới.",
-    "passionate": "Chúng tôi đang chờ đón những người nhiệt huyết"
-  },
-  "donation": "Ủng Hộ",
-  "footer": {
-    "copyright": "© 2025 Purpleship. Đã đăng ký bản quyền.",
-    "contact": "Liên hệ: captain@purpleship.io",
-    "pricing": "Giá",
-    "privacy": "Chính sách bảo mật",
-    "termsConditions": "Điều khoản dịch vụ",
-    "refund": "Chính sách hoàn tiền"
-  },
-  "worldcanvas": {
-    "title": "WorldCanvas",
-    "nav": {
-      "home": "Trang chủ",
-      "download": "Bắt đầu"
-    },
-    "hero": {
-      "title": "WorldCanvas",
-      "subtitle": "Canvas cộng tác",
-      "description": "Đặt pixel trên canvas chia sẻ cùng mọi người trên khắp thế giới và cùng nhau hoàn thành tác phẩm."
-    },
-    "features": {
-      "title": "Tính năng chính",
-      "collab": {
-        "title": "Cộng tác thời gian thực",
-        "description": "Cùng làm việc trên cùng một canvas tại cùng thời điểm, mọi thay đổi cập nhật tức thì."
-      },
-      "palette": {
-        "title": "Bảng màu & pixel",
-        "description": "Chọn màu, đặt pixel và lấp đầy canvas khổng lồ cùng cộng đồng."
-      },
-      "fast": {
-        "title": "Điều khiển nhanh",
-        "description": "Giao diện mượt mà giúp di chuyển nhanh và làm việc tại khu vực bạn muốn."
-      }
-    },
-    "download": {
-      "title": "Bắt đầu ngay",
-      "description": "WorldCanvas đã ra mắt. Đặt pixel của bạn trên canvas được chia sẻ bởi mọi người trên khắp thế giới.",
-      "cta": "Mở canvas →"
-    },
-    "footer": {
-      "copyright": "© 2025 Purpleship. Bảo lưu mọi quyền.",
-      "contact": "Liên hệ: captain@purpleship.io",
-      "pricing": "Giá",
-      "privacy": "Chính sách bảo mật",
-      "termsConditions": "Điều khoản dịch vụ",
-      "refund": "Chính sách hoàn tiền"
-    }
-  },
-  "qroom": {
-    "hero": {
-      "title": "Chia sẻ file P2P không để lại dấu vết",
-      "description": "Tạo phòng bằng mã PIN 6 chữ số và chia sẻ file. Không lưu trữ trên máy chủ — file được truyền trực tiếp giữa các trình duyệt. Rời phòng và mọi dấu vết đều biến mất."
-    },
-    "cta": "Sử dụng",
-    "nav": {
-      "home": "Trang chủ",
-      "try": "Sử dụng"
-    }
-  },
-  "qnote": {
-    "hero": {
-      "title": "Bảng ghi chú tức thời cho “ngay bây giờ”",
-      "description": "Tạo mã 6 chữ số và chia sẻ liên kết để mọi người có thể cùng ghi chú và sắp xếp trong cùng một không gian. Bắt đầu nhanh, không cần cấu hình và kết thúc gọn gàng khi xong."
-    },
-    "tagline": "Tạo mã 6 chữ số và chia sẻ liên kết để mọi người có thể cùng ghi chú và sắp xếp trong cùng một không gian. Bắt đầu nhanh, không cần cấu hình và kết thúc gọn gàng khi xong.",
-    "cta": "Sử dụng",
-    "nav": {
-      "home": "Trang chủ",
-      "try": "Sử dụng"
-    }
-  },
-  "pricingPage": {
-    "brand": "Purpleship",
-    "title": "Giá",
-    "subtitle": "Thông tin giá các gói tiền tệ ảo (Purple) của WorldCanvas. (Trước khi ra mắt; có thể thay đổi.)",
-    "lastUpdated": "Cập nhật lần cuối: 15 tháng 12 năm 2025",
-    "backToHome": "← Quay lại Trang chủ",
-    "nav": {},
-    "plans": {
-      "starter": {
-        "title": "Starter",
-        "price": "$5",
-        "desc": "25.000 Purple"
-      },
-      "standard": {
-        "title": "Standard",
-        "price": "$30",
-        "desc": "150.000 Purple + 5% thưởng (tổng 157.500 Purple)"
-      },
-      "pro": {
-        "title": "Pro",
-        "price": "$50",
-        "desc": "250.000 Purple + 10% thưởng (tổng 275.000 Purple)"
-      },
-      "common": {
-        "li1": "Dùng để mở rộng màu/ô bảng màu, v.v.",
-        "li2": "Dùng để tăng giới hạn đặt pixel hàng loạt, v.v."
-      }
-    },
-    "note": "Giá hiển thị chỉ mang tính tham khảo; số tiền thanh toán cuối cùng có thể thay đổi tùy thuộc vào thuế/tỷ giá/phương thức thanh toán."
   },
   "movit": {
     "title": "Movit",
@@ -162,8 +46,8 @@
         "description": "Định vị GPS chính xác giúp mở khóa ngay lập tức các khu vực bạn khám phá và lưu lại từng bước chân."
       },
       "privacy": {
-        "title": "Bảo mật quyền riêng tư tuyệt đối",
-        "description": "Toàn bộ dữ liệu được lưu trên thiết bị của bạn; chúng tôi không lưu trữ thông tin cá nhân trên máy chủ."
+        "title": "Lộ trình của bạn nằm trên thiết bị của bạn",
+        "description": "Vị trí và hồ sơ di chuyển của bạn được lưu trên thiết bị và không được tải lên máy chủ của Purpleship. Chỉ có số liệu thống kê sử dụng ứng dụng (mã định danh cài đặt ngẫu nhiên, phiên bản ứng dụng, hệ điều hành, v.v.) được gửi đến máy chủ thống kê của Purpleship mỗi ngày một lần. Cách xử lý dữ liệu của tính năng sao lưu Google Drive tùy chọn cũng như các dịch vụ bản đồ và quảng cáo được giải thích trong Chính sách Bảo mật."
       },
       "record": {
         "title": "Nhật ký khám phá cá nhân",
@@ -172,7 +56,7 @@
     },
     "download": {
       "title": "Tải ngay",
-      "description": "Cài đặt Movit trên Android để bắt đầu hành trình khám phá!",
+      "description": "Cài đặt Movit trên Android và iOS ngay hôm nay để bắt đầu hành trình khám phá!",
       "android": "Tải cho Android",
       "ios": "Tải cho iOS"
     },
@@ -180,9 +64,29 @@
       "copyright": "© 2025 Purpleship. Bảo lưu mọi quyền.",
       "contact": "Liên hệ: captain@purpleship.io",
       "privacy": "Chính sách bảo mật",
-      "termsConditions": "Điều khoản dịch vụ",
-      "refund": "Chính sách hoàn tiền"
+      "termsConditions": "Điều khoản dịch vụ"
     }
+  },
+  "vision": {
+    "title": "Tầm Nhìn",
+    "line1": "Thông qua các ý tưởng và công nghệ đổi mới,",
+    "line2": "Purpleship hướng đến việc tạo ra các dịch vụ phá vỡ khuôn khổ hiện tại.",
+    "line3": "Bằng cách hiện thực hóa các ứng dụng chỉ tồn tại trong trí tưởng tượng,",
+    "line4": "Mục tiêu của chúng tôi là mang đến những trải nghiệm mới."
+  },
+  "join": {
+    "title": "Tham Gia Cùng Chúng Tôi",
+    "line1": "Cuộc khám phá của chúng tôi mới chỉ bắt đầu.",
+    "line2": "Hãy liên hệ với chúng tôi nếu bạn muốn cùng khám phá vũ trụ chưa biết.",
+    "line3": "Chúng tôi chào đón những người đam mê khám phá thế giới mới.",
+    "passionate": "Hãy gửi đề xuất hợp tác hoặc ý tưởng đến captain@purpleship.io."
+  },
+  "donation": "Ủng Hộ",
+  "footer": {
+    "copyright": "© 2025 Purpleship. Bảo lưu mọi quyền.",
+    "contact": "Liên hệ: captain@purpleship.io",
+    "privacy": "Chính sách bảo mật",
+    "termsConditions": "Điều khoản dịch vụ"
   },
   "stampit": {
     "title": "Stampit",
@@ -192,14 +96,14 @@
     },
     "hero": {
       "title": "Stampit",
-      "subtitle": "Ứng dụng quản lý hội viên",
-      "description": "Ứng dụng di động thông minh giúp bạn quản lý thẻ hội viên trả trước, phiếu giảm giá và voucher giới hạn lượt sử dụng thật dễ dàng. Gom tất cả chương trình vào một nơi và không bỏ lỡ số lượt còn lại."
+      "subtitle": "Ứng dụng quản lý thẻ hội viên",
+      "description": "Ứng dụng di động thông minh giúp bạn quản lý thẻ hội viên trả trước, phiếu giảm giá và voucher giới hạn lượt sử dụng thật dễ dàng. Gom tất cả thẻ vào một nơi và không bỏ lỡ số lượt còn lại."
     },
     "features": {
       "title": "Tính năng chính",
       "register": {
-        "title": "Đăng ký & quản lý hội viên",
-        "description": "Dễ dàng đăng ký và quản lý hội viên trả trước, voucher và phiếu giảm giá chỉ trong một nơi."
+        "title": "Đăng ký & quản lý thẻ hội viên",
+        "description": "Dễ dàng đăng ký và quản lý thẻ hội viên trả trước, voucher và phiếu giảm giá chỉ trong một nơi."
       },
       "check": {
         "title": "Theo dõi lượt sử dụng",
@@ -207,7 +111,7 @@
       },
       "remaining": {
         "title": "Xem số lượt còn lại",
-        "description": "Nhìn nhanh số lượt còn lại của từng hội viên để không bị nhầm lẫn."
+        "description": "Nhìn nhanh số lượt còn lại của từng thẻ hội viên để không bị nhầm lẫn."
       },
       "integration": {
         "title": "Quản lý tập trung",
@@ -219,12 +123,12 @@
       },
       "history": {
         "title": "Lịch sử sử dụng",
-        "description": "Xem lại bạn đã dùng hội viên nào vào thời điểm nào và phân tích thói quen của mình."
+        "description": "Xem lại bạn đã sử dụng thẻ nào vào thời điểm nào và phân tích thói quen của mình."
       }
     },
     "download": {
       "title": "Tải ngay",
-      "description": "Cài đặt Stampit ngay trên Android và iOS để bắt đầu quản lý hội viên thật thông minh.",
+      "description": "Cài đặt Stampit ngay trên Android và iOS để bắt đầu quản lý thẻ hội viên thật thông minh.",
       "android": "Tải cho Android",
       "ios": "Tải cho iOS"
     },
@@ -232,30 +136,35 @@
       "copyright": "© 2025 Purpleship. Bảo lưu mọi quyền.",
       "contact": "Liên hệ: captain@purpleship.io",
       "privacy": "Chính sách bảo mật",
-      "termsConditions": "Điều khoản dịch vụ",
-      "refund": "Chính sách hoàn tiền"
+      "termsConditions": "Điều khoản dịch vụ"
     }
   },
   "privacyPage": {
-    "brand": "Purpleship",
     "title": "Chính Sách Bảo Mật Purpleship",
     "subtitle": "Chính sách về việc thu thập, sử dụng và quản lý thông tin cá nhân cho các dịch vụ Purpleship.",
     "effectiveDate": "Ngày có hiệu lực: 10 tháng 11 năm 2026",
     "backToHome": "← Quay lại Trang chủ",
     "section1": {
       "title": "1. Phạm Vi và Nguyên Tắc Cơ Bản",
-      "p1": "Chính sách này áp dụng cho Purpleship (sau đây gọi là \"Công ty\") và tất cả các dịch vụ do Công ty điều hành (ví dụ: Stampit, Movit, Qnote, WorldCanvas, v.v.).",
+      "p1": "Chính sách này quy định các tiêu chuẩn xử lý thông tin cá nhân áp dụng chung cho trang web purpleship.io và các ứng dụng Movit, Stampit, Qnote, RoboEscape, Squadron Rush và Mural Meow do Purpleship vận hành (sau đây gọi là “Công ty”).",
       "p2": "Công ty chỉ thu thập thông tin cá nhân tối thiểu cần thiết để cung cấp dịch vụ. Các yêu cầu cụ thể cho từng dịch vụ được nêu riêng trong phần \"Thông Báo Dành Riêng Cho Dịch Vụ\"."
     },
     "section2": {
       "title": "2. Thông Tin Thu Thập và Mục Đích Sử Dụng (Chung)",
       "intro": "Công ty chỉ thu thập thông tin tối thiểu cần thiết cho việc cung cấp dịch vụ và hỗ trợ khách hàng.",
-      "li1": "Sử dụng trang web: Nhật ký truy cập, thông tin trình duyệt/hệ điều hành, lịch sử sử dụng qua cookie và công nghệ tương tự (cho thống kê và cải thiện dịch vụ)",
+      "li1": "Sử dụng trang web: Nhật ký truy cập, thông tin trình duyệt/hệ điều hành, lịch sử sử dụng dịch vụ qua cookie của Google Analytics, và số liệu thống kê sử dụng trang web riêng của Purpleship dựa trên một mã định danh ngẫu nhiên lưu trong bộ nhớ trình duyệt (localStorage) (xem 2.2) — phục vụ thống kê và cải thiện dịch vụ",
       "li2": "Xử lý yêu cầu: Tên, email và nội dung yêu cầu nhận được qua các kênh liên hệ (email, v.v.)",
       "li3": "Nhật ký kỹ thuật: Nhật ký lỗi, thông tin thiết bị (model, phiên bản hệ điều hành, v.v.) để phân tích ổn định",
       "analytics": {
         "title": "2.1 Công Cụ Phân Tích Web/Ứng Dụng",
-        "p1": "Chúng tôi có thể thu thập thống kê sử dụng ẩn danh bằng các công cụ phân tích như Google Analytics. Chúng tôi áp dụng ẩn danh hóa IP và không trực tiếp xác định cá nhân."
+        "p1": "Trang web có thể thu thập thống kê sử dụng ẩn danh bằng Google Analytics (sử dụng cookie). Chúng tôi áp dụng ẩn danh hóa IP và giả danh hóa, và không trực tiếp xác định cá nhân. Ngoài ra, chúng tôi vận hành số liệu thống kê sử dụng trang web riêng của Purpleship, sử dụng một mã định danh ngẫu nhiên lưu trong bộ nhớ trình duyệt (localStorage) thay vì cookie; xem 2.2 bên dưới. Thống kê sử dụng ứng dụng được mô tả trong mục của từng ứng dụng ở phần 8."
+      },
+      "webStats": {
+        "title": "2.2 Thống kê sử dụng trang web (purpleship.io)",
+        "dates": "Ngày đăng: 13 tháng 12 năm 2026 · Áp dụng cho trang chủ, trang Movit và trang Stampit của purpleship.io",
+        "p1": "Để nắm được tình hình truy cập trang web, Công ty sử dụng tập lệnh thống kê riêng (pulse.js) trên trang chủ, trang Movit và trang Stampit của purpleship.io. Trong lần truy cập đầu tiên, tập lệnh này tạo một mã định danh ngẫu nhiên (UUID, không được tạo từ thông tin thiết bị hay tài khoản) và lưu vào localStorage của trình duyệt (khóa: purpleship:pulse:install_id), không phải vào cookie; để chỉ gửi mỗi ngày một lần, tập lệnh cũng lưu ngày của lần thử gửi gần nhất (theo UTC). Sau đó, tối đa một lần mỗi ngày theo ngày UTC, tập lệnh gửi mã định danh này, một giá trị cố định biểu thị trang web Purpleship, chuỗi phiên bản của trang, loại hệ điều hành được nhận diện trong trình duyệt (android/ios/windows/macos/linux/other), giá trị nền tảng (web) và phiên bản định dạng dữ liệu đến máy chủ thống kê của Purpleship (pulse-api.purpleshiphub.workers.dev, vận hành trên Cloudflare Workers và D1). Nếu không thể sử dụng bộ nhớ của trình duyệt, sẽ không có dữ liệu nào được gửi.",
+        "p2": "Máy chủ thống kê không lưu địa chỉ IP. Thay vào đó, máy chủ lưu dưới dạng bản ghi theo ngày cho từng mã định danh: mã quốc gia do mạng Cloudflare xác định từ địa chỉ IP, cùng với loại trình duyệt, loại thiết bị (di động/máy tính bảng/máy tính để bàn) và việc trang có được mở trong webview bên trong ứng dụng hay không, được suy ra từ tiêu đề User-Agent của yêu cầu; chuỗi User-Agent gốc không được lưu. Lưu lượng từ các trình thu thập dữ liệu tự động bị loại khỏi thống kê. Nội dung trang, các URL đã truy cập, tên và địa chỉ email không được thu thập.",
+        "p3": "Khi bạn xóa dữ liệu trang web (localStorage) trong trình duyệt, mã định danh sẽ bị xóa khỏi trình duyệt; nếu bạn truy cập lại các trang này, một mã mới sẽ được tạo. Bản ghi theo ngày trên máy chủ được lưu giữ trong thời gian mục đích thống kê còn duy trì và được hủy ngay khi mục đích đã đạt được, chẳng hạn khi dịch vụ kết thúc. Thống kê này được vận hành tách biệt với Google Analytics được mô tả ở mục 2.1."
       }
     },
     "section3": {
@@ -270,7 +179,7 @@
       "p1": "Về nguyên tắc, Công ty không cung cấp thông tin cá nhân của người dùng cho bên thứ ba. Tuy nhiên, có thể được cung cấp ngoại lệ trong các trường hợp sau:",
       "li1": "Khi người dùng đã đồng ý rõ ràng trước",
       "li2": "Khi có cơ sở pháp lý hoặc yêu cầu hợp pháp từ cơ quan điều tra",
-      "p2": "Information transfers by the external map and advertising services used by Movit on iOS, and by the optional Google Drive backup, are described separately in “Additional notice for Movit on iOS” below.",
+      "p2": "Việc chuyển thông tin qua các dịch vụ bản đồ và quảng cáo bên ngoài mà Movit trên iOS sử dụng, cũng như qua tính năng sao lưu Google Drive tùy chọn, được mô tả riêng trong “Thông báo bổ sung cho Movit trên iOS” bên dưới.",
       "p3": "Việc chuyển dữ liệu ra nước ngoài cho Google LLC (Hoa Kỳ) qua SDK quảng cáo của ứng dụng RoboEscape được mô tả trong mục ‘RoboEscape’ bên dưới.",
       "p4": "Việc chuyển dữ liệu ra nước ngoài cho Google LLC (Hoa Kỳ) qua SDK quảng cáo của ứng dụng Movit (iOS và Android) được mô tả trong mục ‘Movit’ bên dưới.",
       "p5": "Việc chuyển dữ liệu ra nước ngoài cho Google LLC (Hoa Kỳ) qua SDK quảng cáo của ứng dụng Squadron Rush (iOS và Android) được mô tả trong mục ‘Squadron Rush’ bên dưới.",
@@ -305,17 +214,17 @@
       "toggleDetails": "Xem chi tiết",
       "collapseDetails": "Thu gọn",
       "stampit": {
-        "title": "Stampit (Quản Lý Thành Viên)",
-        "summary": "Ứng dụng quản lý thành viên và sử dụng phiếu giảm giá. Dữ liệu được lưu trữ cục bộ trên thiết bị theo mặc định.",
-        "li1": "Thông tin thu thập: Tên cửa hàng/thành viên, hồ sơ tem/lượt ghé thăm, cài đặt thông báo",
+        "title": "Stampit (Quản Lý Thẻ Hội Viên)",
+        "summary": "Ứng dụng quản lý việc sử dụng thẻ hội viên và phiếu giảm giá. Dữ liệu được lưu trữ cục bộ trên thiết bị theo mặc định.",
+        "li1": "Thông tin thu thập: Tên cửa hàng/thẻ hội viên, hồ sơ tem/lượt ghé thăm, cài đặt thông báo",
         "li2": "Vị trí lưu trữ: Được lưu trữ cục bộ trên thiết bị của người dùng và không được truyền đến máy chủ Công ty. Tuy nhiên, số liệu thống kê sử dụng ứng dụng mô tả bên dưới được gửi đến máy chủ thống kê của Purpleship mỗi ngày một lần.",
         "li3": "Sao lưu/Đồng bộ: Nếu người dùng chọn, được sao lưu dưới dạng tệp vào iCloud/Google Drive cá nhân.",
         "stats": {
-          "title": "Stampit app usage statistics (Android and iOS)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, Stampit sends once per day (by UTC date) on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and its version, the platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Test builds that are not production releases also send a build-environment label. Store and membership names, stamp and visit records, notification settings, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "Thống kê sử dụng ứng dụng Stampit (Android và iOS)",
+          "dates": "Ngày đăng: 11 tháng 12 năm 2026 · Áp dụng từ phiên bản ứng dụng có tính năng thống kê này",
+          "p1": "Để nắm được mỗi phiên bản được sử dụng như thế nào, vào những ngày ứng dụng được mở, Stampit gửi đến máy chủ thống kê của Purpleship mỗi ngày một lần (theo ngày UTC): một mã định danh cài đặt ngẫu nhiên được tạo trong lần khởi chạy đầu tiên (không được tạo từ thông tin thiết bị hay tài khoản), phiên bản ứng dụng, hệ điều hành và phiên bản của hệ điều hành, nền tảng (Android/iOS) và phiên bản định dạng dữ liệu. Các bản dựng thử nghiệm không phải bản phát hành chính thức còn gửi thêm nhãn môi trường bản dựng. Tên cửa hàng và tên thẻ hội viên, hồ sơ tem và lượt ghé thăm, cài đặt thông báo, mã định danh quảng cáo và thông tin tài khoản không được gửi.",
+          "p2": "Máy chủ thống kê không lưu địa chỉ IP. Cùng với bản ghi theo ngày cho từng mã định danh cài đặt, máy chủ lưu mã quốc gia được xác định từ địa chỉ IP kết nối và loại thiết bị được suy ra từ chuỗi nhận diện cố định của ứng dụng. Máy chủ thống kê chạy trên hạ tầng Cloudflare.",
+          "p3": "Mã định danh cài đặt bị xóa khỏi thiết bị khi bạn xóa ứng dụng hoặc xóa dữ liệu của ứng dụng, nhưng có thể được chuyển sang thiết bị mới khi thiết bị được khôi phục từ bản sao lưu. Bản ghi theo ngày trên máy chủ được lưu giữ trong thời gian mục đích thống kê còn duy trì và được xóa ngay khi mục đích đã đạt được, chẳng hạn khi dịch vụ kết thúc."
         }
       },
       "movit": {
@@ -327,23 +236,23 @@
         "li4": "Sao lưu/đồng bộ: dữ liệu vị trí chỉ được sao lưu lên đám mây cá nhân của người dùng (ví dụ: Google Drive) khi người dùng yêu cầu rõ ràng.",
         "li5": "Khi sử dụng SDK bản đồ/vị trí của bên thứ ba để cung cấp bản đồ hoặc chỉ đường, chính sách quyền riêng tư của nhà cung cấp đó cũng được áp dụng.",
         "ios": {
-          "title": "Additional notice for Movit on iOS",
-          "locationTitle": "Location records and optional backup",
-          "locationP1": "When you allow location access, Movit stores your movement records on your device. On iOS the app requests “While Using the App” location permission; while recording, it uses background location updates and the system location indicator. You can stop recording from the app menu or withdraw location permission in iOS Settings. Movement records are not uploaded to Purpleship servers. If you choose a Google Drive backup, the backup file is sent to your own Google Drive account.",
-          "mapTitle": "Map display — MapTiler",
-          "mapP1": "Movit displays the map with map tiles fetched from MapTiler’s servers. For this, the tile coordinates and zoom level of the map area being displayed, your IP address and an app identification string are sent to MapTiler. The purpose is to deliver the requested map images. The app does not upload your stored movement record files to MapTiler. The displayed map area may correspond to your current location. MapTiler’s privacy policy is available at https://www.maptiler.com/privacy-policy/.",
-          "adsTitle": "Advertising and consent management — Google",
-          "adsP1": "Movit uses Google AdMob banner ads, optional rewarded ads and the Google User Messaging Platform (UMP). Ad requests are sent to Google. The ad SDK processing items published by Google are: IP address and the approximate location derived from it, app- or developer-scoped device identifiers, ad impression, video view and interaction information, and error and performance information. The purposes are third-party ad delivery, measurement and analytics, and diagnosis and improvement of the ad SDK. Processing of each item depends on device permissions, consent status and Google’s ad processing. The app does not put GPS coordinates or stored movement records directly into ad requests.",
-          "adsP2": "The app updates consent information through UMP, shows any required form, and requests ads only once ad requests are allowed. If UMP requires a privacy options entry point, you can reopen it from the app menu. Purpleship does not use this advertising data for its own marketing or to promote other apps. Google’s data processing is governed by the Google Privacy Policy (https://policies.google.com/privacy).",
+          "title": "Thông báo bổ sung cho Movit trên iOS",
+          "locationTitle": "Hồ sơ vị trí và sao lưu tùy chọn",
+          "locationP1": "Khi bạn cho phép truy cập vị trí, Movit lưu hồ sơ di chuyển của bạn trên thiết bị. Trên iOS, ứng dụng yêu cầu quyền vị trí “Khi dùng ứng dụng”; trong lúc ghi, ứng dụng dùng cập nhật vị trí nền và chỉ báo vị trí của hệ thống. Bạn có thể dừng ghi từ menu ứng dụng hoặc rút lại quyền vị trí trong Cài đặt iOS. Hồ sơ di chuyển không được tải lên máy chủ của Purpleship. Nếu bạn chọn sao lưu Google Drive, tệp sao lưu được gửi đến tài khoản Google Drive của chính bạn.",
+          "mapTitle": "Hiển thị bản đồ — MapTiler",
+          "mapP1": "Movit hiển thị bản đồ bằng các ô bản đồ (map tile) lấy từ máy chủ của MapTiler. Để làm vậy, tọa độ ô và mức thu phóng của khu vực bản đồ đang hiển thị, địa chỉ IP của bạn và một chuỗi nhận diện ứng dụng được gửi đến MapTiler. Mục đích là cung cấp các hình ảnh bản đồ được yêu cầu. Ứng dụng không tải các tệp hồ sơ di chuyển đã lưu của bạn lên MapTiler. Khu vực bản đồ được hiển thị có thể tương ứng với vị trí hiện tại của bạn. Chính sách quyền riêng tư của MapTiler có tại https://www.maptiler.com/privacy-policy/.",
+          "adsTitle": "Quảng cáo và quản lý sự đồng ý — Google",
+          "adsP1": "Movit sử dụng quảng cáo biểu ngữ Google AdMob, quảng cáo có thưởng tùy chọn và Google User Messaging Platform (UMP). Yêu cầu quảng cáo được gửi đến Google. Các mục xử lý của SDK quảng cáo mà Google công bố gồm: địa chỉ IP và vị trí gần đúng suy ra từ đó, mã nhận dạng thiết bị trong phạm vi ứng dụng hoặc nhà phát triển, thông tin về lượt hiển thị quảng cáo, lượt xem video và tương tác, cùng thông tin lỗi và hiệu suất. Mục đích là phân phối quảng cáo của bên thứ ba, đo lường và phân tích, cũng như chẩn đoán và cải thiện SDK quảng cáo. Việc xử lý từng mục phụ thuộc vào quyền của thiết bị, trạng thái đồng ý và cách Google xử lý quảng cáo. Ứng dụng không đưa trực tiếp tọa độ GPS hay hồ sơ di chuyển đã lưu vào yêu cầu quảng cáo.",
+          "adsP2": "Ứng dụng cập nhật thông tin đồng ý thông qua UMP, hiển thị biểu mẫu cần thiết (nếu có) và chỉ yêu cầu quảng cáo khi việc yêu cầu quảng cáo được cho phép. Nếu UMP yêu cầu có điểm truy cập tùy chọn quyền riêng tư, bạn có thể mở lại từ menu ứng dụng. Purpleship không sử dụng dữ liệu quảng cáo này cho hoạt động tiếp thị của riêng mình hoặc để quảng bá các ứng dụng khác. Việc Google xử lý dữ liệu tuân theo Chính sách quyền riêng tư của Google (https://policies.google.com/privacy).",
           "transferTitle": "Chuyển dữ liệu ra nước ngoài — Google (iOS)",
           "transfer": "Bên nhận là Google LLC (Hoa Kỳ; liên hệ về quyền riêng tư: https://support.google.com/policies/contact/general_privacy_form). Dữ liệu được chuyển là các dữ liệu SDK quảng cáo nêu ở trên (địa chỉ IP và vị trí gần đúng suy ra từ đó, mã nhận dạng thiết bị trong phạm vi ứng dụng hoặc nhà phát triển, lượt hiển thị quảng cáo, lượt xem video và tương tác, dữ liệu lỗi và hiệu suất), cùng với mã định danh quảng cáo (IDFA) nếu bạn cho phép theo dõi. Mục đích: phân phối, đo lường và phân tích quảng cáo, cũng như chẩn đoán và cải thiện SDK quảng cáo. Dữ liệu được gửi qua mạng khi yêu cầu quảng cáo trong lúc sử dụng ứng dụng và được lưu giữ theo chính sách của Google (https://policies.google.com/technologies/retention). Công ty thực hiện việc chuyển này bằng cách công khai các nội dung trên trong chính sách này (Điều 28-8 khoản 1 điểm 3 của 「개인정보 보호법」 (Luật Bảo vệ Thông tin Cá nhân)).",
           "refuse": "Cách từ chối và hệ quả: (1) Chọn “Yêu cầu ứng dụng không theo dõi” khi ứng dụng hỏi lần đầu, hoặc tắt cho phép theo dõi của Movit trong Cài đặt iOS > Quyền riêng tư & Bảo mật > Theo dõi. Khi đó mã định danh quảng cáo (IDFA) không được chia sẻ và quảng cáo cá nhân hóa bị hạn chế. Tuy nhiên, một số dữ liệu như địa chỉ IP và dữ liệu chẩn đoán vẫn tiếp tục được gửi khi yêu cầu quảng cáo; ứng dụng vẫn dùng được. (2) Nếu bạn gỡ cài đặt ứng dụng, mọi việc truyền dữ liệu đều dừng."
         },
         "stats": {
-          "title": "Movit app usage statistics (Android and iOS)",
-          "p1": "To understand how each version is used, Movit sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Movement records, GPS location coordinates, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is removed from the device when the app is deleted or its data is cleared. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "Thống kê sử dụng ứng dụng Movit (Android và iOS)",
+          "p1": "Để nắm được mỗi phiên bản được sử dụng như thế nào, vào những ngày ứng dụng được mở, Movit gửi đến máy chủ thống kê của Purpleship mỗi ngày một lần: một mã định danh cài đặt ngẫu nhiên được tạo trong lần khởi chạy đầu tiên (không được tạo từ thông tin thiết bị hay tài khoản), phiên bản ứng dụng, hệ điều hành và nền tảng (Android/iOS) và phiên bản định dạng dữ liệu. Hồ sơ di chuyển, tọa độ vị trí GPS, mã định danh quảng cáo và thông tin tài khoản không được gửi.",
+          "p2": "Máy chủ thống kê không lưu địa chỉ IP. Cùng với bản ghi theo ngày cho từng mã định danh cài đặt, máy chủ lưu mã quốc gia được xác định từ địa chỉ IP kết nối và loại thiết bị được suy ra từ chuỗi nhận diện cố định của ứng dụng. Máy chủ thống kê chạy trên hạ tầng Cloudflare.",
+          "p3": "Mã định danh cài đặt bị xóa khỏi thiết bị khi bạn xóa ứng dụng hoặc xóa dữ liệu của ứng dụng. Bản ghi theo ngày trên máy chủ được lưu giữ trong thời gian mục đích thống kê còn duy trì và được xóa ngay khi mục đích đã đạt được, chẳng hạn khi dịch vụ kết thúc."
         },
         "android": {
           "ads": "Quảng cáo (Android): ứng dụng Android có Google Mobile Ads SDK (AdMob) và Google User Messaging Platform (UMP) và hiển thị quảng cáo.",
@@ -373,11 +282,11 @@
         "analytics": "Công cụ phân tích: phân tích trang web ở mục 2.1, như Google Analytics, áp dụng cho trang web, không áp dụng cho ứng dụng RoboEscape. Nhật ký chơi của ứng dụng chỉ nằm trên thiết bị và không được gửi đi. Số liệu thống kê sử dụng ứng dụng được gửi đến máy chủ thống kê của Purpleship được mô tả bên dưới.",
         "inAppLink": "Thông báo trong ứng dụng: liên kết đến chính sách này sẽ được thêm vào màn hình cài đặt của ứng dụng.",
         "stats": {
-          "title": "RoboEscape app usage statistics (Android)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, RoboEscape sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "Thống kê sử dụng ứng dụng RoboEscape (Android)",
+          "dates": "Ngày đăng: 11 tháng 12 năm 2026 · Áp dụng từ phiên bản ứng dụng có tính năng thống kê này",
+          "p1": "Để nắm được mỗi phiên bản được sử dụng như thế nào, vào những ngày ứng dụng được mở, RoboEscape gửi đến máy chủ thống kê của Purpleship mỗi ngày một lần: một mã định danh cài đặt ngẫu nhiên được tạo trong lần khởi chạy đầu tiên (không được tạo từ thông tin thiết bị hay tài khoản), phiên bản ứng dụng, hệ điều hành và nền tảng (Android) và phiên bản định dạng dữ liệu. Tiến trình chơi, hồ sơ chơi, mã định danh quảng cáo và thông tin tài khoản không được gửi.",
+          "p2": "Máy chủ thống kê không lưu địa chỉ IP. Cùng với bản ghi theo ngày cho từng mã định danh cài đặt, máy chủ lưu mã quốc gia được xác định từ địa chỉ IP kết nối và loại thiết bị được suy ra từ chuỗi nhận diện cố định của ứng dụng. Máy chủ thống kê chạy trên hạ tầng Cloudflare.",
+          "p3": "Mã định danh cài đặt bị xóa khỏi thiết bị khi bạn xóa ứng dụng hoặc xóa dữ liệu của ứng dụng, nhưng có thể được chuyển sang thiết bị mới khi thiết bị được khôi phục từ bản sao lưu. Bản ghi theo ngày trên máy chủ được lưu giữ trong thời gian mục đích thống kê còn duy trì và được xóa ngay khi mục đích đã đạt được, chẳng hạn khi dịch vụ kết thúc."
         }
       },
       "squadronrush": {
@@ -396,11 +305,11 @@
         "analytics": "Công cụ phân tích: phân tích trang web ở mục 2.1, như Google Analytics, áp dụng cho trang web, không áp dụng cho ứng dụng Squadron Rush. Ứng dụng không kết nối dịch vụ phân tích nào của bên thứ ba và không gửi dữ liệu chơi. Số liệu thống kê sử dụng ứng dụng được gửi đến máy chủ thống kê của Purpleship được mô tả bên dưới.",
         "inAppLink": "Thông báo trong ứng dụng: màn hình cài đặt của ứng dụng liên kết đến mục này (https://purpleship.io/privacy/#squadronrush). Có thể gửi thắc mắc đến địa chỉ liên hệ ở mục 9 (captain@purpleship.io).",
         "stats": {
-          "title": "Squadron Rush app usage statistics (Android and iOS)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, Squadron Rush sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "Thống kê sử dụng ứng dụng Squadron Rush (Android và iOS)",
+          "dates": "Ngày đăng: 11 tháng 12 năm 2026 · Áp dụng từ phiên bản ứng dụng có tính năng thống kê này",
+          "p1": "Để nắm được mỗi phiên bản được sử dụng như thế nào, vào những ngày ứng dụng được mở, Squadron Rush gửi đến máy chủ thống kê của Purpleship mỗi ngày một lần: một mã định danh cài đặt ngẫu nhiên được tạo trong lần khởi chạy đầu tiên (không được tạo từ thông tin thiết bị hay tài khoản), phiên bản ứng dụng, hệ điều hành và nền tảng (Android/iOS) và phiên bản định dạng dữ liệu. Tiến trình chơi, hồ sơ chơi, mã định danh quảng cáo và thông tin tài khoản không được gửi.",
+          "p2": "Máy chủ thống kê không lưu địa chỉ IP. Cùng với bản ghi theo ngày cho từng mã định danh cài đặt, máy chủ lưu mã quốc gia được xác định từ địa chỉ IP kết nối và loại thiết bị được suy ra từ chuỗi nhận diện cố định của ứng dụng. Máy chủ thống kê chạy trên hạ tầng Cloudflare.",
+          "p3": "Mã định danh cài đặt bị xóa khỏi thiết bị khi bạn xóa ứng dụng hoặc xóa dữ liệu của ứng dụng, nhưng có thể được chuyển sang thiết bị mới khi thiết bị được khôi phục từ bản sao lưu. Bản ghi theo ngày trên máy chủ được lưu giữ trong thời gian mục đích thống kê còn duy trì và được xóa ngay khi mục đích đã đạt được, chẳng hạn khi dịch vụ kết thúc."
         }
       },
       "muralmeow": {
@@ -419,11 +328,11 @@
         "analytics": "Công cụ phân tích: phân tích trang web ở mục 2.1, như Google Analytics, áp dụng cho trang web, không áp dụng cho ứng dụng Mural Meow. Ứng dụng không có SDK phân tích hay báo cáo sự cố của bên thứ ba, và Unity Analytics, báo cáo sự cố và báo cáo hiệu năng đã được tắt trong dự án. Số liệu thống kê sử dụng ứng dụng được gửi đến máy chủ thống kê của Purpleship được mô tả bên dưới.",
         "inAppLink": "Thông báo trong ứng dụng: màn hình cài đặt của ứng dụng liên kết đến mục này (https://purpleship.io/privacy/#muralmeow). Thông tin hỗ trợ có tại https://purpleship.io/support/, và có thể gửi thắc mắc đến địa chỉ liên hệ ở mục 9 (captain@purpleship.io).",
         "stats": {
-          "title": "Mural Meow app usage statistics (Android and iOS)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, Mural Meow sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "Thống kê sử dụng ứng dụng Mural Meow (Android và iOS)",
+          "dates": "Ngày đăng: 11 tháng 12 năm 2026 · Áp dụng từ phiên bản ứng dụng có tính năng thống kê này",
+          "p1": "Để nắm được mỗi phiên bản được sử dụng như thế nào, vào những ngày ứng dụng được mở, Mural Meow gửi đến máy chủ thống kê của Purpleship mỗi ngày một lần: một mã định danh cài đặt ngẫu nhiên được tạo trong lần khởi chạy đầu tiên (không được tạo từ thông tin thiết bị hay tài khoản), phiên bản ứng dụng, hệ điều hành và nền tảng (Android/iOS) và phiên bản định dạng dữ liệu. Tiến trình chơi, hồ sơ chơi, mã định danh quảng cáo và thông tin tài khoản không được gửi.",
+          "p2": "Máy chủ thống kê không lưu địa chỉ IP. Cùng với bản ghi theo ngày cho từng mã định danh cài đặt, máy chủ lưu mã quốc gia được xác định từ địa chỉ IP kết nối và loại thiết bị được suy ra từ chuỗi nhận diện cố định của ứng dụng. Máy chủ thống kê chạy trên hạ tầng Cloudflare.",
+          "p3": "Mã định danh cài đặt bị xóa khỏi thiết bị khi bạn xóa ứng dụng hoặc xóa dữ liệu của ứng dụng, nhưng có thể được chuyển sang thiết bị mới khi thiết bị được khôi phục từ bản sao lưu. Bản ghi theo ngày trên máy chủ được lưu giữ trong thời gian mục đích thống kê còn duy trì và được xóa ngay khi mục đích đã đạt được, chẳng hạn khi dịch vụ kết thúc."
         }
       }
     },
@@ -452,20 +361,15 @@
       "li6": "Đăng ngày 14 tháng 11 năm 2026: thêm mục Squadron Rush",
       "li7": "Đăng ngày 27 tháng 11 năm 2026: thêm mục Mural Meow",
       "li8": "Đăng ngày 11 tháng 12 năm 2026: thông báo bổ sung về thống kê sử dụng ứng dụng Mural Meow, Squadron Rush và RoboEscape",
-      "li9": "Đăng ngày 11 tháng 12 năm 2026: thông báo bổ sung về thống kê sử dụng ứng dụng Stampit"
+      "li9": "Đăng ngày 11 tháng 12 năm 2026: thông báo bổ sung về thống kê sử dụng ứng dụng Stampit",
+      "li10": "Đăng ngày 13 tháng 12 năm 2026: bổ sung thông báo về thống kê sử dụng trang web (purpleship.io); cập nhật đoạn về phạm vi áp dụng"
     }
   },
   "termsPage": {
-    "brand": "Purpleship",
     "title": "Điều Khoản và Điều Kiện Purpleship",
     "subtitle": "Các điều khoản này điều chỉnh việc sử dụng trang web Purpleship và các dịch vụ liên quan.",
     "effectiveDate": "Ngày có hiệu lực: 15 tháng 12 năm 2025",
     "backToHome": "← Quay lại Trang chủ",
-    "nav": {
-      "privacy": "Chính Sách Bảo Mật",
-      "refund": "Chính Sách Hoàn Tiền",
-      "pricing": "Bảng Giá"
-    },
     "section1": {
       "title": "1. Thông Tin Doanh Nghiệp",
       "li1": "Tên doanh nghiệp hợp pháp: Purpleship",
@@ -487,7 +391,7 @@
     },
     "section5": {
       "title": "5. Tuyên Bố Miễn Trừ và Giới Hạn Trách Nhiệm",
-      "p1": "Trong phạm vi được pháp luật cho phép, chúng tôi có thể giới hạn trách nhiệm đối với thiệt hại gián tiếp hoặc thiệt hại do hậu quả. Dịch vụ có thể được cung cấp \"nguyên trạng\"."
+      "p1": "Trong phạm vi được pháp luật cho phép, chúng tôi có thể giới hạn trách nhiệm đối với thiệt hại gián tiếp hoặc thiệt hại do hậu quả. Dịch vụ có thể được cung cấp “nguyên trạng”."
     },
     "section6": {
       "title": "6. Thay Đổi Các Điều Khoản Này",
@@ -498,33 +402,25 @@
       "p1": "Phần này thiết lập các nguyên tắc cơ bản thường áp dụng cho các dịch vụ trả phí do Purpleship cung cấp.",
       "li1": "Thanh toán được xử lý thông qua các nhà cung cấp dịch vụ thanh toán bên thứ ba đáng tin cậy.",
       "li2": "Đối với các chính sách hoàn tiền, vui lòng tham khảo trang Chính sách hoàn tiền riêng biệt.",
-      "li3": "Các điều khoản mua hàng cụ thể, tiền tệ ảo và chi tiết cung cấp cho mỗi dịch vụ được điều chỉnh bởi các điều khoản mua hàng của dịch vụ đó, có quyền ưu tiên hơn các điều khoản này.",
-      "p2": "Điều khoản mua hàng theo dịch vụ:",
-      "worldcanvas": {
-        "title": "WorldCanvas",
-        "desc": "Các điều khoản chi tiết để mua sản phẩm trả phí và tiền tệ ảo (Purple) trong WorldCanvas.",
-        "link": "Xem điều khoản mua hàng →"
-      }
+      "li3": "Các điều khoản mua hàng cụ thể, tiền tệ ảo và chi tiết cung cấp cho mỗi dịch vụ được điều chỉnh bởi các điều khoản mua hàng của dịch vụ đó, có quyền ưu tiên hơn các điều khoản này."
     }
   },
   "refundPage": {
-    "brand": "Purpleship",
     "title": "Chính Sách Hoàn Tiền Purpleship",
     "subtitle": "Chính sách này mô tả các quy tắc hoàn tiền/rút tiền cho các vật phẩm trả phí và tiền tệ ảo (ví dụ: Purple).",
     "effectiveDate": "Ngày có hiệu lực: 10 tháng 1, 2026",
     "backToHome": "← Quay lại Trang chủ",
-    "nav": {
-      "terms": "Điều Khoản và Điều Kiện",
-      "privacy": "Chính Sách Bảo Mật",
-      "pricing": "Bảng Giá"
-    },
     "section1": {
-      "title": "1. Phạm Vi",
-      "p1": "Chính sách này áp dụng cho tất cả các dịch vụ trả phí do Purpleship cung cấp, bao gồm WorldCanvas. Tất cả các khoản thanh toán được xử lý bởi Paddle.com với tư cách là Merchant of Record, đảm bảo xử lý thanh toán an toàn và bảo vệ người tiêu dùng."
+      "title": "1. Phạm vi và hoàn tiền theo kênh mua hàng",
+      "p1": "Chính sách này mô tả các quy tắc hoàn tiền cho các vật phẩm trả phí do Purpleship cung cấp (mua trong ứng dụng và mua trên web). Thanh toán và hoàn tiền được xử lý như sau, tùy theo nơi bạn mua vật phẩm.",
+      "li1": "Mua qua Apple App Store (mua trong ứng dụng trên iOS): Apple xử lý thanh toán và mọi khoản hoàn tiền. Vui lòng yêu cầu hoàn tiền qua trang Report a Problem (Báo cáo sự cố) của Apple (https://reportaproblem.apple.com). Việc có được hoàn tiền hay không và thời gian xử lý tuân theo chính sách của Apple.",
+      "li2": "Mua qua Google Play (mua trong ứng dụng trên Android): Google Play xử lý thanh toán và mọi khoản hoàn tiền. Vui lòng yêu cầu hoàn tiền qua Trung tâm trợ giúp Google Play (https://support.google.com/googleplay/answer/2479637) theo chính sách hoàn tiền của Google Play.",
+      "li3": "Mua trên web (Paddle): Đối với các vật phẩm mua trên trang web của chúng tôi qua Paddle, Paddle.com đóng vai trò là Merchant of Record (người bán được ủy quyền) và xử lý thanh toán, thuế và hoàn tiền. Việc hoàn tiền được xử lý theo điều khoản dành cho người mua của Paddle và các mục 2–5 bên dưới.",
+      "p2": "Bảo đảm hoàn tiền 14 ngày, các trường hợp hoàn tiền bổ sung, hạn chế và cách yêu cầu trong các mục 2–5 bên dưới áp dụng cho các giao dịch mua trên web qua Paddle. Giao dịch mua qua App Store và Google Play tuân theo chính sách hoàn tiền của cửa hàng tương ứng; chỉ khi quy trình của cửa hàng không giải quyết được vấn đề, vui lòng liên hệ captain@purpleship.io kèm thông tin đơn hàng của bạn."
     },
     "section2": {
-      "title": "2. Bảo Đảm Hoàn Tiền 14 Ngày",
-      "highlight": "Bạn có thể yêu cầu hoàn tiền trong vòng 14 ngày kể từ ngày mua mà không cần nêu lý do.",
+      "title": "2. Bảo Đảm Hoàn Tiền 14 Ngày (Mua trên web)",
+      "highlight": "Đối với các giao dịch mua trên web qua Paddle, bạn có thể yêu cầu hoàn tiền trong vòng 14 ngày kể từ ngày mua mà không cần nêu lý do.",
       "p1": "Thời hạn hoàn tiền hết hạn 14 ngày sau ngày hoàn thành thanh toán. Để đáp ứng thời hạn hủy, chỉ cần gửi yêu cầu hoàn tiền trước khi hết thời hạn 14 ngày.",
       "p2": "Bảo đảm hoàn tiền này nhằm bảo vệ quyền lợi người tiêu dùng và áp dụng cho các giao dịch mua ban đầu."
     },
@@ -542,26 +438,18 @@
     },
     "section5": {
       "title": "5. Cách yêu cầu hoàn tiền",
-      "intro": "Để yêu cầu hoàn tiền, vui lòng sử dụng một trong các phương thức sau:",
-      "li1": "Hỗ trợ khách hàng Paddle: Yêu cầu hoàn tiền trực tiếp tại paddle.net",
-      "li2": "Email: Liên hệ captain@purpleship.io với chi tiết mua hàng của bạn (biên lai/thông tin thanh toán)",
+      "intro": "Vui lòng yêu cầu hoàn tiền theo phương thức tương ứng với kênh mua hàng của bạn:",
+      "li1": "Mua trên web (Paddle) — Hỗ trợ khách hàng Paddle: Yêu cầu hoàn tiền trực tiếp tại paddle.net",
+      "li2": "Mua trên web (Paddle) — Email: Liên hệ captain@purpleship.io với chi tiết mua hàng của bạn (biên lai/thông tin thanh toán)",
+      "li3": "Mua qua App Store và Google Play: Vui lòng dùng quy trình hoàn tiền của cửa hàng tương ứng được mô tả ở mục 1 ở trên.",
       "p1": "Để xử lý ngay lập tức, vui lòng cung cấp địa chỉ email được sử dụng để mua hàng và thông tin thanh toán khi yêu cầu hoàn tiền.",
-      "p2": "Chúng tôi sẽ xem xét và phản hồi trong thời gian hợp lý. Thời gian hoàn thành hoàn tiền có thể khác nhau tùy theo phương thức thanh toán/nhà cung cấp."
-    },
-    "section6": {
-      "title": "6. Chính sách hoàn tiền theo dịch vụ",
-      "intro": "Các chính sách hoàn tiền khác nhau có thể áp dụng tùy theo dịch vụ.",
-      "worldcanvas": {
-        "title": "WorldCanvas",
-        "desc": "Chi tiết bổ sung về mua hàng WorldCanvas và xử lý thanh toán Paddle.",
-        "link": "Tìm hiểu thêm →"
-      }
+      "p2": "Chúng tôi sẽ xem xét và phản hồi trong thời gian hợp lý. Thời gian hoàn thành hoàn tiền có thể khác nhau tùy theo phương thức thanh toán."
     }
   },
   "supportPage": {
     "title": "Hỗ trợ Purpleship",
     "subtitle": "Câu hỏi, báo lỗi, yêu cầu xóa dữ liệu và thông tin hoàn tiền cho các ứng dụng Purpleship, tất cả ở một nơi.",
-    "lastUpdated": "Cập nhật lần cuối: 27 tháng 11 năm 2026",
+    "lastUpdated": "Cập nhật lần cuối: 13 tháng 12 năm 2026",
     "backToHome": "← Quay lại Trang chủ",
     "contact": {
       "title": "1. Liên hệ",
@@ -586,9 +474,13 @@
     },
     "deletion": {
       "title": "3. Yêu cầu xóa dữ liệu",
-      "p1": "Squadron Rush và Mural Meow không có tài khoản, và tiến trình chơi chỉ được lưu trên thiết bị của bạn. Khi xóa ứng dụng, dữ liệu đã lưu trên thiết bị cũng bị xóa.",
-      "p2": "Thông tin mà Google lưu giữ cho mục đích quảng cáo có thể được quản lý trong cài đặt Google của thiết bị (đặt lại hoặc xóa ID quảng cáo) và bằng các công cụ do Google cung cấp.",
-      "p3": "Nếu bạn muốn chúng tôi xóa các email liên hệ mà chúng tôi đang lưu giữ, hãy gửi yêu cầu đến captain@purpleship.io với tiêu đề “Yêu cầu xóa dữ liệu” (데이터 삭제 요청). Chúng tôi sẽ xử lý không chậm trễ theo Chính sách Bảo mật.",
+      "intro": "Cách xóa dữ liệu phụ thuộc vào nơi dữ liệu được lưu. Xóa ứng dụng sẽ xóa dữ liệu lưu trên thiết bị, nhưng bản sao lưu trên đám mây cá nhân và thiết bị, thông tin do nhà cung cấp quảng cáo xử lý, bản ghi trên máy chủ thống kê của Purpleship, email liên hệ và hồ sơ thanh toán được xử lý riêng, như mô tả dưới đây.",
+      "p1": "Dữ liệu lưu trên thiết bị của bạn: hồ sơ vị trí và di chuyển của Movit, hồ sơ thẻ hội viên và tem của Stampit, ghi chú của Qnote, cùng tiến trình chơi trong RoboEscape, Squadron Rush và Mural Meow chỉ được lưu trên thiết bị của bạn và không được gửi đến máy chủ của Purpleship. Dữ liệu này bị xóa khỏi thiết bị khi bạn xóa ứng dụng hoặc xóa dữ liệu của ứng dụng. Vì Công ty không nắm giữ dữ liệu này nên chúng tôi không thể xóa thay cho bạn.",
+      "backup": "Bản sao lưu trên đám mây cá nhân và thiết bị: các bản sao lưu do bạn chủ động tạo (sao lưu Google Drive của Movit, sao lưu iCloud/Google Drive của Stampit, lưu trữ đám mây cá nhân hoặc xuất tệp của Qnote) và các bản sao lưu tự động của thiết bị (sao lưu tài khoản Google trên Android cho Squadron Rush và Mural Meow, và sao lưu iCloud hoặc trên máy tính cho Mural Meow) được lưu trong tài khoản hoặc máy tính của chính bạn và không được gửi đến Purpleship. Bản sao lưu có thể vẫn còn sau khi bạn xóa ứng dụng, vì vậy vui lòng tự xóa chúng trong Google Drive, iCloud hoặc cài đặt sao lưu của thiết bị. RoboEscape không sử dụng sao lưu tự động của Android.",
+      "p2": "Thông tin của nhà cung cấp quảng cáo (Google): thông tin mà Google xử lý qua các yêu cầu quảng cáo trong Movit, RoboEscape, Squadron Rush và Mural Meow do Google lưu giữ và quản lý. Trên Android, bạn có thể đặt lại hoặc xóa ID quảng cáo trong cài đặt thiết bị; với Movit trên iOS, bạn có thể tắt theo dõi trong Cài đặt > Quyền riêng tư & Bảo mật > Theo dõi. Các thông tin khác có thể được quản lý bằng các công cụ của Google được mô tả trong Chính sách quyền riêng tư của Google (https://policies.google.com/privacy). Xóa ứng dụng sẽ chấm dứt mọi việc chuyển dữ liệu tiếp theo.",
+      "stats": "Thống kê của Purpleship: các mã định danh ngẫu nhiên dùng cho thống kê sử dụng ứng dụng và thống kê sử dụng trang web bị xóa khỏi thiết bị của bạn khi bạn xóa ứng dụng hoặc xóa dữ liệu của ứng dụng (với trang web, khi bạn xóa dữ liệu trang web trong trình duyệt). Tuy nhiên, mã định danh của ứng dụng có thể được chuyển sang thiết bị mới nếu thiết bị được khôi phục từ bản sao lưu. Bản ghi theo ngày trên máy chủ thống kê không chứa tên, địa chỉ email hay tọa độ vị trí; chúng được lưu giữ trong thời gian mục đích thống kê còn duy trì và được hủy ngay khi mục đích đã đạt được, chẳng hạn khi dịch vụ kết thúc.",
+      "p3": "Email liên hệ: để yêu cầu chúng tôi xóa các email liên hệ đang lưu giữ, hãy gửi yêu cầu đến captain@purpleship.io với tiêu đề “Yêu cầu xóa dữ liệu” (데이터 삭제 요청). Chúng tôi sẽ xử lý không chậm trễ theo Chính sách Bảo mật. Tuy nhiên, các hồ sơ phải lưu giữ theo quy định pháp luật, chẳng hạn hồ sơ xử lý khiếu nại hoặc tranh chấp của người tiêu dùng (3 năm), sẽ được hủy sau thời hạn đó.",
+      "payment": "Hồ sơ thanh toán: hồ sơ thanh toán và đơn hàng cho các giao dịch mua trong ứng dụng do Google Play hoặc Apple lưu giữ, vì vậy vui lòng kiểm tra hoặc yêu cầu xóa với cửa hàng tương ứng.",
       "privacyLink": "Xem Chính sách Bảo mật"
     },
     "refund": {
@@ -621,90 +513,15 @@
     },
     "appPrivacy": {
       "title": "6. Thông tin quyền riêng tư theo ứng dụng",
-      "intro": "Bạn có thể xem cách từng ứng dụng xử lý thông tin cá nhân trong mục tương ứng của Chính sách Bảo mật.",
-      "muralmeow": "Mural Meow",
-      "squadronrush": "Squadron Rush",
+      "intro": "Bạn có thể xem cách từng ứng dụng và trang web xử lý thông tin cá nhân trong mục tương ứng của Chính sách Bảo mật.",
+      "website": "Trang web purpleship.io (thống kê sử dụng)",
+      "stampit": "Stampit",
+      "movit": "Movit",
+      "qnote": "Qnote",
       "roboescape": "RoboEscape",
-      "movit": "Movit"
-    }
-  },
-  "worldcanvasTermsPage": {
-    "brand": "WorldCanvas",
-    "title": "Điều khoản mua hàng WorldCanvas",
-    "subtitle": "Phần này nêu ra các điều khoản bổ sung để mua và sử dụng sản phẩm trả phí và tiền tệ ảo (Purple) trong WorldCanvas.",
-    "effectiveDate": "Ngày hiệu lực: 15 tháng 12 năm 2025",
-    "backToTerms": "← Quay lại Điều khoản",
-    "section1": {
-      "title": "1. Định Nghĩa",
-      "d1": "\"Sản phẩm trả phí\" có nghĩa là nội dung kỹ thuật số, quyền hoặc tiền tệ ảo được cung cấp thông qua thanh toán.",
-      "d2": "\"Purple\" đề cập đến tiền tệ ảo (điểm/tín dụng) có thể sử dụng trong các dịch vụ WorldCanvas, không thể đổi lấy tiền mặt.",
-      "d3": "\"Tiêu thụ\" có nghĩa là sử dụng Purple để mua chức năng/vật phẩm hoặc tăng giới hạn sử dụng."
-    },
-    "section2": {
-      "title": "2. Sử Dụng Purple",
-      "p1": "Người dùng có thể mua Purple để sử dụng các tính năng trong WorldCanvas. Các mục đích sử dụng cụ thể được hiển thị trong giao diện dịch vụ.",
-      "li1": "Ví dụ: Mở rộng màu bảng màu (ô bảng màu)",
-      "li2": "Ví dụ: Tăng \"giới hạn đặt pixel\" cho việc đặt pixel hàng loạt",
-      "li3": "Ví dụ: Các vật phẩm/tính năng trả phí khác (có thể được thêm vào trong tương lai)"
-    },
-    "section3": {
-      "title": "3. Thanh Toán và Giao Hàng",
-      "p1": "Giá cả, nội dung, phương thức thanh toán và thời gian thanh toán được hiển thị trong quá trình mua hàng. Purple hoặc quyền được cung cấp ngay lập tức (hoặc trong thời gian hợp lý) sau khi thanh toán.",
-      "li1": "Thanh toán có thể được xử lý thông qua các nhà cung cấp dịch vụ thanh toán bên thứ ba.",
-      "li2": "Lịch sử mua hàng và chi tiết thanh toán có thể được xác minh trong dịch vụ hoặc biên lai thanh toán.",
-      "li3": "Để biết thông tin chi tiết về giá cả, vui lòng tham khảo trang bảng giá."
-    },
-    "section4": {
-      "title": "4. Rút Tiền (Hoàn Tiền) và Ngoại Lệ",
-      "p1": "Nội dung kỹ thuật số/tiền tệ ảo có thể sẵn sàng để sử dụng ngay khi được cung cấp, và việc rút tiền có thể bị hạn chế trong phạm vi được pháp luật cho phép. Tuy nhiên, hoàn tiền hoặc bồi thường có thể được cung cấp trong các trường hợp sau:",
-      "li1": "Các trường hợp có lỗi của công ty (không giao hàng, giao sai hàng, v.v.)",
-      "li2": "Các trường hợp có lý do hợp lý (lỗi thanh toán, thanh toán trùng lặp, v.v.)",
-      "li3": "Các trường hợp được yêu cầu bởi pháp luật",
-      "li4": "Nếu Purple đã được tiêu thụ, xử lý có thể loại trừ phần đã tiêu thụ (trong phạm vi không bị pháp luật hạn chế).",
-      "li5": "Để biết chính sách hoàn tiền chi tiết, vui lòng tham khảo trang chính sách hoàn tiền."
-    },
-    "section5": {
-      "title": "5. Thanh Toán của Trẻ Vị Thành Niên",
-      "p1": "Việc thanh toán của trẻ vị thành niên có thể yêu cầu sự đồng ý của người giám hộ hợp pháp, và yêu cầu hủy bỏ (hoàn tiền) có thể thực hiện được theo pháp luật."
-    },
-    "section6": {
-      "title": "6. Hạn Chế Sử Dụng và Thu Hồi",
-      "p1": "Nếu thanh toán gian lận, hack/lạm dụng, hoặc vi phạm điều khoản được xác nhận, chúng tôi có thể thu hồi Purple/quyền đã cấp hoặc hạn chế sử dụng tài khoản theo pháp luật và chính sách dịch vụ áp dụng."
-    }
-  },
-  "worldcanvasRefundPage": {
-    "brand": "WorldCanvas",
-    "title": "Chính Sách Hoàn Tiền WorldCanvas",
-    "subtitle": "Thông tin hoàn tiền cho hệ thống thanh toán Paddle",
-    "effectiveDate": "Ngày có hiệu lực: 1 tháng 1, 2026",
-    "backToRefund": "← Quay lại Chính sách hoàn tiền",
-    "section1": {
-      "title": "1. Xử Lý Thanh Toán",
-      "p1": "Tất cả các khoản thanh toán cho WorldCanvas được xử lý bởi Paddle.com với tư cách là Merchant of Record (người bán). Paddle là nhà cung cấp dịch vụ thanh toán được ủy quyền xử lý thanh toán, thuế và hoàn tiền.",
-      "p2": "Các điều khoản thanh toán của Paddle áp dụng cho các giao dịch mua, và biên lai cũng như yêu cầu thanh toán được xử lý qua Paddle."
-    },
-    "section2": {
-      "title": "2. Bảo Đảm Hoàn Tiền 14 Ngày",
-      "highlight": "Bạn có thể yêu cầu hoàn tiền trong vòng 14 ngày kể từ ngày mua mà không cần nêu lý do.",
-      "p1": "Thời hạn hoàn tiền hết hạn 14 ngày sau ngày hoàn thành thanh toán. Để đáp ứng thời hạn hủy, chỉ cần gửi yêu cầu hoàn tiền trước khi hết thời hạn 14 ngày.",
-      "p2": "Bảo đảm hoàn tiền này nhằm bảo vệ quyền lợi người tiêu dùng và áp dụng cho các giao dịch mua ban đầu."
-    },
-    "section3": {
-      "title": "3. Cách Yêu Cầu Hoàn Tiền",
-      "intro": "Để yêu cầu hoàn tiền, vui lòng sử dụng một trong các phương thức sau:",
-      "li1": "Hỗ trợ khách hàng Paddle: Yêu cầu hoàn tiền trực tiếp tại paddle.net",
-      "li2": "Email: Liên hệ captain@purpleship.io với chi tiết mua hàng của bạn (biên lai/thông tin thanh toán)",
-      "p1": "Để xử lý ngay lập tức, vui lòng cung cấp địa chỉ email được sử dụng để mua hàng và thông tin thanh toán khi yêu cầu hoàn tiền."
-    },
-    "section4": {
-      "title": "4. Hạn chế hoàn tiền sau 14 ngày",
-      "li1": "Sau khoảng thời gian 14 ngày, nếu tiền tệ ảo (Purple) đã được sử dụng, hoàn tiền có thể được xử lý loại trừ phần đã sử dụng.",
-      "li2": "Thời gian xử lý hoàn tiền có thể khác nhau tùy theo phương thức thanh toán. (Thanh toán bằng thẻ: đến 120 ngày, PayPal: đến 179 ngày)",
-      "li3": "Hoàn tiền có thể bị từ chối trong trường hợp thanh toán gian lận, lạm dụng hoặc vi phạm điều khoản."
-    },
-    "section5": {
-      "title": "5. Liên Hệ",
-      "p1": "Để biết thêm câu hỏi về hoàn tiền và thanh toán, vui lòng liên hệ với chúng tôi tại:"
+      "squadronrush": "Squadron Rush",
+      "muralmeow": "Mural Meow",
+      "contact": "Nếu có câu hỏi hoặc yêu cầu xóa dữ liệu về bất kỳ ứng dụng nào trong số này hoặc về trang web, hãy gửi email đến captain@purpleship.io và ghi tên ứng dụng trong tiêu đề."
     }
   }
 }

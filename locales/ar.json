@@ -1,7 +1,9 @@
 {
   "title": "Purpleship",
+  "a11y": {
+    "menu": "القائمة"
+  },
   "nav": {
-    "apps": "المنتجات",
     "privacy": "سياسة الخصوصية",
     "terms": "شروط الاستخدام",
     "refund": "سياسة الاسترداد",
@@ -9,136 +11,18 @@
   },
   "navMenu": {
     "movit": "Movit",
-    "stampit": "Stampit",
-    "worldcanvas": "WorldCanvas"
+    "stampit": "Stampit"
   },
   "products": {
     "title": "منتجاتنا",
     "learnMore": "اعرف المزيد",
     "movitSummary": "استكشف العالم الحقيقي وأنشئ خريطتك الخاصة.",
-    "stampitSummary": "إدارة ذكية للعضويات والكوبونات والقسائم.",
-    "worldcanvasSummary": "ارسم بكسلات مع أشخاص حول العالم على لوحة مشتركة."
+    "stampitSummary": "أدِر بطاقات العضوية المدفوعة مسبقاً والكوبونات والقسائم الخاصة بك بذكاء."
   },
   "description": {
     "line1": "نحن منظمة تكتشف وتطور تطبيقات غير موجودة في العالم.",
     "line2": "من خلال إيجاد أفكار لا نهائية من الكون،",
     "line3": "نهدف إلى خلق شيء غير موجود بعد."
-  },
-  "vision": {
-    "title": "رؤيتنا",
-    "line1": "من خلال الأفكار المبتكرة والتكنولوجيا،",
-    "line2": "تهدف Purpleship إلى إنشاء خدمات تكسر الأطر القائمة.",
-    "line3": "من خلال تنفيذ تطبيقات كانت موجودة فقط في الخيال،",
-    "line4": "هدفنا هو تقديم تجارب جديدة."
-  },
-  "join": {
-    "title": "انضم إلينا",
-    "line1": "استكشافنا يبدأ للتو.",
-    "line2": "اتصل بنا إذا كنت ترغب في استكشاف الكون المجهول معنا.",
-    "line3": "نرحب بأولئك المتحمسين لاكتشاف عوالم جديدة.",
-    "passionate": "نحن ننتظر الأشخاص الشغوفين"
-  },
-  "donation": "قدم تبرعاً",
-  "footer": {
-    "copyright": "© 2025 Purpleship. جميع الحقوق محفوظة.",
-    "contact": "للتواصل: captain@purpleship.io",
-    "pricing": "الأسعار",
-    "privacy": "سياسة الخصوصية",
-    "termsConditions": "الشروط والأحكام",
-    "refund": "سياسة الاسترداد"
-  },
-  "worldcanvas": {
-    "title": "WorldCanvas",
-    "nav": {
-      "home": "الرئيسية",
-      "download": "ابدأ"
-    },
-    "hero": {
-      "title": "WorldCanvas",
-      "subtitle": "لوحة تعاونية",
-      "description": "ضع بكسلات على لوحة مشتركة مع أشخاص من جميع أنحاء العالم وأكملوا عملاً فنياً معًا."
-    },
-    "features": {
-      "title": "الميزات الرئيسية",
-      "collab": {
-        "title": "التعاون الفوري",
-        "description": "اعملوا معًا على نفس اللوحة في الوقت نفسه مع تحديثات فورية."
-      },
-      "palette": {
-        "title": "اللوحة والبكسلات",
-        "description": "اختر الألوان وضع البكسلات واملأ لوحة ضخمة مع المجتمع."
-      },
-      "fast": {
-        "title": "تحكم سريع",
-        "description": "واجهة سلسة للتنقل بسرعة والعمل على المنطقة التي تريدها."
-      }
-    },
-    "download": {
-      "title": "ابدأ الآن",
-      "description": "WorldCanvas متاح الآن. ضع بكسلاتك على لوحة يشاركها أشخاص من جميع أنحاء العالم.",
-      "cta": "افتح اللوحة ←"
-    },
-    "footer": {
-      "copyright": "© 2025 Purpleship. جميع الحقوق محفوظة.",
-      "contact": "للتواصل: captain@purpleship.io",
-      "pricing": "الأسعار",
-      "privacy": "سياسة الخصوصية",
-      "termsConditions": "الشروط والأحكام",
-      "refund": "سياسة الاسترداد"
-    }
-  },
-  "qroom": {
-    "hero": {
-      "title": "مشاركة ملفات P2P بدون أثر",
-      "description": "أنشئ غرفة برمز PIN من 6 أرقام وشارك الملفات. لا يتم تخزين أي شيء على الخوادم — تنتقل الملفات مباشرة بين المتصفحات. غادر الغرفة وتختفي جميع الآثار."
-    },
-    "cta": "استخدم الآن",
-    "nav": {
-      "home": "الرئيسية",
-      "try": "استخدم الآن"
-    }
-  },
-  "qnote": {
-    "hero": {
-      "title": "لوحة ملاحظات فورية لـ “الآن”",
-      "description": "أنشئ رمزًا من 6 أرقام وشارك الرابط ليتمكن الجميع من التدوين والتنظيم في نفس المساحة. ابدأ فورًا دون إعداد معقد وأنهِ عملك بسلاسة عند الانتهاء."
-    },
-    "tagline": "أنشئ رمزًا من 6 أرقام وشارك الرابط ليتمكن الجميع من التدوين والتنظيم في نفس المساحة. ابدأ فورًا دون إعداد معقد وأنهِ عملك بسلاسة عند الانتهاء.",
-    "cta": "استخدم الآن",
-    "nav": {
-      "home": "الرئيسية",
-      "try": "استخدم الآن"
-    }
-  },
-  "pricingPage": {
-    "brand": "Purpleship",
-    "title": "الأسعار",
-    "subtitle": "معلومات أسعار باقات العملة الافتراضية (Purple) في WorldCanvas. (قبل الإطلاق؛ قابلة للتغيير.)",
-    "lastUpdated": "آخر تحديث: 15 ديسمبر 2025",
-    "backToHome": "← العودة إلى الرئيسية",
-    "nav": {},
-    "plans": {
-      "starter": {
-        "title": "Starter",
-        "price": "$5",
-        "desc": "25,000 Purple"
-      },
-      "standard": {
-        "title": "Standard",
-        "price": "$30",
-        "desc": "150,000 Purple + 5% مكافأة (الإجمالي 157,500 Purple)"
-      },
-      "pro": {
-        "title": "Pro",
-        "price": "$50",
-        "desc": "250,000 Purple + 10% مكافأة (الإجمالي 275,000 Purple)"
-      },
-      "common": {
-        "li1": "تُستخدم لتوسيع ألوان/فتحات اللوحة، إلخ.",
-        "li2": "تُستخدم لرفع حد وضع البكسلات الجماعي، إلخ."
-      }
-    },
-    "note": "الأسعار المعروضة تقديرية؛ وقد يختلف المبلغ النهائي حسب الضرائب وأسعار الصرف ووسيلة الدفع."
   },
   "movit": {
     "title": "Movit",
@@ -162,8 +46,8 @@
         "description": "التتبع الدقيق عبر GPS يفتح المناطق المستكشفة فوراً ويسجل كل خطوة تخطوها."
       },
       "privacy": {
-        "title": "حماية خصوصية كاملة",
-        "description": "جميع البيانات محفوظة على جهازك فقط، ولا نحتفظ بأي معلومات شخصية على خوادمنا."
+        "title": "مسارات تنقلك تبقى على جهازك",
+        "description": "يُخزَّن موقعك وسجلات تنقلك على جهازك ولا تُرفع إلى خوادم Purpleship. ولا يُرسل إلى خادم إحصاءات Purpleship سوى إحصاءات استخدام التطبيق (معرّف تثبيت عشوائي وإصدار التطبيق ونظام التشغيل وغيرها) مرة واحدة يومياً. وتجد في سياسة الخصوصية كيفية تعامل النسخ الاحتياطي الاختياري على Google Drive وخدمات الخرائط والإعلانات مع البيانات."
       },
       "record": {
         "title": "سجل استكشاف شخصي",
@@ -172,7 +56,7 @@
     },
     "download": {
       "title": "قم بالتثبيت الآن",
-      "description": "قم بتثبيت Movit على Android وابدأ مغامرتك اليوم!",
+      "description": "ثبّت Movit على Android وiOS اليوم وابدأ رحلة استكشافك!",
       "android": "تنزيل لـ Android",
       "ios": "تنزيل لـ iOS"
     },
@@ -180,9 +64,29 @@
       "copyright": "© 2025 Purpleship. جميع الحقوق محفوظة.",
       "contact": "للتواصل: captain@purpleship.io",
       "privacy": "سياسة الخصوصية",
-      "termsConditions": "الشروط والأحكام",
-      "refund": "سياسة الاسترداد"
+      "termsConditions": "الشروط والأحكام"
     }
+  },
+  "vision": {
+    "title": "رؤيتنا",
+    "line1": "من خلال الأفكار المبتكرة والتكنولوجيا،",
+    "line2": "تهدف Purpleship إلى إنشاء خدمات تكسر الأطر القائمة.",
+    "line3": "من خلال تنفيذ تطبيقات كانت موجودة فقط في الخيال،",
+    "line4": "هدفنا هو تقديم تجارب جديدة."
+  },
+  "join": {
+    "title": "انضم إلينا",
+    "line1": "استكشافنا يبدأ للتو.",
+    "line2": "اتصل بنا إذا كنت ترغب في استكشاف الكون المجهول معنا.",
+    "line3": "نرحب بأولئك المتحمسين لاكتشاف عوالم جديدة.",
+    "passionate": "راسلنا على captain@purpleship.io لإرسال مقترحات التعاون أو أفكارك."
+  },
+  "donation": "قدم تبرعاً",
+  "footer": {
+    "copyright": "© 2025 Purpleship. جميع الحقوق محفوظة.",
+    "contact": "للتواصل: captain@purpleship.io",
+    "privacy": "سياسة الخصوصية",
+    "termsConditions": "الشروط والأحكام"
   },
   "stampit": {
     "title": "Stampit",
@@ -192,14 +96,14 @@
     },
     "hero": {
       "title": "Stampit",
-      "subtitle": "تطبيق إدارة الاشتراكات",
-      "description": "تطبيق جوال ذكي لإدارة الاشتراكات المدفوعة مسبقاً والقسائم والبطاقات محدودة الاستخدام بسهولة. اجمع برامجك في مكان واحد ولا تفقد تتبع مرات الاستخدام المتبقية."
+      "subtitle": "تطبيق لإدارة بطاقات العضوية والاشتراكات",
+      "description": "تطبيق جوال ذكي لإدارة الاشتراكات المدفوعة مسبقاً والقسائم والبطاقات محدودة الاستخدام بسهولة. اجمع اشتراكاتك وبطاقات عضويتك في مكان واحد ولا تفقد تتبع مرات الاستخدام المتبقية."
     },
     "features": {
       "title": "أبرز الميزات",
       "register": {
-        "title": "تسجيل وإدارة الاشتراكات",
-        "description": "سجّل وادِر الاشتراكات المدفوعة والقسائم والبطاقات بسهولة في مكان واحد."
+        "title": "تسجيل وإدارة بطاقات العضوية",
+        "description": "سجّل وأدِر الاشتراكات المدفوعة مسبقاً وبطاقات العضوية والقسائم والكوبونات بسهولة في مكان واحد."
       },
       "check": {
         "title": "تتبع الاستخدام",
@@ -207,24 +111,24 @@
       },
       "remaining": {
         "title": "عرض مرات الاستخدام المتبقية",
-        "description": "اطلع سريعاً على عدد الاستخدامات المتبقية لكل اشتراك لتجنب الالتباس."
+        "description": "اطلع سريعاً على عدد الاستخدامات المتبقية لكل بطاقة عضوية لتجنب الالتباس."
       },
       "integration": {
         "title": "إدارة موحدة",
-        "description": "أدر أنواع الاشتراكات والقسائم المختلفة بسلاسة داخل تطبيق متكامل واحد."
+        "description": "أدر أنواع بطاقات العضوية والقسائم المختلفة بسلاسة داخل تطبيق متكامل واحد."
       },
       "expiry": {
         "title": "تنبيهات انتهاء الصلاحية",
-        "description": "استلم تنبيهات عند اقتراب تواريخ الانتهاء حتى لا تفوت أي فائدة."
+        "description": "استلم تنبيهات عند اقتراب تواريخ الانتهاء حتى لا تفوت الاستفادة من بطاقاتك."
       },
       "history": {
         "title": "سجل الاستخدام",
-        "description": "تعرف على وقت استخدام كل اشتراك وحلل أنماط الاستخدام الخاصة بك."
+        "description": "تعرف على وقت استخدام كل بطاقة عضوية وحلل أنماط الاستخدام الخاصة بك."
       }
     },
     "download": {
       "title": "قم بالتثبيت الآن",
-      "description": "ثبّت Stampit الآن على Android وiOS وابدأ إدارة اشتراكاتك بذكاء.",
+      "description": "ثبّت Stampit الآن على Android وiOS وابدأ إدارة بطاقات عضويتك بذكاء.",
       "android": "تنزيل لـ Android",
       "ios": "تنزيل لـ iOS"
     },
@@ -232,30 +136,35 @@
       "copyright": "© 2025 Purpleship. جميع الحقوق محفوظة.",
       "contact": "للتواصل: captain@purpleship.io",
       "privacy": "سياسة الخصوصية",
-      "termsConditions": "الشروط والأحكام",
-      "refund": "سياسة الاسترداد"
+      "termsConditions": "الشروط والأحكام"
     }
   },
   "privacyPage": {
-    "brand": "Purpleship",
     "title": "سياسة خصوصية Purpleship",
     "subtitle": "سياسة جمع واستخدام وإدارة المعلومات الشخصية لخدمات Purpleship.",
     "effectiveDate": "تاريخ السريان: 10 نوفمبر 2026",
     "backToHome": "← العودة إلى الرئيسية",
     "section1": {
       "title": "1. النطاق والمبادئ الأساسية",
-      "p1": "تنطبق هذه السياسة على Purpleship (المشار إليها فيما بعد بـ\"الشركة\") وجميع الخدمات التي تديرها الشركة (مثل Stampit وMovit وQnote وWorldCanvas وما إلى ذلك).",
+      "p1": "تحدد هذه السياسة معايير معالجة المعلومات الشخصية المطبقة بصورة مشتركة على موقع purpleship.io وتطبيقات Movit وStampit وQnote وRoboEscape وSquadron Rush وMural Meow التي تديرها Purpleship (المشار إليها فيما بعد بـ«الشركة»).",
       "p2": "تجمع الشركة فقط الحد الأدنى من المعلومات الشخصية اللازمة لتقديم الخدمات. يتم ذكر المتطلبات الخاصة بكل خدمة بشكل منفصل في قسم \"إشعارات الخدمات المحددة\"."
     },
     "section2": {
       "title": "2. المعلومات المجمعة والغرض من الاستخدام (عام)",
       "intro": "تجمع الشركة فقط المعلومات الضرورية لتقديم الخدمة ودعم العملاء.",
-      "li1": "استخدام الموقع: سجلات الوصول، معلومات المتصفح/نظام التشغيل، سجل الاستخدام عبر ملفات تعريف الارتباط والتقنيات المماثلة (للإحصائيات وتحسين الخدمة)",
+      "li1": "استخدام الموقع: سجلات الوصول، ومعلومات المتصفح/نظام التشغيل، وسجل استخدام الخدمة عبر ملفات تعريف الارتباط في Google Analytics، وإحصاءات استخدام الموقع الخاصة بـ Purpleship القائمة على معرّف عشوائي محفوظ في تخزين المتصفح (localStorage) (انظر 2.2) — لأغراض الإحصاء وتحسين الخدمة",
       "li2": "معالجة الاستفسارات: الاسم والبريد الإلكتروني ومحتوى الاستفسار المستلم عبر قنوات الاتصال (البريد الإلكتروني وما إلى ذلك)",
       "li3": "السجلات التقنية: سجلات الأخطاء، معلومات الجهاز (الطراز، إصدار نظام التشغيل وما إلى ذلك) لتحليل الاستقرار",
       "analytics": {
         "title": "2.1 أدوات تحليل الويب/التطبيقات",
-        "p1": "قد نجمع إحصائيات استخدام مجهولة الهوية باستخدام أدوات التحليل مثل Google Analytics. نطبق إخفاء هوية IP ولا نحدد هوية الأفراد مباشرة."
+        "p1": "قد يجمع الموقع إحصاءات استخدام مجهولة الهوية عبر Google Analytics (الذي يستخدم ملفات تعريف الارتباط). نطبق إخفاء هوية عنوان IP والمعالجة بأسماء مستعارة ولا نحدد هوية الأفراد مباشرة. وبشكل منفصل، نشغّل إحصاءات استخدام الموقع الخاصة بـ Purpleship التي تعتمد على معرّف عشوائي محفوظ في تخزين المتصفح (localStorage) بدلًا من ملفات تعريف الارتباط؛ انظر 2.2 أدناه. وتُوصف إحصاءات استخدام التطبيقات في قسم كل تطبيق ضمن البند 8."
+      },
+      "webStats": {
+        "title": "2.2 إحصاءات استخدام الموقع الإلكتروني (purpleship.io)",
+        "dates": "تاريخ النشر: 13 ديسمبر 2026 · تنطبق على الصفحة الرئيسية وصفحتي Movit وStampit في purpleship.io",
+        "p1": "لفهم كيفية زيارة الموقع، تستخدم الشركة نصًا برمجيًا خاصًا بها للإحصاءات (pulse.js) في الصفحة الرئيسية وصفحتي Movit وStampit في purpleship.io. عند زيارتك الأولى، ينشئ هذا النص البرمجي معرّفًا عشوائيًا (UUID لا يُشتق من معلومات الجهاز أو الحساب) ويحفظه في localStorage الخاص بمتصفحك (المفتاح: purpleship:pulse:install_id) وليس في ملف تعريف ارتباط (كوكي)، كما يحفظ تاريخ آخر محاولة إرسال (بتوقيت UTC) حتى لا يرسل البيانات إلا مرة واحدة في اليوم. بعد ذلك، يرسل مرة واحدة على الأكثر في كل يوم بتوقيت UTC هذا المعرّف، وقيمة ثابتة تميّز موقع Purpleship، وسلسلة إصدار الموقع، وفئة نظام التشغيل التي يكتشفها المتصفح (android/ios/windows/macos/linux/other)، وقيمة المنصة (web)، وإصدار تنسيق البيانات، إلى خادم إحصاءات Purpleship (pulse-api.purpleshiphub.workers.dev، الذي يعمل على Cloudflare Workers وD1). إذا تعذّر استخدام تخزين المتصفح، فلن يُرسل أي شيء.",
+        "p2": "لا يخزّن خادم الإحصاءات عنوان IP. وبدلًا من ذلك، يخزّن سجلًا يوميًا لكل معرّف يتضمن رمز البلد الذي تحدده شبكة Cloudflare من عنوان IP، إضافةً إلى فئة المتصفح ونوع الجهاز (جوال/جهاز لوحي/حاسوب مكتبي) وما إذا كانت الصفحة قد فُتحت داخل عرض ويب مضمَّن في تطبيق، وذلك استنادًا إلى ترويسة User-Agent في الطلب؛ ولا يُخزَّن نص User-Agent الأصلي. تُستبعد طلبات برامج الزحف الآلية من الإحصاءات. ولا تُجمع محتويات الصفحات أو عناوين URL التي تمت زيارتها أو الأسماء أو عناوين البريد الإلكتروني.",
+        "p3": "عند مسح بيانات الموقع (localStorage) في متصفحك، يُحذف المعرّف من المتصفح، ويُنشأ معرّف جديد إذا زرت هذه الصفحات مرة أخرى. تُحفظ السجلات اليومية على الخادم ما دام الغرض الإحصائي قائمًا، وتُتلف دون تأخير عند تحقق الغرض، كما في حال انتهاء الخدمة. تعمل هذه الإحصاءات بشكل منفصل عن Google Analytics الموضّح في البند 2.1."
       }
     },
     "section3": {
@@ -270,7 +179,7 @@
       "p1": "من حيث المبدأ، لا تقدم الشركة المعلومات الشخصية للمستخدمين لأطراف ثالثة. ومع ذلك، قد يتم تقديمها استثنائياً في الحالات التالية:",
       "li1": "عندما يعطي المستخدم موافقة صريحة مسبقة",
       "li2": "عندما يوجد أساس قانوني أو طلب قانوني من سلطات التحقيق",
-      "p2": "Information transfers by the external map and advertising services used by Movit on iOS, and by the optional Google Drive backup, are described separately in “Additional notice for Movit on iOS” below.",
+      "p2": "يُوصف بشكل منفصل، في «إشعار إضافي لتطبيق Movit على iOS» أدناه، نقل المعلومات الذي تجريه خدمات الخرائط والإعلانات الخارجية التي يستخدمها Movit على iOS، والنسخ الاحتياطي الاختياري على Google Drive.",
       "p3": "يرد وصف نقل البيانات إلى الخارج إلى Google LLC (الولايات المتحدة) عبر حزمة SDK الإعلانية في تطبيق RoboEscape في قسم ‘RoboEscape’ أدناه.",
       "p4": "يرد وصف نقل البيانات إلى الخارج إلى Google LLC (الولايات المتحدة) عبر حزمة SDK الإعلانية في تطبيق Movit (iOS وAndroid) في قسم ‘Movit’ أدناه.",
       "p5": "يرد وصف نقل البيانات إلى الخارج إلى Google LLC (الولايات المتحدة) عبر حزمة SDK الإعلانية في تطبيق Squadron Rush (iOS وAndroid) في قسم ‘Squadron Rush’ أدناه.",
@@ -305,45 +214,45 @@
       "toggleDetails": "عرض التفاصيل",
       "collapseDetails": "طي",
       "stampit": {
-        "title": "Stampit (إدارة العضوية)",
-        "summary": "تطبيق لإدارة العضوية واستخدام الكوبونات. يتم تخزين البيانات محلياً على الجهاز افتراضياً.",
-        "li1": "المعلومات المجمعة: اسم المتجر/العضوية، سجلات الطوابع/الزيارات، إعدادات الإشعارات",
+        "title": "Stampit (إدارة بطاقات العضوية)",
+        "summary": "تطبيق لتتبع استخدام بطاقات العضوية والكوبونات الخاصة بالمستخدم. يتم تخزين البيانات محلياً على الجهاز افتراضياً.",
+        "li1": "المعلومات المجمعة: اسم المتجر/بطاقة العضوية، سجلات الطوابع/الزيارات، إعدادات الإشعارات",
         "li2": "موقع التخزين: مخزنة محلياً على جهاز المستخدم ولا يتم نقلها إلى خوادم الشركة. لكن إحصاءات استخدام التطبيق الموضحة أدناه تُرسل مرة واحدة يوميًا إلى خادم الإحصاءات التابع لـ Purpleship.",
         "li3": "النسخ الاحتياطي/المزامنة: إذا اختار المستخدم، يتم النسخ الاحتياطي بتنسيق ملف إلى iCloud/Google Drive الشخصي.",
         "stats": {
-          "title": "Stampit app usage statistics (Android and iOS)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, Stampit sends once per day (by UTC date) on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and its version, the platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Test builds that are not production releases also send a build-environment label. Store and membership names, stamp and visit records, notification settings, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "إحصاءات استخدام تطبيق Stampit (Android وiOS)",
+          "dates": "تاريخ النشر: 11 ديسمبر 2026 · يسري اعتباراً من إصدار التطبيق الذي يتضمن هذه الإحصاءات",
+          "p1": "لفهم كيفية استخدام كل إصدار، يرسل Stampit إلى خادم إحصاءات Purpleship، مرة واحدة يومياً (بحسب تاريخ UTC) في الأيام التي يُفتح فيها التطبيق، ما يلي: معرّف تثبيت عشوائي يُنشأ عند التشغيل الأول (لا يُولَّد من معلومات الجهاز أو الحساب)، وإصدار التطبيق، ونظام التشغيل وإصداره، والمنصة (Android/iOS)، وإصدار تنسيق البيانات. وترسل إصدارات الاختبار غير الرسمية كذلك تسمية لبيئة البناء. ولا تُرسل أسماء المتاجر أو بطاقات العضوية، ولا سجلات الطوابع أو الزيارات، ولا إعدادات الإشعارات، ولا معرّفات الإعلانات، ولا معلومات الحساب.",
+          "p2": "لا يخزّن خادم الإحصاءات عنوان IP. وإلى جانب السجل اليومي لكل معرّف تثبيت، يخزّن رمز البلد المحدد من عنوان IP المتصل، ونوع الجهاز المستنتج من سلسلة التعريف الثابتة التي يرسلها التطبيق. ويعمل خادم الإحصاءات على البنية التحتية لـ Cloudflare.",
+          "p3": "يُحذف معرّف التثبيت من الجهاز عند حذف التطبيق أو مسح بياناته، لكنه قد ينتقل إلى جهاز جديد عند استعادة الجهاز من نسخة احتياطية. تُحفظ السجلات اليومية على الخادم ما دام الغرض الإحصائي قائماً، وتُحذف دون تأخير عند تحقق الغرض، كما في حال انتهاء الخدمة."
         }
       },
       "movit": {
         "title": "Movit (سجلات الحركة)",
         "summary": "يدير سجلات الحركة والمفضلات. موقع التخزين الافتراضي هو جهاز المستخدم.",
         "li1": "الوصول والجمع والاستخدام: عند تفعيل تسجيل المسار، يصل Movit إلى بيانات الموقع الدقيقة ويجمعها على جهازك، بما في ذلك عندما يكون التطبيق مغلقاً أو غير مستخدم، لإنشاء مسارات الحركة وسجلات الاستكشاف.",
-        "li2": "التخزين والجمع على الخوادم: تُخزَّن بيانات الموقع على جهاز المستخدم فقط. لا ننقل بيانات الموقع إلى خوادم الشركة ولا نجمعها عليها.",
+        "li2": "التخزين والجمع على الخوادم: تُخزَّن بيانات الموقع على جهاز المستخدم فقط. لا ننقل بيانات الموقع إلى خوادم الشركة ولا نجمعها عليها.",
         "li3": "الأذونات الاختيارية: قد تُستخدم أذونات الموقع (بما في ذلك في الخلفية) والإشعارات لتسجيل الحركة والتنبيهات؛ ويتوقف جمع بيانات الموقع عند تعطيلها.",
         "li4": "النسخ الاحتياطي/المزامنة: لا يتم نسخ بيانات الموقع احتياطياً إلى السحابة الشخصية للمستخدم (مثل Google Drive) إلا بناءً على طلب صريح منه.",
         "li5": "عند استخدام حِزم SDK للخرائط أو الموقع من جهات خارجية لأغراض الخرائط أو التنقل، تنطبق أيضاً سياسة الخصوصية لمزود الخدمة.",
         "ios": {
-          "title": "Additional notice for Movit on iOS",
-          "locationTitle": "Location records and optional backup",
-          "locationP1": "When you allow location access, Movit stores your movement records on your device. On iOS the app requests “While Using the App” location permission; while recording, it uses background location updates and the system location indicator. You can stop recording from the app menu or withdraw location permission in iOS Settings. Movement records are not uploaded to Purpleship servers. If you choose a Google Drive backup, the backup file is sent to your own Google Drive account.",
-          "mapTitle": "Map display — MapTiler",
-          "mapP1": "Movit displays the map with map tiles fetched from MapTiler’s servers. For this, the tile coordinates and zoom level of the map area being displayed, your IP address and an app identification string are sent to MapTiler. The purpose is to deliver the requested map images. The app does not upload your stored movement record files to MapTiler. The displayed map area may correspond to your current location. MapTiler’s privacy policy is available at https://www.maptiler.com/privacy-policy/.",
-          "adsTitle": "Advertising and consent management — Google",
-          "adsP1": "Movit uses Google AdMob banner ads, optional rewarded ads and the Google User Messaging Platform (UMP). Ad requests are sent to Google. The ad SDK processing items published by Google are: IP address and the approximate location derived from it, app- or developer-scoped device identifiers, ad impression, video view and interaction information, and error and performance information. The purposes are third-party ad delivery, measurement and analytics, and diagnosis and improvement of the ad SDK. Processing of each item depends on device permissions, consent status and Google’s ad processing. The app does not put GPS coordinates or stored movement records directly into ad requests.",
-          "adsP2": "The app updates consent information through UMP, shows any required form, and requests ads only once ad requests are allowed. If UMP requires a privacy options entry point, you can reopen it from the app menu. Purpleship does not use this advertising data for its own marketing or to promote other apps. Google’s data processing is governed by the Google Privacy Policy (https://policies.google.com/privacy).",
+          "title": "إشعار إضافي لتطبيق Movit على iOS",
+          "locationTitle": "سجلات الموقع والنسخ الاحتياطي الاختياري",
+          "locationP1": "عند السماح بالوصول إلى الموقع، يخزّن Movit سجلات تنقلك على جهازك. على iOS يطلب التطبيق إذن الموقع «أثناء استخدام التطبيق»؛ وأثناء التسجيل يستخدم تحديثات الموقع في الخلفية ومؤشر الموقع في النظام. يمكنك إيقاف التسجيل من قائمة التطبيق أو سحب إذن الموقع من إعدادات iOS. لا تُرفع سجلات التنقل إلى خوادم Purpleship. وإذا اخترت النسخ الاحتياطي على Google Drive، فيُرسل ملف النسخة الاحتياطية إلى حسابك الشخصي على Google Drive.",
+          "mapTitle": "عرض الخريطة — MapTiler",
+          "mapP1": "يعرض Movit الخريطة باستخدام مربعات الخريطة (map tiles) التي تُجلب من خوادم MapTiler. ولهذا الغرض تُرسل إلى MapTiler إحداثيات المربعات ومستوى التكبير لمنطقة الخريطة المعروضة، وعنوان IP الخاص بك، وسلسلة تعريف التطبيق. والغرض هو تقديم صور الخريطة المطلوبة. لا يرفع التطبيق ملفات سجلات تنقلك المخزنة إلى MapTiler. وقد تتطابق منطقة الخريطة المعروضة مع موقعك الحالي. ويمكنك الاطلاع على سياسة الخصوصية لدى MapTiler (https://www.maptiler.com/privacy-policy/).",
+          "adsTitle": "الإعلانات وإدارة الموافقة — Google",
+          "adsP1": "يستخدم Movit إعلانات Google AdMob الشريطية وإعلانات المكافآت الاختيارية وGoogle User Messaging Platform (UMP). تُرسل طلبات الإعلانات إلى Google. وبنود المعالجة التي تنشرها Google لحزمة SDK الإعلانية هي: عنوان IP والموقع التقريبي المستنتج منه، ومعرّفات الجهاز على مستوى التطبيق أو المطوّر، ومعلومات ظهور الإعلانات ومشاهدات الفيديو والتفاعل، ومعلومات الأخطاء والأداء. والأغراض هي عرض إعلانات الأطراف الثالثة وقياسها وتحليلها، وتشخيص حزمة SDK الإعلانية وتحسينها. وتختلف معالجة كل بند بحسب أذونات الجهاز وحالة الموافقة وطريقة معالجة Google للإعلانات. ولا يضع التطبيق إحداثيات GPS أو سجلات التنقل المخزنة مباشرة في طلبات الإعلانات.",
+          "adsP2": "يحدّث التطبيق معلومات الموافقة عبر UMP، ويعرض أي نموذج مطلوب، ولا يطلب الإعلانات إلا بعد السماح بطلبها. وإذا اشترطت UMP توفير نقطة دخول لخيارات الخصوصية، يمكنك إعادة فتحها من قائمة التطبيق. ولا تستخدم Purpleship بيانات الإعلانات هذه لأغراض التسويق الخاص بها أو للترويج لتطبيقات أخرى. وتخضع معالجة Google للبيانات لسياسة خصوصية Google (https://policies.google.com/privacy).",
           "transferTitle": "النقل إلى الخارج — Google (iOS)",
           "transfer": "الجهة المتلقية هي Google LLC (الولايات المتحدة؛ استفسارات الخصوصية: https://support.google.com/policies/contact/general_privacy_form). البيانات المنقولة هي بيانات حزمة SDK الإعلانية المذكورة أعلاه (عنوان IP والموقع التقريبي المستنتج منه، ومعرّفات الجهاز على مستوى التطبيق أو المطوّر، ومرات ظهور الإعلانات ومشاهدات الفيديو والتفاعلات، وبيانات الأخطاء والأداء)، إضافة إلى معرّف الإعلانات (IDFA) إذا سمحت بالتتبع. الأغراض: عرض الإعلانات وقياسها وتحليلها، وتشخيص حزمة SDK الإعلانية وتحسينها. تُرسل البيانات عبر الشبكة عند طلب الإعلانات أثناء استخدام التطبيق وتُحفظ وفق سياسات Google (https://policies.google.com/technologies/retention). تجري الشركة هذا النقل بالإفصاح عن هذه المعلومات في هذه السياسة (البند 3 من الفقرة 1 من المادة 28-8 من 「개인정보 보호법」 (قانون حماية المعلومات الشخصية)).",
           "refuse": "طريقة الرفض وأثره: (1) اختر «طلب عدم التتبع من التطبيق» عندما يسأل التطبيق أول مرة، أو أوقف السماح بالتتبع لـ Movit من إعدادات iOS > الخصوصية والأمن > التتبع. عندها لا يُشارك معرّف الإعلانات (IDFA) وتُقيَّد الإعلانات المخصّصة. ومع ذلك يستمر إرسال بعض البيانات، مثل عنوان IP وبيانات التشخيص، عند طلب الإعلانات، ويبقى التطبيق قابلًا للاستخدام. (2) إذا ألغيت تثبيت التطبيق، يتوقف كل إرسال."
         },
         "stats": {
-          "title": "Movit app usage statistics (Android and iOS)",
-          "p1": "To understand how each version is used, Movit sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Movement records, GPS location coordinates, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is removed from the device when the app is deleted or its data is cleared. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "إحصاءات استخدام تطبيق Movit (Android وiOS)",
+          "p1": "لفهم كيفية استخدام كل إصدار، يرسل Movit إلى خادم إحصاءات Purpleship، مرة واحدة يومياً في الأيام التي يُفتح فيها التطبيق، ما يلي: معرّف تثبيت عشوائي يُنشأ عند التشغيل الأول (لا يُولَّد من معلومات الجهاز أو الحساب)، وإصدار التطبيق، ونظام التشغيل والمنصة (Android/iOS)، وإصدار تنسيق البيانات. ولا تُرسل سجلات الحركة ولا إحداثيات موقع GPS ولا معرّفات الإعلانات ولا معلومات الحساب.",
+          "p2": "لا يخزّن خادم الإحصاءات عنوان IP. وإلى جانب السجل اليومي لكل معرّف تثبيت، يخزّن رمز البلد المحدد من عنوان IP المتصل، ونوع الجهاز المستنتج من سلسلة التعريف الثابتة التي يرسلها التطبيق. ويعمل خادم الإحصاءات على البنية التحتية لـ Cloudflare.",
+          "p3": "يُحذف معرّف التثبيت من الجهاز عند حذف التطبيق أو مسح بياناته. تُحفظ السجلات اليومية على الخادم ما دام الغرض الإحصائي قائماً، وتُحذف دون تأخير عند تحقق الغرض، كما في حال انتهاء الخدمة."
         },
         "android": {
           "ads": "الإعلانات (Android): يتضمن تطبيق Android حزمة Google Mobile Ads SDK (AdMob) وGoogle User Messaging Platform (UMP) ويعرض إعلانات.",
@@ -373,11 +282,11 @@
         "analytics": "أدوات التحليل: تحليلات الموقع الواردة في 2.1، مثل Google Analytics، تخص الموقع الإلكتروني ولا تنطبق على تطبيق RoboEscape. يبقى سجل اللعب في التطبيق على الجهاز ولا يُرسل. إحصاءات استخدام التطبيق التي تُرسل إلى خادم الإحصاءات التابع لـ Purpleship موضحة أدناه.",
         "inAppLink": "إشعار داخل التطبيق: سيُضاف رابط لهذه السياسة إلى شاشة إعدادات التطبيق.",
         "stats": {
-          "title": "RoboEscape app usage statistics (Android)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, RoboEscape sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "إحصاءات استخدام تطبيق RoboEscape (Android)",
+          "dates": "تاريخ النشر: 11 ديسمبر 2026 · يسري اعتباراً من إصدار التطبيق الذي يتضمن هذه الإحصاءات",
+          "p1": "لفهم كيفية استخدام كل إصدار، يرسل RoboEscape إلى خادم إحصاءات Purpleship، مرة واحدة يومياً في الأيام التي يُفتح فيها التطبيق، ما يلي: معرّف تثبيت عشوائي يُنشأ عند التشغيل الأول (لا يُولَّد من معلومات الجهاز أو الحساب)، وإصدار التطبيق، ونظام التشغيل والمنصة (Android)، وإصدار تنسيق البيانات. ولا تُرسل بيانات تقدم اللعب ولا سجلات اللعب ولا معرّفات الإعلانات ولا معلومات الحساب.",
+          "p2": "لا يخزّن خادم الإحصاءات عنوان IP. وإلى جانب السجل اليومي لكل معرّف تثبيت، يخزّن رمز البلد المحدد من عنوان IP المتصل، ونوع الجهاز المستنتج من سلسلة التعريف الثابتة التي يرسلها التطبيق. ويعمل خادم الإحصاءات على البنية التحتية لـ Cloudflare.",
+          "p3": "يُحذف معرّف التثبيت من الجهاز عند حذف التطبيق أو مسح بياناته، لكنه قد ينتقل إلى جهاز جديد عند استعادة الجهاز من نسخة احتياطية. تُحفظ السجلات اليومية على الخادم ما دام الغرض الإحصائي قائماً، وتُحذف دون تأخير عند تحقق الغرض، كما في حال انتهاء الخدمة."
         }
       },
       "squadronrush": {
@@ -396,11 +305,11 @@
         "analytics": "أدوات التحليل: تحليلات الموقع الواردة في 2.1، مثل Google Analytics، تخص الموقع الإلكتروني ولا تنطبق على تطبيق Squadron Rush. لا ترتبط بالتطبيق أي خدمة تحليلات تابعة لجهة خارجية، ولا يرسل التطبيق بيانات اللعب. إحصاءات استخدام التطبيق التي تُرسل إلى خادم الإحصاءات التابع لـ Purpleship موضحة أدناه.",
         "inAppLink": "إشعار داخل التطبيق: ترتبط شاشة إعدادات التطبيق بهذا القسم (https://purpleship.io/privacy/#squadronrush). يمكن إرسال الاستفسارات إلى جهة الاتصال الواردة في القسم 9 (captain@purpleship.io).",
         "stats": {
-          "title": "Squadron Rush app usage statistics (Android and iOS)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, Squadron Rush sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "إحصاءات استخدام تطبيق Squadron Rush (Android وiOS)",
+          "dates": "تاريخ النشر: 11 ديسمبر 2026 · يسري اعتباراً من إصدار التطبيق الذي يتضمن هذه الإحصاءات",
+          "p1": "لفهم كيفية استخدام كل إصدار، يرسل Squadron Rush إلى خادم إحصاءات Purpleship، مرة واحدة يومياً في الأيام التي يُفتح فيها التطبيق، ما يلي: معرّف تثبيت عشوائي يُنشأ عند التشغيل الأول (لا يُولَّد من معلومات الجهاز أو الحساب)، وإصدار التطبيق، ونظام التشغيل والمنصة (Android/iOS)، وإصدار تنسيق البيانات. ولا تُرسل بيانات تقدم اللعب ولا سجلات اللعب ولا معرّفات الإعلانات ولا معلومات الحساب.",
+          "p2": "لا يخزّن خادم الإحصاءات عنوان IP. وإلى جانب السجل اليومي لكل معرّف تثبيت، يخزّن رمز البلد المحدد من عنوان IP المتصل، ونوع الجهاز المستنتج من سلسلة التعريف الثابتة التي يرسلها التطبيق. ويعمل خادم الإحصاءات على البنية التحتية لـ Cloudflare.",
+          "p3": "يُحذف معرّف التثبيت من الجهاز عند حذف التطبيق أو مسح بياناته، لكنه قد ينتقل إلى جهاز جديد عند استعادة الجهاز من نسخة احتياطية. تُحفظ السجلات اليومية على الخادم ما دام الغرض الإحصائي قائماً، وتُحذف دون تأخير عند تحقق الغرض، كما في حال انتهاء الخدمة."
         }
       },
       "muralmeow": {
@@ -419,11 +328,11 @@
         "analytics": "أدوات التحليل: تحليلات الموقع الواردة في 2.1، مثل Google Analytics، تخص الموقع الإلكتروني ولا تنطبق على تطبيق Mural Meow. لا يحتوي التطبيق على حزم SDK تابعة لجهات خارجية للتحليلات أو تقارير الأعطال، وقد عُطّلت Unity Analytics وتقارير الأعطال وتقارير الأداء في المشروع. إحصاءات استخدام التطبيق التي تُرسل إلى خادم الإحصاءات التابع لـ Purpleship موضحة أدناه.",
         "inAppLink": "إشعار داخل التطبيق: ترتبط شاشة إعدادات التطبيق بهذا القسم (https://purpleship.io/privacy/#muralmeow). تتوفر معلومات الدعم على https://purpleship.io/support/ ، ويمكن إرسال الاستفسارات إلى جهة الاتصال الواردة في القسم 9 (captain@purpleship.io).",
         "stats": {
-          "title": "Mural Meow app usage statistics (Android and iOS)",
-          "dates": "Posted: December 11, 2026 · Applies from the app version that includes these statistics",
-          "p1": "To understand how each version is used, Mural Meow sends once per day on days the app is opened: a random install identifier created on first launch (not generated from device or account information), the app version, the operating system and platform (Android/iOS), and a data-format version, to Purpleship's statistics server. Game progress, play records, advertising identifiers and account information are not sent.",
-          "p2": "The statistics server does not store the IP address. Together with the daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string. The statistics server runs on Cloudflare infrastructure.",
-          "p3": "The install identifier is deleted from the device when the app is deleted or its data is cleared, but it may carry over to a new device when the device is restored from a backup. Daily records on the server are kept while the statistics purpose continues and are deleted without delay once the purpose is achieved, such as when the service ends."
+          "title": "إحصاءات استخدام تطبيق Mural Meow (Android وiOS)",
+          "dates": "تاريخ النشر: 11 ديسمبر 2026 · يسري اعتباراً من إصدار التطبيق الذي يتضمن هذه الإحصاءات",
+          "p1": "لفهم كيفية استخدام كل إصدار، يرسل Mural Meow إلى خادم إحصاءات Purpleship، مرة واحدة يومياً في الأيام التي يُفتح فيها التطبيق، ما يلي: معرّف تثبيت عشوائي يُنشأ عند التشغيل الأول (لا يُولَّد من معلومات الجهاز أو الحساب)، وإصدار التطبيق، ونظام التشغيل والمنصة (Android/iOS)، وإصدار تنسيق البيانات. ولا تُرسل بيانات تقدم اللعب ولا سجلات اللعب ولا معرّفات الإعلانات ولا معلومات الحساب.",
+          "p2": "لا يخزّن خادم الإحصاءات عنوان IP. وإلى جانب السجل اليومي لكل معرّف تثبيت، يخزّن رمز البلد المحدد من عنوان IP المتصل، ونوع الجهاز المستنتج من سلسلة التعريف الثابتة التي يرسلها التطبيق. ويعمل خادم الإحصاءات على البنية التحتية لـ Cloudflare.",
+          "p3": "يُحذف معرّف التثبيت من الجهاز عند حذف التطبيق أو مسح بياناته، لكنه قد ينتقل إلى جهاز جديد عند استعادة الجهاز من نسخة احتياطية. تُحفظ السجلات اليومية على الخادم ما دام الغرض الإحصائي قائماً، وتُحذف دون تأخير عند تحقق الغرض، كما في حال انتهاء الخدمة."
         }
       }
     },
@@ -452,20 +361,15 @@
       "li6": "نُشر في 14 نوفمبر 2026: إضافة قسم Squadron Rush",
       "li7": "نُشر في 27 نوفمبر 2026: إضافة قسم Mural Meow",
       "li8": "نُشر في 11 ديسمبر 2026: إشعار إضافي بشأن إحصاءات استخدام تطبيقات Mural Meow وSquadron Rush وRoboEscape",
-      "li9": "نُشر في 11 ديسمبر 2026: إشعار إضافي بشأن إحصاءات استخدام تطبيق Stampit"
+      "li9": "نُشر في 11 ديسمبر 2026: إشعار إضافي بشأن إحصاءات استخدام تطبيق Stampit",
+      "li10": "نُشر في 13 ديسمبر 2026: إضافة إشعار إحصاءات استخدام الموقع الإلكتروني (purpleship.io)؛ وتحديث فقرة النطاق"
     }
   },
   "termsPage": {
-    "brand": "Purpleship",
     "title": "شروط وأحكام Purpleship",
     "subtitle": "تحكم هذه الشروط استخدام موقع Purpleship والخدمات ذات الصلة.",
     "effectiveDate": "تاريخ السريان: 15 ديسمبر 2025",
     "backToHome": "← العودة إلى الرئيسية",
-    "nav": {
-      "privacy": "سياسة الخصوصية",
-      "refund": "سياسة الاسترداد",
-      "pricing": "التسعير"
-    },
     "section1": {
       "title": "1. معلومات الشركة",
       "li1": "الاسم التجاري القانوني: Purpleship",
@@ -487,7 +391,7 @@
     },
     "section5": {
       "title": "5. إخلاء المسؤولية وتحديد المسؤولية",
-      "p1": "بالقدر الذي يسمح به القانون، قد نحد من المسؤولية عن الأضرار غير المباشرة أو التبعية. قد يتم تقديم الخدمة \"كما هي\"."
+      "p1": "بالقدر الذي يسمح به القانون، قد نحد من المسؤولية عن الأضرار غير المباشرة أو التبعية. وقد تُقدَّم الخدمة «كما هي»."
     },
     "section6": {
       "title": "6. التغييرات على هذه الشروط",
@@ -498,33 +402,25 @@
       "p1": "يحدد هذا القسم المبادئ الأساسية التي تنطبق عادة على الخدمات المدفوعة التي تقدمها Purpleship.",
       "li1": "تتم معالجة المدفوعات من خلال مزودي خدمات الدفع الموثوقين من طرف ثالث.",
       "li2": "بالنسبة لسياسات الاسترداد، يرجى الرجوع إلى صفحة سياسة الاسترداد المنفصلة.",
-      "li3": "تحكم شروط الشراء المحددة والعملة الافتراضية وتفاصيل التوفير لكل خدمة بشروط الشراء لتلك الخدمة، والتي لها الأولوية على هذه الشروط.",
-      "p2": "شروط الشراء حسب الخدمة:",
-      "worldcanvas": {
-        "title": "WorldCanvas",
-        "desc": "شروط مفصلة لشراء المنتجات المدفوعة والعملة الافتراضية (Purple) في WorldCanvas.",
-        "link": "عرض شروط الشراء ←"
-      }
+      "li3": "تحكم شروط الشراء المحددة والعملة الافتراضية وتفاصيل التوفير لكل خدمة بشروط الشراء لتلك الخدمة، والتي لها الأولوية على هذه الشروط."
     }
   },
   "refundPage": {
-    "brand": "Purpleship",
     "title": "سياسة الاسترداد Purpleship",
     "subtitle": "تصف هذه السياسة قواعد الاسترداد/الانسحاب للعناصر المدفوعة والعملة الافتراضية (مثل Purple).",
     "effectiveDate": "تاريخ السريان: 10 يناير 2026",
     "backToHome": "← العودة إلى الرئيسية",
-    "nav": {
-      "terms": "الشروط والأحكام",
-      "privacy": "سياسة الخصوصية",
-      "pricing": "التسعير"
-    },
     "section1": {
-      "title": "1. النطاق",
-      "p1": "تنطبق هذه السياسة على جميع الخدمات المدفوعة التي تقدمها Purpleship، بما في ذلك WorldCanvas. تتم معالجة جميع المدفوعات بواسطة Paddle.com كمسجل تاجر (Merchant of Record)، مما يضمن معالجة آمنة للمدفوعات وحماية المستهلك."
+      "title": "1. النطاق وإجراءات الاسترداد بحسب قناة الشراء",
+      "p1": "تبيّن هذه السياسة قواعد الاسترداد للمنتجات المدفوعة التي تقدمها Purpleship (المشتريات داخل التطبيق ومشتريات الويب). تُعالَج المدفوعات والمبالغ المستردة على النحو التالي بحسب المكان الذي اشتريت منه المنتج.",
+      "li1": "مشتريات Apple App Store (المشتريات داخل التطبيق على iOS): تتولى Apple معالجة الدفع وأي استرداد. يرجى طلب الاسترداد عبر صفحة الإبلاغ عن مشكلة لدى Apple (https://reportaproblem.apple.com). ويخضع قبول الاسترداد ومدة معالجته لسياسات Apple.",
+      "li2": "مشتريات Google Play (المشتريات داخل التطبيق على Android): تتولى Google Play معالجة الدفع وأي استرداد. يرجى طلب الاسترداد عبر مركز مساعدة Google Play (https://support.google.com/googleplay/answer/2479637) وفقاً لسياسة الاسترداد في Google Play.",
+      "li3": "مشتريات الويب (Paddle): بالنسبة إلى المنتجات التي تشتريها من موقعنا عبر Paddle، تعمل Paddle.com بصفتها التاجر المسجّل (Merchant of Record) وتتولى الدفع والضرائب والاستردادات. وتُعالَج الاستردادات وفق شروط المشتري لدى Paddle والبنود 2–5 أدناه.",
+      "p2": "ضمان الاسترداد لمدة 14 يوماً وحالات الاسترداد الإضافية والقيود وطرق الطلب الواردة في البنود 2–5 أدناه تنطبق على مشتريات الويب عبر Paddle. أما مشتريات App Store وGoogle Play فتخضع لسياسة الاسترداد الخاصة بكل متجر؛ وفقط إذا لم تحل إجراءات المتجر المشكلة، يرجى مراسلة captain@purpleship.io مع معلومات طلبك."
     },
     "section2": {
-      "title": "2. ضمان الاسترداد لمدة 14 يوماً",
-      "highlight": "يمكنك طلب استرداد خلال 14 يوماً من تاريخ الشراء دون إبداء أي سبب.",
+      "title": "2. ضمان الاسترداد لمدة 14 يوماً (مشتريات الويب)",
+      "highlight": "بالنسبة إلى مشتريات الويب عبر Paddle، يمكنك طلب استرداد خلال 14 يوماً من تاريخ الشراء دون إبداء أي سبب.",
       "p1": "تنتهي فترة الاسترداد بعد 14 يوماً من تاريخ إتمام الدفع. للالتزام بالموعد النهائي للإلغاء، يكفي إرسال طلب الاسترداد قبل انتهاء فترة الـ 14 يوماً.",
       "p2": "ضمان الاسترداد هذا لحماية حقوق المستهلك وينطبق على المشتريات الأولية."
     },
@@ -542,26 +438,18 @@
     },
     "section5": {
       "title": "5. كيفية طلب استرداد",
-      "intro": "لطلب استرداد، يرجى استخدام إحدى الطرق التالية:",
-      "li1": "دعم عملاء Paddle: اطلب استرداداً مباشرة على paddle.net",
-      "li2": "البريد الإلكتروني: تواصل مع captain@purpleship.io مع تفاصيل الشراء (الإيصال/معلومات الدفع)",
+      "intro": "يرجى طلب الاسترداد بالطريقة المناسبة لقناة الشراء:",
+      "li1": "مشتريات الويب (Paddle) — دعم عملاء Paddle: اطلب الاسترداد مباشرة على paddle.net",
+      "li2": "مشتريات الويب (Paddle) — البريد الإلكتروني: تواصل مع captain@purpleship.io مع تفاصيل الشراء (الإيصال/معلومات الدفع)",
+      "li3": "مشتريات App Store وGoogle Play: يرجى استخدام إجراء الاسترداد الخاص بالمتجر المعني كما هو موضح في البند 1 أعلاه.",
       "p1": "للمعالجة الفورية، يرجى تقديم عنوان البريد الإلكتروني المستخدم للشراء ومعلومات الدفع عند طلب الاسترداد.",
-      "p2": "سنقوم بالمراجعة والرد خلال وقت معقول. قد يختلف توقيت إتمام الاسترداد حسب طريقة الدفع/المزود."
-    },
-    "section6": {
-      "title": "6. سياسات الاسترداد الخاصة بالخدمة",
-      "intro": "قد تنطبق سياسات استرداد مختلفة حسب الخدمة.",
-      "worldcanvas": {
-        "title": "WorldCanvas",
-        "desc": "تفاصيل إضافية حول مشتريات WorldCanvas ومعالجة الدفع عبر Paddle.",
-        "link": "اعرف المزيد ←"
-      }
+      "p2": "سنقوم بالمراجعة والرد خلال وقت معقول. قد يختلف توقيت إتمام الاسترداد حسب طريقة الدفع."
     }
   },
   "supportPage": {
     "title": "دعم Purpleship",
     "subtitle": "الاستفسارات والإبلاغ عن الأخطاء وطلبات الحذف ومعلومات الاسترداد لتطبيقات Purpleship، كلها في مكان واحد.",
-    "lastUpdated": "آخر تحديث: 27 نوفمبر 2026",
+    "lastUpdated": "آخر تحديث: 13 ديسمبر 2026",
     "backToHome": "← العودة إلى الرئيسية",
     "contact": {
       "title": "1. تواصل معنا",
@@ -586,9 +474,13 @@
     },
     "deletion": {
       "title": "3. طلبات حذف البيانات",
-      "p1": "لا توجد حسابات في Squadron Rush وMural Meow، ويُحفظ تقدم اللعب على جهازك فقط. عند حذف التطبيق تُحذف أيضًا البيانات المحفوظة على الجهاز.",
-      "p2": "يمكن إدارة المعلومات التي تحتفظ بها Google لأغراض الإعلانات من إعدادات Google في جهازك (إعادة ضبط معرّف الإعلانات أو حذفه) ومن خلال الأدوات التي توفرها Google.",
-      "p3": "إذا أردت أن نحذف رسائل الاستفسار التي نحتفظ بها، فأرسل طلبًا إلى captain@purpleship.io بعنوان «طلب حذف البيانات» (데이터 삭제 요청). سنعالج طلبك دون تأخير وفقًا لسياسة الخصوصية.",
+      "intro": "تختلف طريقة حذف البيانات بحسب مكان تخزينها. فحذف التطبيق يزيل البيانات المخزنة على الجهاز، أما النسخ الاحتياطية السحابية الشخصية ونسخ الجهاز الاحتياطية، والمعلومات التي يعالجها مزود الإعلانات، والسجلات على خادم إحصاءات Purpleship، ورسائل الاستفسار، وسجلات الدفع فتُعالج بشكل منفصل كما هو موضح أدناه.",
+      "p1": "البيانات المخزنة على جهازك: سجلات الموقع والحركة في Movit، وبطاقات العضوية وسجلات الطوابع في Stampit، وملاحظات Qnote، وتقدم اللعب في RoboEscape وSquadron Rush وMural Meow، تُخزَّن على جهازك فقط ولا تُرسل إلى خوادم Purpleship. وتُحذف من الجهاز عند حذف التطبيق أو مسح بياناته. ولأن الشركة لا تحتفظ بهذه البيانات، لا يمكننا حذفها نيابةً عنك.",
+      "backup": "النسخ الاحتياطية السحابية الشخصية ونسخ الجهاز الاحتياطية: النسخ الاحتياطية التي تختار إنشاءها (النسخ الاحتياطي لـ Movit على Google Drive، والنسخ الاحتياطي لـ Stampit على iCloud/Google Drive، والتخزين السحابي الشخصي لـ Qnote أو تصدير الملفات) والنسخ الاحتياطية التلقائية للجهاز (النسخ الاحتياطي لحساب Google على Android لتطبيقي Squadron Rush وMural Meow، والنسخ الاحتياطي على iCloud أو الكمبيوتر لتطبيق Mural Meow) تُخزَّن في حسابك الخاص أو على جهاز الكمبيوتر الخاص بك ولا تُرسل إلى Purpleship. وقد تبقى النسخ الاحتياطية بعد حذف التطبيق، لذا يرجى حذفها بنفسك من Google Drive أو iCloud أو إعدادات النسخ الاحتياطي في جهازك. لا يستخدم RoboEscape النسخ الاحتياطي التلقائي في Android.",
+      "p2": "معلومات مزود الإعلانات (Google): المعلومات التي تعالجها Google عبر طلبات الإعلانات في Movit وRoboEscape وSquadron Rush وMural Meow تحتفظ بها Google وتديرها. على Android يمكنك إعادة ضبط معرّف الإعلانات أو حذفه من إعدادات الجهاز؛ وبالنسبة إلى Movit على iOS يمكنك إيقاف التتبع من الإعدادات > الخصوصية والأمن > التتبع. ويمكن إدارة المعلومات الأخرى بأدوات Google الموضحة في سياسة خصوصية Google (https://policies.google.com/privacy). ويؤدي حذف التطبيق إلى إيقاف أي عمليات نقل لاحقة.",
+      "stats": "إحصاءات Purpleship: تُحذف المعرّفات العشوائية المستخدمة في إحصاءات استخدام التطبيقات وإحصاءات استخدام الموقع الإلكتروني من جهازك عند حذف التطبيق أو مسح بياناته (وبالنسبة إلى الموقع الإلكتروني، عند مسح بيانات الموقع في المتصفح). غير أن معرّف التطبيق قد ينتقل إلى جهاز جديد إذا استُعيد الجهاز من نسخة احتياطية. ولا تتضمن السجلات اليومية على خادم الإحصاءات أسماء أو عناوين بريد إلكتروني أو إحداثيات موقع؛ وتُحفظ ما دام الغرض الإحصائي قائماً، وتُتلف دون تأخير عند تحقق الغرض، كما في حال انتهاء الخدمة.",
+      "p3": "رسائل الاستفسار: إذا أردت أن نحذف رسائل الاستفسار التي نحتفظ بها، فأرسل طلباً إلى captain@purpleship.io بعنوان «طلب حذف البيانات» (데이터 삭제 요청). وسنعالجه دون تأخير وفقاً لسياسة الخصوصية. غير أن السجلات التي يجب الاحتفاظ بها بموجب القانون، مثل سجلات شكاوى المستهلكين أو تسوية النزاعات (3 سنوات)، تُتلف بعد انقضاء تلك المدة.",
+      "payment": "سجلات الدفع: تحتفظ Google Play أو Apple بسجلات الدفع والطلبات للمشتريات داخل التطبيق، لذا يرجى مراجعتها أو طلب حذفها لدى المتجر المعني.",
       "privacyLink": "عرض سياسة الخصوصية"
     },
     "refund": {
@@ -621,90 +513,15 @@
     },
     "appPrivacy": {
       "title": "6. معلومات الخصوصية حسب التطبيق",
-      "intro": "يمكنك معرفة كيفية تعامل كل تطبيق مع المعلومات الشخصية في القسم الخاص به من سياسة الخصوصية.",
-      "muralmeow": "Mural Meow",
-      "squadronrush": "Squadron Rush",
+      "intro": "يمكنك معرفة كيفية تعامل كل تطبيق والموقع الإلكتروني مع المعلومات الشخصية في القسم المقابل من سياسة الخصوصية.",
+      "website": "موقع purpleship.io (إحصاءات الاستخدام)",
+      "stampit": "Stampit",
+      "movit": "Movit",
+      "qnote": "Qnote",
       "roboescape": "RoboEscape",
-      "movit": "Movit"
-    }
-  },
-  "worldcanvasTermsPage": {
-    "brand": "WorldCanvas",
-    "title": "شروط شراء WorldCanvas",
-    "subtitle": "يحدد هذا القسم شروطاً إضافية لشراء واستخدام المنتجات المدفوعة والعملة الافتراضية (Purple) في WorldCanvas.",
-    "effectiveDate": "تاريخ السريان: 15 ديسمبر 2025",
-    "backToTerms": "← العودة إلى الشروط",
-    "section1": {
-      "title": "1. التعريفات",
-      "d1": "\"المنتجات المدفوعة\" تعني المحتوى الرقمي أو الأذونات أو العملة الافتراضية المقدمة عبر الدفع.",
-      "d2": "\"Purple\" تشير إلى العملة الافتراضية (النقاط/الأرصدة) القابلة للاستخدام ضمن خدمات WorldCanvas، والتي لا يمكن استبدالها بالنقد.",
-      "d3": "\"الاستهلاك\" يعني استخدام Purple لشراء وظائف/عناصر أو زيادة حدود الاستخدام."
-    },
-    "section2": {
-      "title": "2. استخدام Purple",
-      "p1": "يمكن للمستخدمين شراء Purple لاستخدام الميزات داخل WorldCanvas. يتم عرض الاستخدامات المحددة في واجهة الخدمة.",
-      "li1": "مثال: توسيع لون اللوحة (فتحة اللوحة)",
-      "li2": "مثال: زيادة \"حد وضع البكسل\" للوضع الجماعي للبكسل",
-      "li3": "مثال: عناصر/ميزات مدفوعة أخرى (قد تُضاف في المستقبل)"
-    },
-    "section3": {
-      "title": "3. الدفع والتسليم",
-      "p1": "يتم عرض الأسعار والمحتويات وطرق الدفع وأوقات الفوترة أثناء عملية الشراء. يتم توفير Purple أو الأذونات فوراً (أو خلال وقت معقول) بعد الدفع.",
-      "li1": "قد تتم معالجة المدفوعات من خلال مزودي خدمات الدفع الخارجيين.",
-      "li2": "يمكن التحقق من سجل الشراء وتفاصيل الدفع في الخدمة أو إيصال الدفع.",
-      "li3": "للحصول على معلومات تفصيلية عن التسعير، يرجى الرجوع إلى صفحة التسعير."
-    },
-    "section4": {
-      "title": "4. الانسحاب (الاسترداد) والاستثناءات",
-      "p1": "قد يكون المحتوى الرقمي/العملة الافتراضية متاحاً للاستخدام فوراً عند التوفير، وقد يكون الانسحاب محدوداً ضمن النطاق الذي يسمح به القانون. ومع ذلك، قد يتم تقديم استردادات أو تعويضات في الحالات التالية:",
-      "li1": "الحالات التي يوجد فيها خطأ من الشركة (عدم التسليم، التسليم الخاطئ، إلخ)",
-      "li2": "الحالات ذات الأسباب المشروعة (أخطاء الدفع، المدفوعات المكررة، إلخ)",
-      "li3": "الحالات المطلوبة بموجب القانون",
-      "li4": "إذا تم استهلاك Purple بالفعل، فقد تستثني المعالجة الجزء المستهلك (ضمن النطاق غير المقيد بالقانون).",
-      "li5": "للحصول على سياسات استرداد مفصلة، يرجى الرجوع إلى صفحة سياسة الاسترداد."
-    },
-    "section5": {
-      "title": "5. مدفوعات القاصرين",
-      "p1": "قد تتطلب المدفوعات التي يقوم بها القاصرون موافقة الوصي القانوني، وقد تكون طلبات الإلغاء (الاسترداد) ممكنة وفقاً للقانون."
-    },
-    "section6": {
-      "title": "6. قيود الاستخدام والاستعادة",
-      "p1": "في حالة تأكيد المدفوعات الاحتيالية أو الاختراق/إساءة الاستخدام أو انتهاكات الشروط، قد نستعيد Purple/الأذونات الممنوحة أو نقيد استخدام الحساب وفقاً للقوانين المعمول بها وسياسات الخدمة."
-    }
-  },
-  "worldcanvasRefundPage": {
-    "brand": "WorldCanvas",
-    "title": "سياسة استرداد WorldCanvas",
-    "subtitle": "معلومات الاسترداد لنظام الدفع Paddle",
-    "effectiveDate": "تاريخ السريان: 1 يناير 2026",
-    "backToRefund": "← العودة إلى سياسة الاسترداد",
-    "section1": {
-      "title": "1. معالجة الدفع",
-      "p1": "تتم معالجة جميع مدفوعات WorldCanvas بواسطة Paddle.com كتاجر مسجل (Merchant of Record). Paddle هو مزود خدمات دفع معتمد يتعامل مع المدفوعات والضرائب والاستردادات.",
-      "p2": "تنطبق شروط الدفع الخاصة بـ Paddle على المشتريات، ويتم معالجة الإيصالات واستفسارات الدفع من خلال Paddle."
-    },
-    "section2": {
-      "title": "2. ضمان الاسترداد لمدة 14 يوماً",
-      "highlight": "يمكنك طلب استرداد خلال 14 يوماً من تاريخ الشراء دون إبداء أي سبب.",
-      "p1": "تنتهي فترة الاسترداد بعد 14 يوماً من تاريخ إتمام الدفع. للالتزام بالموعد النهائي للإلغاء، يكفي إرسال طلب الاسترداد قبل انتهاء فترة الـ 14 يوماً.",
-      "p2": "ضمان الاسترداد هذا لحماية حقوق المستهلك وينطبق على المشتريات الأولية."
-    },
-    "section3": {
-      "title": "3. كيفية طلب الاسترداد",
-      "intro": "لطلب استرداد، يرجى استخدام إحدى الطرق التالية:",
-      "li1": "دعم عملاء Paddle: اطلب استرداداً مباشرة على paddle.net",
-      "li2": "البريد الإلكتروني: تواصل مع captain@purpleship.io مع تفاصيل الشراء (الإيصال/معلومات الدفع)",
-      "p1": "للمعالجة الفورية، يرجى تقديم عنوان البريد الإلكتروني المستخدم للشراء ومعلومات الدفع عند طلب الاسترداد."
-    },
-    "section4": {
-      "title": "4. قيود الاسترداد بعد 14 يومًا",
-      "li1": "بعد فترة 14 يومًا، إذا تم استخدام العملة الافتراضية (Purple) بالفعل، فقد تتم معالجة المبالغ المستردة باستثناء الجزء المستخدم.",
-      "li2": "قد يختلف وقت معالجة الاسترداد حسب طريقة الدفع. (مدفوعات البطاقة: حتى 120 يوماً، PayPal: حتى 179 يوماً)",
-      "li3": "قد يتم رفض الاسترداد في حالات المدفوعات الاحتيالية أو إساءة الاستخدام أو انتهاكات الشروط."
-    },
-    "section5": {
-      "title": "5. اتصل بنا",
-      "p1": "لأي استفسارات إضافية حول الاسترداد والمدفوعات، يرجى التواصل معنا على:"
+      "squadronrush": "Squadron Rush",
+      "muralmeow": "Mural Meow",
+      "contact": "للاستفسارات أو طلبات الحذف المتعلقة بأي من هذه التطبيقات أو الموقع الإلكتروني، راسل captain@purpleship.io مع ذكر اسم التطبيق في سطر الموضوع."
     }
   }
 }

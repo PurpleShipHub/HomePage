@@ -1,7 +1,9 @@
 {
   "title": "Purpleship",
+  "a11y": {
+    "menu": "Menu"
+  },
   "nav": {
-    "apps": "Product",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "refund": "Refund Policy",
@@ -9,15 +11,13 @@
   },
   "navMenu": {
     "movit": "Movit",
-    "stampit": "Stampit",
-    "worldcanvas": "WorldCanvas"
+    "stampit": "Stampit"
   },
   "products": {
     "title": "Our Products",
     "learnMore": "Learn more",
     "movitSummary": "Explore the real world and create your own personal map.",
-    "stampitSummary": "Manage prepaid memberships, coupons, and vouchers smartly.",
-    "worldcanvasSummary": "Stamp pixels with people worldwide on a shared canvas."
+    "stampitSummary": "Manage prepaid memberships, coupons, and vouchers smartly."
   },
   "description": {
     "line1": "We are an organization that discovers and develops apps that don't exist in the world.",
@@ -46,8 +46,8 @@
         "description": "Precise GPS location tracking unlocks explored areas in real-time. Every step you take is recorded."
       },
       "privacy": {
-        "title": "Complete Privacy Protection",
-        "description": "All data is stored only on your device. No personal information is stored on company servers."
+        "title": "Your Routes Stay on Your Device",
+        "description": "Your location and movement records are stored on your device and are not uploaded to Purpleship servers. Only app usage statistics (a random install identifier, the app version, the operating system, etc.) are sent to Purpleship's statistics server once a day. How the optional Google Drive backup and the map and ad services handle data is explained in the Privacy Policy."
       },
       "record": {
         "title": "Personal Exploration Records",
@@ -56,17 +56,15 @@
     },
     "download": {
       "title": "Install Now",
-      "description": "Install Movit now on Android to start your exploration!",
+      "description": "Install Movit on Android and iOS today to start your exploration!",
       "android": "Install for Android",
-      "ios": "Install for iOS",
-      "comingSoon": "Coming Soon"
+      "ios": "Install for iOS"
     },
     "footer": {
       "copyright": "© 2025 Purpleship. All rights reserved.",
       "contact": "Contact: captain@purpleship.io",
       "privacy": "Privacy Policy",
-      "termsConditions": "Terms & Conditions",
-      "refund": "Refund Policy"
+      "termsConditions": "Terms & Conditions"
     }
   },
   "vision": {
@@ -81,55 +79,14 @@
     "line1": "Our exploration is just beginning.",
     "line2": "Contact us if you want to explore the unknown universe together.",
     "line3": "We welcome those who are passionate about discovering new worlds.",
-    "passionate": "We're waiting for passionate people"
+    "passionate": "Send collaboration proposals or ideas to captain@purpleship.io."
   },
   "donation": "Make a Donation",
   "footer": {
     "copyright": "© 2025 Purpleship. All rights reserved.",
     "contact": "Contact: captain@purpleship.io",
-    "pricing": "Pricing",
     "privacy": "Privacy Policy",
-    "termsConditions": "Terms & Conditions",
-    "refund": "Refund Policy"
-  },
-  "worldcanvas": {
-    "title": "WorldCanvas",
-    "nav": {
-      "home": "Home",
-      "download": "Get Started"
-    },
-    "hero": {
-      "title": "WorldCanvas",
-      "subtitle": "Collaborative Canvas",
-      "description": "Stamp pixels on a shared canvas with people around the world—and finish an artwork together."
-    },
-    "features": {
-      "title": "Key Features",
-      "collab": {
-        "title": "Real-time collaboration",
-        "description": "Work together on the same canvas at the same time, with instant updates."
-      },
-      "palette": {
-        "title": "Palette & pixels",
-        "description": "Pick colors, place pixels, and fill a massive canvas with the community."
-      },
-      "fast": {
-        "title": "Fast controls",
-        "description": "A smooth UI to quickly navigate and work on the area you want."
-      }
-    },
-    "download": {
-      "title": "Start Now",
-      "description": "WorldCanvas is live. Place your pixels on a canvas shared by people around the world.",
-      "cta": "Open Canvas →"
-    },
-    "footer": {
-      "copyright": "© 2025 Purpleship. All rights reserved.",
-      "contact": "Contact: captain@purpleship.io",
-      "privacy": "Privacy Policy",
-      "termsConditions": "Terms & Conditions",
-      "refund": "Refund Policy"
-    }
+    "termsConditions": "Terms & Conditions"
   },
   "stampit": {
     "title": "Stampit",
@@ -179,60 +136,35 @@
       "copyright": "© 2025 Purpleship. All rights reserved.",
       "contact": "Contact: captain@purpleship.io",
       "privacy": "Privacy Policy",
-      "termsConditions": "Terms & Conditions",
-      "refund": "Refund Policy"
+      "termsConditions": "Terms & Conditions"
     }
   },
-  "pricingPage": {
-    "brand": "Purpleship",
-    "title": "Pricing",
-    "subtitle": "Pricing for WorldCanvas virtual currency (Purple). (Pre-launch; subject to change.)",
-    "lastUpdated": "Last updated: Dec 15, 2025",
-    "backToHome": "← Back to Home",
-    "nav": {},
-    "plans": {
-      "starter": {
-        "title": "Starter",
-        "price": "$5",
-        "desc": "25,000 Purple"
-      },
-      "standard": {
-        "title": "Standard",
-        "price": "$30",
-        "desc": "150,000 Purple + 5% bonus (157,500 total)"
-      },
-      "pro": {
-        "title": "Pro",
-        "price": "$50",
-        "desc": "250,000 Purple + 10% bonus (275,000 total)"
-      },
-      "common": {
-        "li1": "Use for palette color/slot expansions, etc.",
-        "li2": "Use to increase bulk pixel-stamp limits, etc."
-      }
-    },
-    "note": "Displayed prices are indicative; taxes/exchange rates/payment methods may affect the final charged amount."
-  },
   "privacyPage": {
-    "brand": "Purpleship",
     "title": "Purpleship Privacy Policy",
     "subtitle": "Privacy policy regarding the collection, use, and management of personal information for Purpleship services.",
     "effectiveDate": "Effective Date: November 10, 2026",
     "backToHome": "← Back to Home",
     "section1": {
       "title": "1. Scope and Basic Principles",
-      "p1": "This policy applies to Purpleship (hereinafter \"Company\") and all services operated by the Company (e.g., Stampit, Movit, Qnote, WorldCanvas, etc.).",
+      "p1": "This policy sets out the personal information processing standards that apply in common to the purpleship.io website and the Movit, Stampit, Qnote, RoboEscape, Squadron Rush and Mural Meow apps operated by Purpleship (hereinafter the “Company”).",
       "p2": "The Company collects only the minimum personal information necessary to provide services. Additional requirements specific to each service are separately stated in the \"Service-Specific Notices\" section."
     },
     "section2": {
       "title": "2. Information Collected and Purpose of Use (General)",
       "intro": "The Company collects only the minimum information necessary for service provision and customer support.",
-      "li1": "Website usage: Access logs, browser/OS information, service usage history through cookies and similar technologies (for statistics and service improvement)",
+      "li1": "Website usage: Access logs, browser/OS information, service usage history through Google Analytics cookies, and Purpleship's own website usage statistics based on a random identifier kept in browser storage (localStorage) (see 2.2) — for statistics and service improvement",
       "li2": "Customer inquiry processing: Name, email, and inquiry content received through inquiry channels (email, etc.)",
       "li3": "Technical logs: Error logs, device information (model, OS version, etc.) for stability analysis",
       "analytics": {
         "title": "2.1 Web/App Analytics Tools",
-        "p1": "We may collect anonymized usage statistics using analytics tools such as Google Analytics. We apply IP anonymization and pseudonymization and do not directly identify individuals."
+        "p1": "The website may collect anonymized usage statistics with Google Analytics (which uses cookies). We apply IP anonymization and pseudonymization and do not directly identify individuals. Separately, we run Purpleship's own website usage statistics, which use a random identifier kept in browser storage (localStorage) instead of cookies; see 2.2 below. App usage statistics are described in each app's section in 8."
+      },
+      "webStats": {
+        "title": "2.2 Website usage statistics (purpleship.io)",
+        "dates": "Posted: December 13, 2026 · Applies to the Home, Movit and Stampit pages of purpleship.io",
+        "p1": "To understand how the website is visited, the Company uses its own statistics script (pulse.js) on the Home, Movit and Stampit pages of purpleship.io. On your first visit, the script creates a random identifier (a UUID, not derived from device or account information) and stores it in your browser's localStorage (key: purpleship:pulse:install_id), not in a cookie; it also stores the date of the last send attempt (UTC) so that it sends only once a day. After that, at most once per UTC day, it sends this identifier, a fixed value identifying the Purpleship website, the site version string, the operating system family detected in the browser (android/ios/windows/macos/linux/other), the platform value (web) and a data-format version to Purpleship's statistics server (pulse-api.purpleshiphub.workers.dev, run on Cloudflare Workers and D1). If browser storage is unavailable, nothing is sent.",
+        "p2": "The statistics server does not store your IP address. Instead, as a daily record for each identifier, it stores the country code determined from the IP address on Cloudflare's network, together with the browser family, the device type (mobile/tablet/desktop) and whether the page was opened in an in-app webview, as inferred from the request's User-Agent header; the raw User-Agent is not stored. Traffic from automated crawlers is excluded from the statistics. Page contents, URLs visited, names and email addresses are not collected.",
+        "p3": "Clearing your browser's site data (localStorage) removes the identifier from the browser; a new one is created if you visit these pages again. Daily records on the server are kept while the statistics purpose continues and are destroyed without delay once the purpose is achieved, such as when the service ends. These statistics are run separately from Google Analytics described in 2.1."
       }
     },
     "section3": {
@@ -429,20 +361,15 @@
       "li6": "Posted November 14, 2026: Squadron Rush section added",
       "li7": "Posted November 27, 2026: Mural Meow section added",
       "li8": "Posted December 11, 2026: additional notice on Mural Meow, Squadron Rush and RoboEscape app usage statistics",
-      "li9": "Posted December 11, 2026: additional notice on Stampit app usage statistics"
+      "li9": "Posted December 11, 2026: additional notice on Stampit app usage statistics",
+      "li10": "Posted December 13, 2026: website usage statistics (purpleship.io) notice added; scope paragraph updated"
     }
   },
   "termsPage": {
-    "brand": "Purpleship",
     "title": "Purpleship Terms & Conditions",
     "subtitle": "These terms govern the use of the Purpleship website and related services.",
     "effectiveDate": "Effective date: Dec 15, 2025",
     "backToHome": "← Back to Home",
-    "nav": {
-      "privacy": "Privacy Policy",
-      "refund": "Refund Policy",
-      "pricing": "Pricing"
-    },
     "section1": {
       "title": "1. Business Information",
       "li1": "Legal business name: Purpleship",
@@ -475,33 +402,25 @@
       "p1": "This section sets forth the basic principles that apply commonly to paid services provided by Purpleship.",
       "li1": "Payments are processed through trusted third-party payment service providers.",
       "li2": "For refund policies, please refer to the separate Refund Policy page.",
-      "li3": "Specific purchase terms, virtual currency, and provision details for each service are governed by that service's purchase terms, which take precedence over these terms.",
-      "p2": "Purchase terms by service:",
-      "worldcanvas": {
-        "title": "WorldCanvas",
-        "desc": "Detailed terms for purchasing paid products and virtual currency (Purple) in WorldCanvas.",
-        "link": "View Purchase Terms →"
-      }
+      "li3": "Specific purchase terms, virtual currency, and provision details for each service are governed by that service's purchase terms, which take precedence over these terms."
     }
   },
   "refundPage": {
-    "brand": "Purpleship",
     "title": "Purpleship Refund Policy",
     "subtitle": "This policy describes refunds/withdrawal rules for paid items and virtual currency (e.g., Purple).",
     "effectiveDate": "Effective date: Jan 10, 2026",
     "backToHome": "← Back to Home",
-    "nav": {
-      "terms": "Terms & Conditions",
-      "privacy": "Privacy Policy",
-      "pricing": "Pricing"
-    },
     "section1": {
-      "title": "1. Scope",
-      "p1": "This policy applies to all paid services provided by Purpleship, including WorldCanvas. All payments are processed by Paddle.com as the Merchant of Record, ensuring secure payment processing and consumer protection."
+      "title": "1. Scope and Refunds by Purchase Channel",
+      "p1": "This policy describes the refund rules for paid items offered by Purpleship (in-app purchases and web purchases). Payments and refunds are handled as follows, depending on where you bought the item.",
+      "li1": "Apple App Store purchases (in-app purchases on iOS): Apple processes the payment and any refund. Please request a refund through Apple's Report a Problem page (https://reportaproblem.apple.com). Whether a refund is granted, and how long it takes, follows Apple's policies.",
+      "li2": "Google Play purchases (in-app purchases on Android): Google Play processes the payment and any refund. Please request a refund through Google Play Help (https://support.google.com/googleplay/answer/2479637) in accordance with Google Play's refund policy.",
+      "li3": "Web purchases (Paddle): For items bought on our website through Paddle, Paddle.com acts as the Merchant of Record and handles payment, tax and refunds. Refunds are handled under Paddle's buyer terms and sections 2–5 below.",
+      "p2": "The 14-day refund guarantee, additional refund cases, limitations and request methods in sections 2–5 below apply to web purchases made through Paddle. App Store and Google Play purchases are governed by the refund policy of the respective store; only if the store's process does not resolve the issue, please contact captain@purpleship.io with your order information."
     },
     "section2": {
-      "title": "2. 14-Day Refund Guarantee",
-      "highlight": "You can request a refund within 14 days from the date of purchase without giving any reason.",
+      "title": "2. 14-Day Refund Guarantee (Web Purchases)",
+      "highlight": "For web purchases made through Paddle, you can request a refund within 14 days from the date of purchase without giving any reason.",
       "p1": "The refund period expires 14 days after the payment completion date. To meet the cancellation deadline, it is sufficient to send your refund request before the 14-day period expires.",
       "p2": "This refund guarantee is for consumer rights protection and applies to initial purchases."
     },
@@ -519,26 +438,18 @@
     },
     "section5": {
       "title": "5. How to Request a Refund",
-      "intro": "To request a refund, please use one of the following methods:",
-      "li1": "Paddle Customer Support: Request a refund directly at paddle.net",
-      "li2": "Email: Contact captain@purpleship.io with your purchase details (receipt/payment info)",
+      "intro": "Please request a refund using the method for your purchase channel:",
+      "li1": "Web purchases (Paddle) — Paddle Customer Support: Request a refund directly at paddle.net",
+      "li2": "Web purchases (Paddle) — Email: Contact captain@purpleship.io with your purchase details (receipt/payment info)",
+      "li3": "App Store and Google Play purchases: Please use the refund process of the respective store described in section 1 above.",
       "p1": "For immediate processing, please provide the email address used for purchase and payment information when requesting a refund.",
       "p2": "We will review and respond within a reasonable time. Refund processing time may vary by payment method."
-    },
-    "section6": {
-      "title": "6. Service-Specific Refund Policies",
-      "intro": "Different refund policies may apply depending on the service.",
-      "worldcanvas": {
-        "title": "WorldCanvas",
-        "desc": "Additional details about WorldCanvas purchases and Paddle payment processing.",
-        "link": "Learn more →"
-      }
     }
   },
   "supportPage": {
     "title": "Purpleship Support",
     "subtitle": "Questions, bug reports, deletion requests and refund information for Purpleship apps, all in one place.",
-    "lastUpdated": "Last updated: Nov 27, 2026",
+    "lastUpdated": "Last updated: Dec 13, 2026",
     "backToHome": "← Back to Home",
     "contact": {
       "title": "1. Contact Us",
@@ -563,9 +474,13 @@
     },
     "deletion": {
       "title": "3. Data Deletion Requests",
-      "p1": "Squadron Rush and Mural Meow have no accounts, and game progress is stored only on your device. Deleting the app also deletes the data saved on the device.",
-      "p2": "Information that Google holds for advertising can be managed in your device's Google settings (resetting or deleting the advertising ID) and with Google's own tools.",
-      "p3": "To have us delete inquiry emails we hold, send a request to captain@purpleship.io with the subject “Data deletion request” (데이터 삭제 요청). We will handle it without delay in accordance with our Privacy Policy.",
+      "intro": "How data is deleted depends on where it is stored. Deleting an app removes the data stored on the device, but personal cloud and device backups, information processed by the ad provider, records on Purpleship's statistics server, inquiry emails and payment records are handled separately, as described below.",
+      "p1": "Data stored on your device: Movit's location and movement records, Stampit's membership and stamp records, Qnote's notes, and game progress in RoboEscape, Squadron Rush and Mural Meow are stored only on your device and are not sent to Purpleship servers. They are deleted from the device when you delete the app or clear its data. Because the Company does not hold this data, we cannot delete it on your behalf.",
+      "backup": "Personal cloud and device backups: Backups you choose to make (Movit's Google Drive backup, Stampit's iCloud/Google Drive backup, Qnote's personal cloud storage or file export) and automatic device backups (the Android Google account backup for Squadron Rush and Mural Meow, and the iCloud or computer backup for Mural Meow) are stored in your own account or on your own computer and are not sent to Purpleship. Backups may remain after you delete the app, so please delete them yourself in Google Drive, iCloud or your device's backup settings. RoboEscape does not use Android automatic backup.",
+      "p2": "Ad provider (Google) information: Information that Google processes through ad requests in Movit, RoboEscape, Squadron Rush and Mural Meow is kept and managed by Google. On Android you can reset or delete the advertising ID in the device settings; for Movit on iOS you can turn off tracking in Settings > Privacy & Security > Tracking. Other information can be managed with the Google tools described in the Google Privacy Policy (https://policies.google.com/privacy). Deleting the app stops any further transfers.",
+      "stats": "Purpleship statistics: The random identifiers used for app usage statistics and website usage statistics are deleted from your device when you delete the app or clear its data (for the website, when you clear the browser's site data). However, an app's identifier may carry over to a new device if the device is restored from a backup. Daily records on the statistics server contain no names, email addresses or location coordinates; they are kept while the statistics purpose continues and destroyed without delay once the purpose is achieved, such as when the service ends.",
+      "p3": "Inquiry emails: To have us delete inquiry emails we hold, send a request to captain@purpleship.io with the subject “Data deletion request” (데이터 삭제 요청). We will handle it without delay in accordance with our Privacy Policy. However, records that must be kept by law, such as records of consumer complaints or dispute handling (3 years), are destroyed after that period.",
+      "payment": "Payment records: Payment and order records for in-app purchases are kept by Google Play or Apple, so please check them or request deletion with the respective store.",
       "privacyLink": "View the Privacy Policy"
     },
     "refund": {
@@ -598,90 +513,15 @@
     },
     "appPrivacy": {
       "title": "6. Privacy Information by App",
-      "intro": "You can find how each app handles personal information in that app's section of the Privacy Policy.",
-      "muralmeow": "Mural Meow",
-      "squadronrush": "Squadron Rush",
+      "intro": "You can find how each app and the website handle personal information in the corresponding section of the Privacy Policy.",
+      "website": "purpleship.io website (usage statistics)",
+      "stampit": "Stampit",
+      "movit": "Movit",
+      "qnote": "Qnote",
       "roboescape": "RoboEscape",
-      "movit": "Movit"
-    }
-  },
-  "worldcanvasTermsPage": {
-    "brand": "WorldCanvas",
-    "title": "WorldCanvas Purchase Terms",
-    "subtitle": "This section sets forth additional terms for purchasing and using paid products and virtual currency (Purple) in WorldCanvas.",
-    "effectiveDate": "Effective Date: December 15, 2025",
-    "backToTerms": "← Back to Terms",
-    "section1": {
-      "title": "1. Definitions",
-      "d1": "\"Paid Products\" means digital content, permissions, or virtual currency provided through payment.",
-      "d2": "\"Purple\" refers to virtual currency (points/credits) usable within WorldCanvas services, which cannot be exchanged for cash.",
-      "d3": "\"Consumption\" means using Purple to purchase functions/items or increase usage limits."
-    },
-    "section2": {
-      "title": "2. Purple Usage",
-      "p1": "Users can purchase Purple to use features within WorldCanvas. Specific uses are displayed in the service interface.",
-      "li1": "Example: Palette color (palette slot) expansion",
-      "li2": "Example: Increasing the \"pixel placement limit\" for bulk pixel placement",
-      "li3": "Example: Other paid items/features (may be added in the future)"
-    },
-    "section3": {
-      "title": "3. Payment and Delivery",
-      "p1": "Prices, contents, payment methods, and billing times are shown during the purchase process. Purple or permissions are provided immediately (or within a reasonable time) after payment.",
-      "li1": "Payments may be processed through third-party payment service providers.",
-      "li2": "Purchase history and payment details can be verified in the service or payment receipt.",
-      "li3": "For detailed pricing information, please refer to the pricing page."
-    },
-    "section4": {
-      "title": "4. Withdrawal (Refunds) and Exceptions",
-      "p1": "Digital content/virtual currency may be available for use immediately upon provision, and withdrawal may be restricted within the scope permitted by law. However, refunds or compensation may be provided in the following cases:",
-      "li1": "Cases where there is a company fault (non-delivery, incorrect delivery, etc.)",
-      "li2": "Cases with legitimate reasons (payment errors, duplicate payments, etc.)",
-      "li3": "Cases required by law",
-      "li4": "If Purple has already been consumed, processing may exclude the consumed portion (within the scope not restricted by law).",
-      "li5": "For detailed refund policies, please refer to the refund policy page."
-    },
-    "section5": {
-      "title": "5. Minor Payments",
-      "p1": "Minors making payments may require legal guardian consent, and cancellation (refund) requests may be possible according to law."
-    },
-    "section6": {
-      "title": "6. Usage Restrictions and Recovery",
-      "p1": "If fraudulent payments, hacking/abuse, or terms violations are confirmed, we may recover granted Purple/permissions or restrict account usage according to applicable laws and service policies."
-    }
-  },
-  "worldcanvasRefundPage": {
-    "brand": "WorldCanvas",
-    "title": "WorldCanvas Refund Policy",
-    "subtitle": "Refund information for Paddle payment system",
-    "effectiveDate": "Effective date: Jan 1, 2026",
-    "backToRefund": "← Back to Refund Policy",
-    "section1": {
-      "title": "1. Payment Processing",
-      "p1": "All payments for WorldCanvas are processed by Paddle.com as the Merchant of Record. Paddle is an authorized payment service provider that handles payments, tax processing, and refunds.",
-      "p2": "Paddle's payment terms apply to purchases, and receipts and payment inquiries are processed through Paddle."
-    },
-    "section2": {
-      "title": "2. 14-Day Refund Guarantee",
-      "highlight": "You can request a refund within 14 days from the date of purchase without giving any reason.",
-      "p1": "The refund period expires 14 days after the payment completion date. To meet the cancellation deadline, it is sufficient to send your refund request before the 14-day period expires.",
-      "p2": "This refund guarantee is for consumer rights protection and applies to initial purchases."
-    },
-    "section3": {
-      "title": "3. How to Request a Refund",
-      "intro": "To request a refund, please use one of the following methods:",
-      "li1": "Paddle Customer Support: Request a refund directly at paddle.net",
-      "li2": "Email: Contact captain@purpleship.io with your purchase details (receipt/payment info)",
-      "p1": "For immediate processing, please provide the email address used for purchase and payment information when requesting a refund."
-    },
-    "section4": {
-      "title": "4. Refund Restrictions After 14 Days",
-      "li1": "After the 14-day period, if virtual currency (Purple) has already been used, refunds may be processed excluding the used portion.",
-      "li2": "Refund processing time may vary by payment method. (Card payments: up to 120 days, PayPal: up to 179 days)",
-      "li3": "Refunds may be denied in cases of fraudulent payments, abuse, or terms violations."
-    },
-    "section5": {
-      "title": "5. Contact",
-      "p1": "For additional inquiries regarding refunds and payments, please contact us at:"
+      "squadronrush": "Squadron Rush",
+      "muralmeow": "Mural Meow",
+      "contact": "For questions or deletion requests about any of these apps or the website, email captain@purpleship.io with the app name in the subject line."
     }
   }
 }
