@@ -191,7 +191,8 @@
       "li1": "サービス利用分析：Google LLC（Google Analytics）",
       "li2": "ユーザー選択のバックアップ/同期：Apple iCloud Drive、Google Driveなど",
       "li3": "広告配信・効果測定・不正利用防止（RoboEscape、Movit、Squadron Rush）：Google LLC（Google AdMob）",
-      "li4": "広告配信・効果測定・不正利用防止（Mural Meow）：Google LLC（Google AdMob）"
+      "li4": "広告配信・効果測定・不正利用防止（Mural Meow）：Google LLC（Google AdMob）",
+      "li5": "ウェブサイト・アプリ利用統計サーバーの運用：Cloudflare, Inc.（Cloudflare Workers・D1）"
     },
     "section6": {
       "title": "6. ユーザーの権利と行使方法",

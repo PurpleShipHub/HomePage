@@ -191,7 +191,8 @@
       "li1": "服务使用分析：Google LLC（Google Analytics）",
       "li2": "用户选择的备份/同步：Apple iCloud Drive、Google Drive等",
       "li3": "广告投放、广告效果衡量与防止欺诈（RoboEscape、Movit、Squadron Rush）：Google LLC（Google AdMob）",
-      "li4": "广告投放、广告效果衡量与防止欺诈（Mural Meow）：Google LLC（Google AdMob）"
+      "li4": "广告投放、广告效果衡量与防止欺诈（Mural Meow）：Google LLC（Google AdMob）",
+      "li5": "网站及应用使用统计服务器的运营：Cloudflare, Inc.（Cloudflare Workers 和 D1）"
     },
     "section6": {
       "title": "6. 用户权利及行使方式",

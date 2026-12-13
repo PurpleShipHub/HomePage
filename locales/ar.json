@@ -191,7 +191,8 @@
       "li1": "تحليل استخدام الخدمة: Google LLC (Google Analytics)",
       "li2": "النسخ الاحتياطي/المزامنة التي يختارها المستخدم: Apple iCloud Drive وGoogle Drive وما إلى ذلك",
       "li3": "عرض الإعلانات وقياس أدائها ومنع الاحتيال (RoboEscape وMovit وSquadron Rush): Google LLC (Google AdMob)",
-      "li4": "عرض الإعلانات وقياس أدائها ومنع الاحتيال (Mural Meow): Google LLC (Google AdMob)"
+      "li4": "عرض الإعلانات وقياس أدائها ومنع الاحتيال (Mural Meow): Google LLC (Google AdMob)",
+      "li5": "تشغيل خادم إحصاءات استخدام الموقع الإلكتروني والتطبيقات: Cloudflare, Inc. (Cloudflare Workers وD1)"
     },
     "section6": {
       "title": "6. حقوق المستخدم وكيفية ممارستها",

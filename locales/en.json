@@ -191,7 +191,8 @@
       "li1": "Service usage analysis: Google LLC (Google Analytics)",
       "li2": "User-selected backup/sync: Apple iCloud Drive, Google Drive, etc.",
       "li3": "Ad serving, ad measurement and fraud prevention (RoboEscape, Movit, Squadron Rush): Google LLC (Google AdMob)",
-      "li4": "Ad serving, ad measurement and fraud prevention (Mural Meow): Google LLC (Google AdMob)"
+      "li4": "Ad serving, ad measurement and fraud prevention (Mural Meow): Google LLC (Google AdMob)",
+      "li5": "Operation of the website and app usage statistics server: Cloudflare, Inc. (Cloudflare Workers and D1)"
     },
     "section6": {
       "title": "6. User Rights and How to Exercise Them",

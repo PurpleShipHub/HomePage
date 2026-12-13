@@ -804,8 +804,9 @@ footer a:hover::after {
 }
 
 @media (max-width: 400px) {
-  /* 좁은 화면의 앱 페이지: 아이콘(대체 텍스트 포함)만 남겨 설치 버튼과 언어 버튼 공간 확보 */
-  a.nav-brand .brand-text { display: none; }
+  /* 좁은 화면의 앱 페이지: 아이콘(대체 텍스트 포함)만 남겨 설치 버튼과 언어 버튼 공간 확보
+     (앱 페이지에만 적용. 404 홈 링크는 텍스트가 유일한 이름이므로 숨기지 않음) */
+  body[data-i18n-app] a.nav-brand .brand-text { display: none; }
 }
 
 /* ============================================

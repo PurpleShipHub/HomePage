@@ -5,6 +5,8 @@
  * - "Auto"는 수동 설정을 지우고 navigator.languages로 다시 감지합니다.
  * - 로드 실패 시 en으로 대체하고, 그것도 실패하면 현재 화면(HTML 기본값 또는 직전 언어)을 그대로 둡니다.
  * - 여러 요청이 겹치면 마지막 요청만 화면에 반영합니다.
+ * - 언어 선택 모드(Auto/수동)는 메모리에 두고, 마지막 요청의 언어를 실제로 불러온 뒤에만 확정합니다.
+ *   저장소 쓰기는 최선 노력이며, 실패해도 현재 페이지의 선택 모드는 유지됩니다. (setLanguage 주석 참고)
  * - 번역 문자열은 textContent / setAttribute로만 적용합니다. (innerHTML 사용 안 함)
  *
  * 화면 반영 후 document에 'i18n:applied' 이벤트(detail: { language, requested, auto, fallback, source })를,
@@ -78,13 +80,28 @@
     return DEFAULT_LANGUAGE;
   }
 
+  /* ---------------------------------------------------------------
+   * 언어 선택 모드 (메모리 상태)
+   * - manualLanguage: 사용자가 직접 고른 언어, null이면 Auto.
+   * - 페이지 로드 시 저장소에서 한 번 읽고, 이후에는 이 메모리 값을 기준으로 판단합니다.
+   * - 저장소가 막혀 쓰기가 실패해도 현재 페이지에서는 수동 선택이 수동으로 표시됩니다.
+   * ------------------------------------------------------------- */
+  let manualLanguage = normalizeLanguage(safeStorage.local.get(STORAGE_KEY));
+
   /** 사용자가 직접 고른 언어 (없으면 null = Auto) */
   function getManualLanguage() {
-    return normalizeLanguage(safeStorage.local.get(STORAGE_KEY));
+    return manualLanguage;
   }
 
   function isAutoMode() {
-    return !getManualLanguage();
+    return !manualLanguage;
+  }
+
+  /** 선택 모드를 확정합니다. lang이 null이면 Auto. 메모리 상태는 저장 성공 여부와 관계없이 바뀝니다. */
+  function commitSelection(lang) {
+    manualLanguage = normalizeLanguage(lang);
+    if (manualLanguage) safeStorage.local.set(STORAGE_KEY, manualLanguage);
+    else safeStorage.local.remove(STORAGE_KEY);
   }
 
   /** 수동 설정이 있으면 그 언어, 없으면 브라우저 언어 */
@@ -254,30 +271,40 @@
   /* ---------------------------------------------------------------
    * 언어 변경
    * ------------------------------------------------------------- */
+  /*
+   * 선택 확정 정책: 선택 모드(메모리 + preferred-language)는 로드가 끝난 뒤에만 바꿉니다.
+   * - 더 늦게 시작한 요청이 있으면(seq !== requestSeq) 이 요청은 아무것도 바꾸지 않습니다.
+   * - 요청 언어와 en이 모두 실패하면 저장값·선택 모드·화면을 모두 그대로 둡니다.
+   * - 'auto' 요청: 언어를 불러오면(en 폴백 포함) Auto로 확정하고 저장값을 지웁니다.
+   *   Auto는 "브라우저 언어, 불러오지 못하면 en"이므로 폴백되어도 표시와 어긋나지 않습니다.
+   * - 사용자 수동 선택(source === 'user'): 실제로 화면에 반영된 언어를 수동 설정으로 확정합니다.
+   *   요청 언어가 실패해 en으로 대체되면 en을 저장하고 메뉴도 English로 표시합니다.
+   *   요청 언어가 적용된 것처럼 표시하지 않으며, 원하는 언어는 다시 고르면 됩니다.
+   * - 초기화(source === 'init')와 API(source === 'api')의 특정 언어 요청은 선택 모드를 바꾸지 않습니다.
+   *   초기화 때 저장된 언어가 실패해 en으로 대체되면 저장값은 그대로 두어 다음 방문 때 다시 시도하고,
+   *   메뉴는 실제로 반영된 언어(en)를 표시합니다.
+   */
   async function setLanguage(requested, source) {
-    let target;
-    if (requested === 'auto') {
-      safeStorage.local.remove(STORAGE_KEY);
-      target = detectBrowserLanguage();
-    } else {
-      target = normalizeLanguage(requested) || DEFAULT_LANGUAGE;
-      if (source === 'user') safeStorage.local.set(STORAGE_KEY, target);
-    }
+    const wantsAuto = requested === 'auto';
+    const target = wantsAuto ? detectBrowserLanguage() : (normalizeLanguage(requested) || DEFAULT_LANGUAGE);
 
     const seq = ++requestSeq;
     const result = await loadWithFallback(target);
 
-    // 더 늦게 시작한 요청이 있으면 이 결과는 버립니다.
+    // 더 늦게 시작한 요청이 있으면 이 결과는 버립니다. (선택 모드도 바꾸지 않음)
     if (seq !== requestSeq) {
       return { applied: false, stale: true, language: currentLanguage, requested: target };
     }
 
     if (!result) {
-      // en까지 실패: 화면·문서 언어·버튼을 모두 현재 상태 그대로 둡니다.
+      // en까지 실패: 저장값·선택 모드·화면·문서 언어·버튼을 모두 현재 상태 그대로 둡니다.
       const detail = { language: currentLanguage, requested: target, auto: isAutoMode(), source };
       dispatch('i18n:error', detail);
       return Object.assign({ applied: false }, detail);
     }
+
+    if (wantsAuto) commitSelection(null);
+    else if (source === 'user') commitSelection(result.language);
 
     currentTranslations = result.translations;
     currentLanguage = result.language;

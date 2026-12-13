@@ -191,7 +191,8 @@
       "li1": "Dienstnutzungsanalyse: Google LLC (Google Analytics)",
       "li2": "Vom Nutzer gewählte Sicherung/Synchronisierung: Apple iCloud Drive, Google Drive usw.",
       "li3": "Anzeigenauslieferung, Werbemessung und Betrugsprävention (RoboEscape, Movit, Squadron Rush): Google LLC (Google AdMob)",
-      "li4": "Anzeigenauslieferung, Werbemessung und Betrugsprävention (Mural Meow): Google LLC (Google AdMob)"
+      "li4": "Anzeigenauslieferung, Werbemessung und Betrugsprävention (Mural Meow): Google LLC (Google AdMob)",
+      "li5": "Betrieb des Servers für Nutzungsstatistiken der Website und der Apps: Cloudflare, Inc. (Cloudflare Workers und D1)"
     },
     "section6": {
       "title": "6. Nutzerrechte und deren Ausübung",

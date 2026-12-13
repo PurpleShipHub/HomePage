@@ -191,7 +191,8 @@
       "li1": "Phân tích sử dụng dịch vụ: Google LLC (Google Analytics)",
       "li2": "Sao lưu/đồng bộ do người dùng chọn: Apple iCloud Drive, Google Drive, v.v.",
       "li3": "Phân phối quảng cáo, đo lường quảng cáo và ngăn chặn gian lận (RoboEscape, Movit, Squadron Rush): Google LLC (Google AdMob)",
-      "li4": "Phân phối quảng cáo, đo lường quảng cáo và ngăn chặn gian lận (Mural Meow): Google LLC (Google AdMob)"
+      "li4": "Phân phối quảng cáo, đo lường quảng cáo và ngăn chặn gian lận (Mural Meow): Google LLC (Google AdMob)",
+      "li5": "Vận hành máy chủ thống kê sử dụng trang web và ứng dụng: Cloudflare, Inc. (Cloudflare Workers và D1)"
     },
     "section6": {
       "title": "6. Quyền Của Người Dùng và Cách Thực Hiện",

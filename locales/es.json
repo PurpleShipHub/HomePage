@@ -191,7 +191,8 @@
       "li1": "Análisis de uso del servicio: Google LLC (Google Analytics)",
       "li2": "Respaldo/sincronización seleccionado por el usuario: Apple iCloud Drive, Google Drive, etc.",
       "li3": "Publicación de anuncios, medición publicitaria y prevención del fraude (RoboEscape, Movit, Squadron Rush): Google LLC (Google AdMob)",
-      "li4": "Publicación de anuncios, medición publicitaria y prevención del fraude (Mural Meow): Google LLC (Google AdMob)"
+      "li4": "Publicación de anuncios, medición publicitaria y prevención del fraude (Mural Meow): Google LLC (Google AdMob)",
+      "li5": "Operación del servidor de estadísticas de uso del sitio web y las aplicaciones: Cloudflare, Inc. (Cloudflare Workers y D1)"
     },
     "section6": {
       "title": "6. Derechos del Usuario y Cómo Ejercerlos",

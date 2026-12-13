@@ -191,7 +191,8 @@
       "li1": "सेवा उपयोग विश्लेषण: Google LLC (Google Analytics)",
       "li2": "उपयोगकर्ता द्वारा चुना गया बैकअप/सिंक: Apple iCloud Drive, Google Drive आदि",
       "li3": "विज्ञापन दिखाना, विज्ञापन प्रदर्शन मापन और धोखाधड़ी की रोकथाम (RoboEscape, Movit, Squadron Rush): Google LLC (Google AdMob)",
-      "li4": "विज्ञापन दिखाना, विज्ञापन प्रदर्शन मापन और धोखाधड़ी की रोकथाम (Mural Meow): Google LLC (Google AdMob)"
+      "li4": "विज्ञापन दिखाना, विज्ञापन प्रदर्शन मापन और धोखाधड़ी की रोकथाम (Mural Meow): Google LLC (Google AdMob)",
+      "li5": "वेबसाइट और ऐप उपयोग आँकड़ों के सर्वर का संचालन: Cloudflare, Inc. (Cloudflare Workers और D1)"
     },
     "section6": {
       "title": "6. उपयोगकर्ता अधिकार और उनका प्रयोग कैसे करें",

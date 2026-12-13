@@ -191,7 +191,8 @@
       "li1": "서비스 이용 분석: Google LLC (Google Analytics)",
       "li2": "사용자 선택 백업/동기화: Apple iCloud Drive, Google Drive 등",
       "li3": "광고 게재·성과 측정·부정 이용 방지(RoboEscape, Movit, Squadron Rush): Google LLC (Google AdMob)",
-      "li4": "광고 게재·성과 측정·부정 이용 방지(Mural Meow): Google LLC (Google AdMob)"
+      "li4": "광고 게재·성과 측정·부정 이용 방지(Mural Meow): Google LLC (Google AdMob)",
+      "li5": "웹사이트·앱 이용 통계 서버 운영: Cloudflare, Inc. (Cloudflare Workers·D1)"
     },
     "section6": {
       "title": "6. 이용자의 권리 및 행사 방법",

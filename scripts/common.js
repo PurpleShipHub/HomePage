@@ -154,6 +154,7 @@
     });
 
     // 버튼 라벨과 선택 상태는 "실제로 반영된 언어" 기준으로 맞춥니다.
+    // Auto/수동 여부는 i18n의 메모리 선택 모드(isAutoMode)를 따르므로 저장소가 막혀도 수동 선택이 유지됩니다.
     function sync() {
       const api = i18nApi();
       const names = (api && api.LANGUAGE_NAMES) || LANGUAGE_NAMES;
