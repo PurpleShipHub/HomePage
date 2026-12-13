@@ -344,6 +344,7 @@
       anchor.href = href;
       anchor.textContent = visible;
       anchor.className = 'auto-link';
+      anchor.dir = 'ltr'; // URL·이메일은 항상 왼쪽→오른쪽: RTL(ar) 문장 안에서 양방향 격리
       if (external) {
         anchor.target = '_blank';
         anchor.rel = 'noopener noreferrer';
