@@ -142,7 +142,7 @@
   "privacyPage": {
     "title": "Chính Sách Bảo Mật Purpleship",
     "subtitle": "Chính sách về việc thu thập, sử dụng và quản lý thông tin cá nhân cho các dịch vụ Purpleship.",
-    "effectiveDate": "Ngày có hiệu lực: ngày 13 tháng 12 năm 2026 (cũng là ngày đăng và ngày cập nhật gần nhất)",
+    "effectiveDate": "Ngày có hiệu lực: ngày 13 tháng 12 năm 2026 (cập nhật gần nhất: ngày 20 tháng 12 năm 2026)",
     "backToHome": "← Quay lại Trang chủ",
     "section1": {
       "title": "1. Phạm Vi và Nguyên Tắc Cơ Bản",
@@ -290,12 +290,16 @@
         "ads": "Có (xen kẽ, có thưởng; chỉ quảng cáo không cá nhân hóa)",
         "notes": "Dành cho đối tượng người dùng phổ thông (không hướng đến trẻ em). Mọi yêu cầu quảng cáo đều được gửi dưới dạng không cá nhân hóa (npa=1). Trên thiết bị: tiến trình màn chơi, cài đặt âm thanh và ngôn ngữ, trạng thái mua xóa quảng cáo. Có thể được đưa vào bản sao lưu tài khoản Google trên Android hoặc bản sao lưu iCloud hay trên máy tính trên iOS. Trên iOS, ứng dụng không hiển thị lời nhắc ATT, nên IDFA không được cung cấp."
       },
+      "wordwithceo": {
+        "name": "WordWithCEO (Vài lời với CEO, trò chơi)",
+        "notes": "Ứng dụng trả phí (mua một lần). Việc mua và thanh toán ứng dụng do Apple/Google xử lý; khi có yêu cầu hoàn tiền, thông tin đơn hàng trên cửa hàng có thể được kiểm tra (áp dụng tương ứng 2.4 và mục 3). Không có quảng cáo, mua trong ứng dụng hay SDK phân tích của bên thứ ba. Dành cho đối tượng người dùng phổ thông (không hướng đến trẻ em). Trên thiết bị: tiến trình trò chơi, các tầng đã vượt qua và thành tích, cài đặt âm thanh, rung và ngôn ngữ. Có thể được đưa vào bản sao lưu tài khoản Google trên Android hoặc bản sao lưu iCloud hay trên máy tính trên iOS. Trên iOS, ứng dụng không hiển thị lời nhắc ATT, nên IDFA không được cung cấp."
+      },
       "web": {
         "name": "Trang web purpleship.io",
         "stats": "Thống kê web (2.5)",
         "notes": "Google Analytics 4 (cookie) và thống kê web Pulse (localStorage): xem 2.5."
       },
-      "others": "Với Stampit, Qnote, RoboEscape, Squadron Rush và Mural Meow, ngoài những gì được nêu trong bảng, chỉ áp dụng các quy định chung ở các mục 2 đến 7.",
+      "others": "Với Stampit, Qnote, RoboEscape, Squadron Rush, Mural Meow và WordWithCEO, ngoài những gì được nêu trong bảng, chỉ áp dụng các quy định chung ở các mục 2 đến 7.",
       "movitDetail": {
         "title": "Ngoại lệ của Movit",
         "location": "Dữ liệu vị trí: khi bạn bật tính năng ghi lộ trình, Movit truy cập dữ liệu vị trí chính xác, kể cả khi ứng dụng đã đóng hoặc không được sử dụng, và thu thập, sử dụng dữ liệu này trên thiết bị của bạn để tạo lộ trình di chuyển và lịch sử khám phá. Dữ liệu vị trí chỉ được lưu trên thiết bị của bạn và không được gửi đến hoặc thu thập trên máy chủ của Công ty. Quyền vị trí (bao gồm vị trí nền) và thông báo chỉ được dùng để ghi lộ trình và gửi thông báo; việc thu thập dừng khi bạn dừng ghi từ menu ứng dụng hoặc rút lại các quyền trong cài đặt thiết bị.",
@@ -333,7 +337,8 @@
       "li8": "Đăng ngày 11 tháng 12 năm 2026: thông báo bổ sung về thống kê sử dụng ứng dụng Mural Meow, Squadron Rush và RoboEscape",
       "li9": "Đăng ngày 11 tháng 12 năm 2026: thông báo bổ sung về thống kê sử dụng ứng dụng Stampit",
       "li10": "Đăng ngày 13 tháng 12 năm 2026: bổ sung thông báo về thống kê sử dụng trang web (purpleship.io); cập nhật đoạn về phạm vi áp dụng",
-      "li11": "Có hiệu lực từ ngày 13 tháng 12 năm 2026: sửa đổi tổng hợp. Các thông báo theo từng dịch vụ được sắp xếp lại thành các quy định chung ở mục 2 và bảng ở mục 8, đồng thời phần công bố về việc xử lý đã và đang diễn ra được bổ sung và chỉnh sửa (không bổ sung mục thu thập, mục đích hay việc chuyển dữ liệu ra nước ngoài mới): nêu báo cáo sự cố (Firebase Crashlytics) cho Stampit và Movit; Cloudflare, Google Analytics, Firebase Crashlytics và MapTiler, kèm thông tin liên hệ, được nêu là bên nhận dữ liệu chuyển ra nước ngoài ở mục 4; MapTiler được bổ sung vào các bên xử lý ở mục 5; chỉnh sửa phần mô tả quảng cáo và sao lưu của Movit; chỉnh sửa các mục thống kê sử dụng; bổ sung thông tin xử lý mua trong ứng dụng"
+      "li11": "Có hiệu lực từ ngày 13 tháng 12 năm 2026: sửa đổi tổng hợp. Các thông báo theo từng dịch vụ được sắp xếp lại thành các quy định chung ở mục 2 và bảng ở mục 8, đồng thời phần công bố về việc xử lý đã và đang diễn ra được bổ sung và chỉnh sửa (không bổ sung mục thu thập, mục đích hay việc chuyển dữ liệu ra nước ngoài mới): nêu báo cáo sự cố (Firebase Crashlytics) cho Stampit và Movit; Cloudflare, Google Analytics, Firebase Crashlytics và MapTiler, kèm thông tin liên hệ, được nêu là bên nhận dữ liệu chuyển ra nước ngoài ở mục 4; MapTiler được bổ sung vào các bên xử lý ở mục 5; chỉnh sửa phần mô tả quảng cáo và sao lưu của Movit; chỉnh sửa các mục thống kê sử dụng; bổ sung thông tin xử lý mua trong ứng dụng",
+      "li12": "Đăng ngày 20 tháng 12 năm 2026: thêm mục WordWithCEO và thông báo về thống kê sử dụng ứng dụng (Purpleship Pulse, 2.2)"
     }
   },
   "termsPage": {

@@ -142,7 +142,7 @@
   "privacyPage": {
     "title": "Purpleship 개인정보처리방침",
     "subtitle": "Purpleship 서비스의 개인정보 수집, 이용, 관리에 대한 정책입니다.",
-    "effectiveDate": "시행일: 2026년 12월 13일 (게시일·최종 수정일 동일)",
+    "effectiveDate": "시행일: 2026년 12월 13일 (최종 수정일: 2026년 12월 20일)",
     "backToHome": "← 홈으로 돌아가기",
     "section1": {
       "title": "1. 적용 범위 및 기본 원칙",
@@ -290,12 +290,16 @@
         "ads": "적용 (전면, 보상형 · 비맞춤형만)",
         "notes": "일반 이용자 대상(아동 대상 아님). 모든 광고 요청을 비맞춤형(npa=1)으로 보냄. 기기 저장: 스테이지 진행, 소리·언어 설정, 광고 제거 구매 여부. Android Google 계정 백업, iOS iCloud·컴퓨터 백업에 포함될 수 있음. iOS에서는 ATT 요청을 표시하지 않아 IDFA가 제공되지 않음."
       },
+      "wordwithceo": {
+        "name": "WordWithCEO (대표 면담 신청합니다, 게임)",
+        "notes": "유료 앱(1회 구매). 앱 구매·결제는 Apple·Google이 처리하며, 환불 요청 시 스토어 주문 정보를 확인할 수 있음(2.4·3조 준용). 광고·인앱 결제·제3자 분석 SDK 없음. 일반 이용자 대상(아동 대상 아님). 기기 저장: 게임 진행, 클리어한 층·업적, 소리·진동·언어 설정. Android Google 계정 백업, iOS iCloud·컴퓨터 백업에 포함될 수 있음. iOS에서는 ATT 요청을 표시하지 않아 IDFA가 제공되지 않음."
+      },
       "web": {
         "name": "purpleship.io 웹사이트",
         "stats": "웹 통계 적용 (2.5)",
         "notes": "Google Analytics 4(쿠키)와 Pulse 웹 통계(localStorage): 2.5 참고."
       },
-      "others": "Stampit, Qnote, RoboEscape, Squadron Rush, Mural Meow에는 표에 적은 내용 외에 2조~7조의 공통 조항만 적용됩니다.",
+      "others": "Stampit, Qnote, RoboEscape, Squadron Rush, Mural Meow, WordWithCEO에는 표에 적은 내용 외에 2조~7조의 공통 조항만 적용됩니다.",
       "movitDetail": {
         "title": "Movit 예외",
         "location": "위치 정보: Movit은 사용자가 이동 기록 기능을 켠 경우 앱이 닫혀 있거나 사용 중이 아닐 때도 정확한 위치 정보에 접근하고, 이를 기기 내에서 수집·사용하여 이동 경로와 탐험 기록을 생성합니다. 위치 정보는 사용자의 기기 내에만 저장되며, 회사 서버로 전송하거나 수집하지 않습니다. 위치(백그라운드 포함)·알림 권한은 이동 기록과 알림 제공에만 사용하며, 앱 메뉴에서 기록을 중단하거나 기기 설정에서 권한을 해제하면 수집이 중단됩니다.",
@@ -333,7 +337,8 @@
       "li8": "2026년 12월 11일 게시: Mural Meow, Squadron Rush, RoboEscape 앱 사용 통계 추가 고지",
       "li9": "2026년 12월 11일 게시: Stampit 앱 사용 통계 추가 고지",
       "li10": "2026년 12월 13일 게시: 웹사이트 이용 통계(purpleship.io) 고지 추가, 적용 범위 문단 갱신",
-      "li11": "2026년 12월 13일 시행: 공통 조항 중심 통합 개편. 서비스별 반복 고지를 2조 공통 조항과 8조 적용 현황 표로 정리하고, 이미 이루어지고 있던 처리에 대한 고지를 보완·정정함(새로운 수집 항목·이용 목적이나 국외 이전을 추가한 것이 아님): Stampit·Movit의 오류 보고(Firebase Crashlytics) 명시, 4조 국외 이전에 Cloudflare·Google Analytics·Firebase Crashlytics·MapTiler와 각 연락처 명시, 5조 위탁에 MapTiler 추가, Movit 광고·백업 설명 정정, 사용 통계 전송 항목 정정, 인앱 결제 처리 정보 보완"
+      "li11": "2026년 12월 13일 시행: 공통 조항 중심 통합 개편. 서비스별 반복 고지를 2조 공통 조항과 8조 적용 현황 표로 정리하고, 이미 이루어지고 있던 처리에 대한 고지를 보완·정정함(새로운 수집 항목·이용 목적이나 국외 이전을 추가한 것이 아님): Stampit·Movit의 오류 보고(Firebase Crashlytics) 명시, 4조 국외 이전에 Cloudflare·Google Analytics·Firebase Crashlytics·MapTiler와 각 연락처 명시, 5조 위탁에 MapTiler 추가, Movit 광고·백업 설명 정정, 사용 통계 전송 항목 정정, 인앱 결제 처리 정보 보완",
+      "li12": "2026년 12월 20일 게시: WordWithCEO 칸 추가 및 앱 사용 통계(Purpleship Pulse, 2.2) 적용 고지"
     }
   },
   "termsPage": {

@@ -142,7 +142,7 @@
   "privacyPage": {
     "title": "Purpleship 隐私政策",
     "subtitle": "关于Purpleship服务个人信息收集、使用和管理的政策。",
-    "effectiveDate": "生效日期：2026年12月13日（亦为发布及最后更新日期）",
+    "effectiveDate": "生效日期：2026年12月13日（最后更新日期：2026年12月20日）",
     "backToHome": "← 返回首页",
     "section1": {
       "title": "1. 适用范围和基本原则",
@@ -290,12 +290,16 @@
         "ads": "是（插页式、激励式；仅限非个性化）",
         "notes": "面向一般用户（不以儿童为对象）。所有广告请求均以非个性化方式发送（npa=1）。设备上：关卡进度、声音和语言设置、移除广告的购买状态。可能包含在您的Android Google账号备份或iOS的iCloud或电脑备份中。在iOS上，应用不显示ATT提示，因此不会提供IDFA。"
       },
+      "wordwithceo": {
+        "name": "WordWithCEO（申请与CEO面谈，游戏）",
+        "notes": "付费应用（一次性购买）。应用的购买和付款由Apple或Google处理；申请退款时，可能会核对商店的订单信息（参照适用2.4和第3条）。无广告、无应用内购买、无第三方分析SDK。面向一般用户（不以儿童为对象）。设备上：游戏进度、已通关楼层和成就、声音、振动和语言设置。可能包含在您的Android Google账号备份或iOS的iCloud或电脑备份中。在iOS上，应用不显示ATT提示，因此不会提供IDFA。"
+      },
       "web": {
         "name": "purpleship.io 网站",
         "stats": "网站统计（2.5）",
         "notes": "Google Analytics 4（Cookie）和Pulse网站统计（localStorage）：见2.5。"
       },
-      "others": "对于Stampit、Qnote、RoboEscape、Squadron Rush和Mural Meow，除表格中说明的内容外，仅适用第2条至第7条的通用条款。",
+      "others": "对于Stampit、Qnote、RoboEscape、Squadron Rush、Mural Meow和WordWithCEO，除表格中说明的内容外，仅适用第2条至第7条的通用条款。",
       "movitDetail": {
         "title": "Movit例外事项",
         "location": "位置信息：当您启用移动记录功能时，即使应用已关闭或未在使用，Movit也会访问精确位置信息，并在您的设备上收集和使用，用于生成移动路线和探索记录。位置信息仅存储在您的设备上，不会发送到公司服务器，也不会在公司服务器上收集。位置（包括后台）和通知权限仅用于记录移动路线和发送通知；当您在应用菜单中停止记录，或在设备设置中撤回权限后，收集即停止。",
@@ -333,7 +337,8 @@
       "li8": "2026年12月11日发布：Mural Meow、Squadron Rush、RoboEscape应用使用统计补充说明",
       "li9": "2026年12月11日发布：Stampit应用使用统计补充说明",
       "li10": "2026年12月13日发布：新增网站使用统计（purpleship.io）说明，并更新适用范围段落",
-      "li11": "2026年12月13日生效：整合修订。将各服务单独的说明整理为第2条的通用条款和第8条的表格，并补充、更正了对已在进行的处理的披露（未新增任何收集项目、目的或跨境传输）：标明Stampit和Movit的崩溃报告（Firebase Crashlytics）；在第4条中将Cloudflare、Google Analytics、Firebase Crashlytics和MapTiler连同其联系方式列为跨境传输；在第5条的受托方中新增MapTiler；更正Movit的广告和备份说明；更正使用统计项目；补充应用内购买处理信息"
+      "li11": "2026年12月13日生效：整合修订。将各服务单独的说明整理为第2条的通用条款和第8条的表格，并补充、更正了对已在进行的处理的披露（未新增任何收集项目、目的或跨境传输）：标明Stampit和Movit的崩溃报告（Firebase Crashlytics）；在第4条中将Cloudflare、Google Analytics、Firebase Crashlytics和MapTiler连同其联系方式列为跨境传输；在第5条的受托方中新增MapTiler；更正Movit的广告和备份说明；更正使用统计项目；补充应用内购买处理信息",
+      "li12": "2026年12月20日发布：新增WordWithCEO栏，并说明其应用使用统计（Purpleship Pulse，2.2）"
     }
   },
   "termsPage": {
