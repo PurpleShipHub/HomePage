@@ -142,7 +142,7 @@
   "privacyPage": {
     "title": "Purpleship Privacy Policy",
     "subtitle": "Privacy policy regarding the collection, use, and management of personal information for Purpleship services.",
-    "effectiveDate": "Effective date: December 13, 2026 (also the date posted and last updated)",
+    "effectiveDate": "Effective date: December 13, 2026 (last updated: December 20, 2026)",
     "backToHome": "← Back to Home",
     "section1": {
       "title": "1. Scope and Basic Principles",
@@ -290,12 +290,16 @@
         "ads": "Yes (interstitial, rewarded; non-personalized only)",
         "notes": "For a general audience (not directed at children). Every ad request is sent as non-personalized (npa=1). On the device: stage progress, sound and language settings, ad-removal purchase status. May be included in your Android Google account backup or your iOS iCloud or computer backup. On iOS the app does not show the ATT prompt, so the IDFA is not provided."
       },
+      "wordwithceo": {
+        "name": "WordWithCEO (A Word with the CEO, game)",
+        "notes": "Paid app (one-time purchase). App purchase and payment are processed by Apple/Google; store order info may be checked for refund requests (Sections 2.4 and 3 apply). No ads, in-app purchases or third-party analytics SDKs. For a general audience (not directed at children). On the device: game progress, cleared floors and achievements, sound, haptics and language settings. May be included in your Android Google account backup or your iOS iCloud or computer backup. On iOS the app does not show the ATT prompt, so the IDFA is not provided."
+      },
       "web": {
         "name": "purpleship.io website",
         "stats": "Web statistics (2.5)",
         "notes": "Google Analytics 4 (cookies) and Pulse web statistics (localStorage): see 2.5."
       },
-      "others": "For Stampit, Qnote, RoboEscape, Squadron Rush and Mural Meow, only the common provisions in sections 2 to 7 apply beyond what is stated in the table.",
+      "others": "For Stampit, Qnote, RoboEscape, Squadron Rush, Mural Meow and WordWithCEO, only the common provisions in sections 2 to 7 apply beyond what is stated in the table.",
       "movitDetail": {
         "title": "Movit exceptions",
         "location": "Location data: When you enable route recording, Movit accesses precise location data, including while the app is closed or not in use, and collects and uses it on your device to create movement routes and exploration records. Location data is stored only on your device and is not sent to or collected on the Company's servers. Location (including background) and notification permissions are used only for route recording and notifications; collection stops when you stop recording from the app menu or withdraw the permissions in your device settings.",
@@ -333,7 +337,8 @@
       "li8": "Posted December 11, 2026: additional notice on Mural Meow, Squadron Rush and RoboEscape app usage statistics",
       "li9": "Posted December 11, 2026: additional notice on Stampit app usage statistics",
       "li10": "Posted December 13, 2026: website usage statistics (purpleship.io) notice added; scope paragraph updated",
-      "li11": "Effective December 13, 2026: consolidated revision. Service-by-service notices were reorganized into the common provisions in section 2 and the table in section 8, and the disclosure of processing that was already taking place was supplemented and corrected (no new items collected, purposes or overseas transfers were added): crash reporting (Firebase Crashlytics) stated for Stampit and Movit; Cloudflare, Google Analytics, Firebase Crashlytics and MapTiler, with their contact details, listed as overseas transfers in section 4; MapTiler added to the processors in section 5; Movit's advertising and backup descriptions corrected; usage-statistics items corrected; in-app purchase processing information supplemented"
+      "li11": "Effective December 13, 2026: consolidated revision. Service-by-service notices were reorganized into the common provisions in section 2 and the table in section 8, and the disclosure of processing that was already taking place was supplemented and corrected (no new items collected, purposes or overseas transfers were added): crash reporting (Firebase Crashlytics) stated for Stampit and Movit; Cloudflare, Google Analytics, Firebase Crashlytics and MapTiler, with their contact details, listed as overseas transfers in section 4; MapTiler added to the processors in section 5; Movit's advertising and backup descriptions corrected; usage-statistics items corrected; in-app purchase processing information supplemented",
+      "li12": "Posted December 20, 2026: WordWithCEO section added, with notice of its app usage statistics (Purpleship Pulse, 2.2)"
     }
   },
   "termsPage": {

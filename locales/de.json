@@ -142,7 +142,7 @@
   "privacyPage": {
     "title": "Purpleship Datenschutzrichtlinie",
     "subtitle": "Richtlinie zur Erhebung, Verwendung und Verwaltung personenbezogener Daten für Purpleship-Dienste.",
-    "effectiveDate": "Gültig ab: 13. Dezember 2026 (zugleich Datum der Veröffentlichung und der letzten Aktualisierung)",
+    "effectiveDate": "Gültig ab: 13. Dezember 2026 (letzte Aktualisierung: 20. Dezember 2026)",
     "backToHome": "← Zurück zur Startseite",
     "section1": {
       "title": "1. Geltungsbereich und Grundprinzipien",
@@ -290,12 +290,16 @@
         "ads": "Ja (Interstitial, Rewarded; nur nicht personalisiert)",
         "notes": "Für ein allgemeines Publikum (nicht an Kinder gerichtet). Jede Anzeigenanfrage wird als nicht personalisiert gesendet (npa=1). Auf dem Gerät: Stufenfortschritt, Ton- und Spracheinstellungen, Kaufstatus der Werbeentfernung. Kann in die Android-Sicherung Ihres Google-Kontos oder in Ihre iCloud- bzw. Computer-Sicherung unter iOS aufgenommen werden. Unter iOS zeigt die App die ATT-Abfrage nicht an, sodass die IDFA nicht weitergegeben wird."
       },
+      "wordwithceo": {
+        "name": "WordWithCEO (Ein Wort mit dem CEO, Spiel)",
+        "notes": "Kostenpflichtige App (Einmalkauf). Kauf und Bezahlung der App wickeln Apple/Google ab; bei Erstattungsanfragen können die Bestelldaten des Stores geprüft werden (Abschnitte 2.4 und 3 gelten entsprechend). Keine Werbung, keine In-App-Käufe und keine Analyse-SDKs von Drittanbietern. Für ein allgemeines Publikum (nicht an Kinder gerichtet). Auf dem Gerät: Spielfortschritt, abgeschlossene Etagen und Erfolge, Ton-, Vibrations- und Spracheinstellungen. Kann in die Android-Sicherung Ihres Google-Kontos oder in Ihre iCloud- bzw. Computer-Sicherung unter iOS aufgenommen werden. Unter iOS zeigt die App die ATT-Abfrage nicht an, sodass die IDFA nicht weitergegeben wird."
+      },
       "web": {
         "name": "Website purpleship.io",
         "stats": "Webstatistik (2.5)",
         "notes": "Google Analytics 4 (Cookies) und Pulse-Webstatistik (localStorage): siehe 2.5."
       },
-      "others": "Für Stampit, Qnote, RoboEscape, Squadron Rush und Mural Meow gelten über die Angaben in der Tabelle hinaus nur die gemeinsamen Bestimmungen der Abschnitte 2 bis 7.",
+      "others": "Für Stampit, Qnote, RoboEscape, Squadron Rush, Mural Meow und WordWithCEO gelten über die Angaben in der Tabelle hinaus nur die gemeinsamen Bestimmungen der Abschnitte 2 bis 7.",
       "movitDetail": {
         "title": "Besonderheiten bei Movit",
         "location": "Standortdaten: Wenn Sie die Routenaufzeichnung aktivieren, greift Movit auf präzise Standortdaten zu – auch wenn die App geschlossen ist oder nicht verwendet wird – und erhebt und nutzt sie auf Ihrem Gerät, um Bewegungsrouten und Erkundungsverläufe zu erstellen. Standortdaten werden ausschließlich auf Ihrem Gerät gespeichert und nicht an Server des Unternehmens gesendet oder dort erhoben. Die Berechtigungen für Standort (einschließlich Hintergrundstandort) und Benachrichtigungen werden nur für die Routenaufzeichnung und für Hinweise verwendet; die Erhebung endet, wenn Sie die Aufzeichnung im App-Menü beenden oder die Berechtigungen in den Geräteeinstellungen widerrufen.",
@@ -333,7 +337,8 @@
       "li8": "Veröffentlicht am 11. Dezember 2026: Zusatzhinweis zu Nutzungsstatistiken der Apps Mural Meow, Squadron Rush und RoboEscape",
       "li9": "Veröffentlicht am 11. Dezember 2026: Zusatzhinweis zu Nutzungsstatistiken der App Stampit",
       "li10": "Veröffentlicht am 13. Dezember 2026: Hinweis zur Website-Nutzungsstatistik (purpleship.io) hinzugefügt; Absatz zum Geltungsbereich aktualisiert",
-      "li11": "Gültig ab 13. Dezember 2026: zusammengeführte Überarbeitung. Dienstbezogene Hinweise wurden in die gemeinsamen Bestimmungen in Abschnitt 2 und die Tabelle in Abschnitt 8 überführt, und die Angaben zu bereits erfolgenden Verarbeitungen wurden ergänzt und berichtigt (es wurden keine neuen Verarbeitungsposten, Zwecke oder Übermittlungen ins Ausland hinzugefügt): Absturzberichte (Firebase Crashlytics) für Stampit und Movit angegeben; Cloudflare, Google Analytics, Firebase Crashlytics und MapTiler mit ihren Kontaktdaten als Übermittlungen ins Ausland in Abschnitt 4 aufgeführt; MapTiler zu den Auftragsverarbeitern in Abschnitt 5 hinzugefügt; Angaben zu Werbung und Sicherung bei Movit berichtigt; Angaben zur Nutzungsstatistik berichtigt; Angaben zur Verarbeitung von In-App-Käufen ergänzt"
+      "li11": "Gültig ab 13. Dezember 2026: zusammengeführte Überarbeitung. Dienstbezogene Hinweise wurden in die gemeinsamen Bestimmungen in Abschnitt 2 und die Tabelle in Abschnitt 8 überführt, und die Angaben zu bereits erfolgenden Verarbeitungen wurden ergänzt und berichtigt (es wurden keine neuen Verarbeitungsposten, Zwecke oder Übermittlungen ins Ausland hinzugefügt): Absturzberichte (Firebase Crashlytics) für Stampit und Movit angegeben; Cloudflare, Google Analytics, Firebase Crashlytics und MapTiler mit ihren Kontaktdaten als Übermittlungen ins Ausland in Abschnitt 4 aufgeführt; MapTiler zu den Auftragsverarbeitern in Abschnitt 5 hinzugefügt; Angaben zu Werbung und Sicherung bei Movit berichtigt; Angaben zur Nutzungsstatistik berichtigt; Angaben zur Verarbeitung von In-App-Käufen ergänzt",
+      "li12": "Veröffentlicht am 20. Dezember 2026: Abschnitt WordWithCEO hinzugefügt, mit Hinweis auf die App-Nutzungsstatistik (Purpleship Pulse, 2.2)"
     }
   },
   "termsPage": {

@@ -147,7 +147,7 @@
     <div class="page-header">
       <h1 data-i18n="privacyPage.title">Purpleship 개인정보처리방침</h1>
       <p class="subtitle" data-i18n="privacyPage.subtitle">Purpleship 서비스의 개인정보 수집, 이용, 관리에 대한 정책입니다.</p>
-      <p class="meta" data-i18n="privacyPage.effectiveDate">시행일: 2026년 12월 13일 (게시일·최종 수정일 동일)</p>
+      <p class="meta" data-i18n="privacyPage.effectiveDate">시행일: 2026년 12월 13일 (최종 수정일: 2026년 12월 20일)</p>
     </div>
 
     <div class="legal-card">
@@ -178,6 +178,7 @@
           <span class="anchor-alias" id="roboescapeUsageStats"></span>
           <span class="anchor-alias" id="squadronrushUsageStats"></span>
           <span class="anchor-alias" id="muralmeowUsageStats"></span>
+          <span class="anchor-alias" id="wordwithceoUsageStats"></span>
           <h3 data-i18n="privacyPage.common.stats.title">2.2 앱 사용 통계 (Purpleship Pulse)</h3>
           <p data-i18n="privacyPage.common.stats.p1">사용 통계를 보내는 앱(8조 표)은 버전별 이용 현황을 파악하기 위해, 앱을 실행한 날 UTC 날짜 기준 하루 한 번 다음 정보를 Purpleship 통계 서버(Cloudflare Workers·D1에서 운영)로 전송합니다: 앱을 나타내는 고정 구분값, 앱을 처음 실행할 때 무작위로 만든 설치 식별자(기기·계정 정보에서 만들지 않은 값이며, 이름·연락처·광고 ID와 연결하지 않음), 앱 버전, 운영체제 종류, 플랫폼(Android/iOS), 데이터 형식 버전. 정식 출시 빌드가 아닌 테스트 빌드는 빌드 환경 구분값도 함께 보냅니다. 앱에 저장된 데이터(회원권·스탬프 기록, 이동 기록·GPS 위치 좌표, 노트, 게임 진행·플레이 기록 등), 광고 식별자, 계정 정보는 보내지 않습니다.</p>
           <p data-i18n="privacyPage.common.stats.p2">통계 서버는 접속 IP 주소를 저장하지 않습니다. 대신 접속 IP 주소로 판별한 국가 코드와, 앱이 보내는 고정 식별 문자열로 분류한 기기 유형을 설치 식별자별 일별 기록으로 저장합니다.</p>
@@ -353,6 +354,14 @@
               <td role="cell" class="notes" id="muralmeowDetails"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.notes">저장 데이터·서비스별 예외</span><span data-i18n="privacyPage.services.muralmeow.notes">일반 이용자 대상(아동 대상 아님). 모든 광고 요청을 비맞춤형(npa=1)으로 보냄. 기기 저장: 스테이지 진행, 소리·언어 설정, 광고 제거 구매 여부. Android Google 계정 백업, iOS iCloud·컴퓨터 백업에 포함될 수 있음. iOS에서는 ATT 요청을 표시하지 않아 IDFA가 제공되지 않음.</span></td>
             </tr>
             <tr role="row">
+              <th scope="row" role="rowheader" id="wordwithceo" data-i18n="privacyPage.services.wordwithceo.name">WordWithCEO (대표 면담 신청합니다, 게임)</th>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.platform">플랫폼</span><span data-i18n="privacyPage.services.value.androidIos">Android·iOS</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.ads">광고 (AdMob·UMP, 2.3)</span><span data-i18n="privacyPage.services.value.none">없음</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.iap">인앱 결제 (2.4)</span><span data-i18n="privacyPage.services.value.none">없음</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.stats">사용 통계 (Pulse, 2.2)</span><span data-i18n="privacyPage.services.value.applied">적용</span></td>
+              <td role="cell" class="notes" id="wordwithceoDetails"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.notes">저장 데이터·서비스별 예외</span><span data-i18n="privacyPage.services.wordwithceo.notes">유료 앱(1회 구매). 앱 구매·결제는 Apple·Google이 처리하며, 환불 요청 시 스토어 주문 정보를 확인할 수 있음(2.4·3조 준용). 광고·인앱 결제·제3자 분석 SDK 없음. 일반 이용자 대상(아동 대상 아님). 기기 저장: 게임 진행, 클리어한 층·업적, 소리·진동·언어 설정. Android Google 계정 백업, iOS iCloud·컴퓨터 백업에 포함될 수 있음. iOS에서는 ATT 요청을 표시하지 않아 IDFA가 제공되지 않음.</span></td>
+            </tr>
+            <tr role="row">
               <th scope="row" role="rowheader" data-i18n="privacyPage.services.web.name">purpleship.io 웹사이트</th>
               <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.platform">플랫폼</span><span data-i18n="privacyPage.services.value.web">웹</span></td>
               <td role="cell"><span class="cell-label" aria-hidden="true" data-i18n="privacyPage.services.col.ads">광고 (AdMob·UMP, 2.3)</span><span data-i18n="privacyPage.services.value.none">없음</span></td>
@@ -362,7 +371,7 @@
             </tr>
           </tbody>
         </table>
-        <p data-i18n="privacyPage.services.others">Stampit, Qnote, RoboEscape, Squadron Rush, Mural Meow에는 표에 적은 내용 외에 2조~7조의 공통 조항만 적용됩니다.</p>
+        <p data-i18n="privacyPage.services.others">Stampit, Qnote, RoboEscape, Squadron Rush, Mural Meow, WordWithCEO에는 표에 적은 내용 외에 2조~7조의 공통 조항만 적용됩니다.</p>
 
         <div class="exception-block" id="movit">
           <h3 data-i18n="privacyPage.services.movitDetail.title">Movit 예외</h3>
@@ -413,6 +422,7 @@
           <li data-i18n="privacyPage.history.li9">2026년 12월 11일 게시: Stampit 앱 사용 통계 추가 고지</li>
           <li data-i18n="privacyPage.history.li10">2026년 12월 13일 게시: 웹사이트 이용 통계(purpleship.io) 고지 추가, 적용 범위 문단 갱신</li>
           <li data-i18n="privacyPage.history.li11">2026년 12월 13일 시행: 공통 조항 중심 통합 개편. 서비스별 반복 고지를 2조 공통 조항과 8조 적용 현황 표로 정리하고, 이미 이루어지고 있던 처리에 대한 고지를 보완·정정함(새로운 수집 항목·이용 목적이나 국외 이전을 추가한 것이 아님): Stampit·Movit의 오류 보고(Firebase Crashlytics) 명시, 4조 국외 이전에 Cloudflare·Google Analytics·Firebase Crashlytics·MapTiler와 각 연락처 명시, 5조 위탁에 MapTiler 추가, Movit 광고·백업 설명 정정, 사용 통계 전송 항목 정정, 인앱 결제 처리 정보 보완</li>
+          <li data-i18n="privacyPage.history.li12">2026년 12월 20일 게시: WordWithCEO 칸 추가 및 앱 사용 통계(Purpleship Pulse, 2.2) 적용 고지</li>
         </ul>
       </div>
     </div>
