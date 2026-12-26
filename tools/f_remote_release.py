@@ -167,13 +167,15 @@ def reference_urls(base):
     return sorted(urls | new_stores), journeys, sorted(new_stores)
 
 
-def browser_results(local, urls, journeys, stores, out):
+def browser_results(local, urls, journeys, stores, out, mobile_only=False):
     from playwright.sync_api import Error, sync_playwright
 
     rows = []
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(args=['--disable-gpu', '--mute-audio'])
         for label, width, height, mobile in VIEWS:
+            if mobile_only and not mobile:
+                continue
             context = browser.new_context(viewport={'width': width, 'height': height}, locale='ko-KR',
                                           is_mobile=mobile, has_touch=mobile, reduced_motion='reduce')
             context.set_default_timeout(3500)
@@ -181,8 +183,8 @@ def browser_results(local, urls, journeys, stores, out):
                           lambda route: route.abort() if route.request.resource_type != 'document' else route.continue_())
             page = context.new_page()
 
-            def open_page(url):
-                return page.goto(url, wait_until='domcontentloaded', timeout=12000)
+            def open_page(url, target_page=page):
+                return target_page.goto(url, wait_until='domcontentloaded', timeout=12000)
 
             def activate(locator):
                 if mobile:
@@ -195,7 +197,7 @@ def browser_results(local, urls, journeys, stores, out):
                 found = destination.evaluate('id => !!(document.getElementById(id) || document.getElementsByName(id)[0])', fragment) if fragment else None
                 return {'final': destination.url, 'fragment': fragment, 'fragmentFound': found}
 
-            for kind, root in [('production', PUBLIC), ('candidate', local)]:
+            for kind, root in [] if mobile_only else [('production', PUBLIC), ('candidate', local)]:
                 try:
                     response = open_page(root + '/')
                     page.evaluate('document.fonts.ready')
@@ -204,7 +206,7 @@ def browser_results(local, urls, journeys, stores, out):
                 except Error as error:
                     rows.append({'view': label, 'case': 'screenshot', 'site': kind, 'error': str(error)})
 
-            for root in (PUBLIC, local):
+            for root in () if mobile_only else (PUBLIC, local):
                 for url in urls:
                     parsed = urlsplit(url)
                     if parsed.hostname != 'purpleship.io' or not (parsed.fragment or parsed.path == '/privacy/roboescape/'):
@@ -222,37 +224,44 @@ def browser_results(local, urls, journeys, stores, out):
             def click_journey(root, source, href, expected, kind):
                 row = {'view': label, 'case': 'tap' if mobile else 'click', 'site': kind,
                        'source': source, 'href': href, 'expected': expected}
-                destination = page
+                entry = context.new_page()
+                destination = entry
+                requested = urlsplit(expected)
+
+                def reached(url):
+                    actual = urlsplit(url)
+                    if requested.hostname == 'purpleship.io':
+                        return (actual.netloc == urlsplit(root).netloc and
+                                actual.path.rstrip('/') == requested.path.rstrip('/') and
+                                actual.fragment == requested.fragment)
+                    return actual.hostname == requested.hostname
+
                 try:
-                    open_page(root + source)
+                    open_page(root + source, entry)
                     selector = 'a[href=' + json.dumps(href) + ']:visible'
-                    target = page.locator(selector).first
-                    if not target.count() and mobile and page.locator('.nav-burger:visible').count():
-                        activate(page.locator('.nav-burger:visible').first)
+                    target = entry.locator(selector).first
+                    if not target.count() and mobile and entry.locator('.nav-burger:visible').count():
+                        activate(entry.locator('.nav-burger:visible').first)
                     if not target.count():
-                        row.update(visible=False, present=page.locator(selector.removesuffix(':visible')).count())
+                        row.update(visible=False, present=entry.locator(selector.removesuffix(':visible')).count())
                         return row
                     row['visible'] = True
                     popup = target.get_attribute('target') == '_blank'
                     if popup:
-                        with page.expect_popup(timeout=8000) as opened:
+                        with entry.expect_popup(timeout=8000) as opened:
                             activate(target)
                         destination = opened.value
                     else:
                         activate(target)
-                    destination.wait_for_load_state('domcontentloaded', timeout=8000)
+                    destination.wait_for_url(reached, wait_until='domcontentloaded', timeout=8500)
                     row.update(target_status(destination))
-                    final = urlsplit(row['final'])
-                    requested = urlsplit(expected)
-                    if requested.hostname == 'purpleship.io':
-                        row['arrived'] = final.netloc == urlsplit(root).netloc and final.path.rstrip('/') == requested.path.rstrip('/') and final.fragment == requested.fragment
-                    else:
-                        row['arrived'] = final.hostname == requested.hostname
+                    row['arrived'] = reached(row['final'])
                 except Error as error:
                     row.update(error=str(error), final=destination.url)
                 finally:
-                    if destination != page:
+                    if destination != entry:
                         destination.close()
+                    entry.close()
                 return row
 
             for root, kind in [(PUBLIC, 'production'), (local, 'candidate')]:
@@ -262,6 +271,7 @@ def browser_results(local, urls, journeys, stores, out):
             for store in stores:
                 rows.append(click_journey(local, '/', store, store, 'candidate-gallery'))
 
+            save(out / 'journeys.json', rows)
             context.close()
         browser.close()
     return rows
@@ -317,6 +327,17 @@ def capture(out):
         server.shutdown()
 
 
+def capture_mobile(out):
+    out.mkdir(parents=True, exist_ok=True)
+    urls, journeys, stores = reference_urls(baseline_files())
+    server, local = start_server(Path('site'))
+    try:
+        rows = browser_results(local, urls, journeys, stores, out, mobile_only=True)
+        print(f'Recorded {len(rows)} mobile touch journeys with target URL waits.')
+    finally:
+        server.shutdown()
+
+
 def export_evidence(out):
     bundle = BytesIO()
     with ZipFile(bundle, 'w', ZIP_DEFLATED, compresslevel=3) as archive:
@@ -336,5 +357,7 @@ if __name__ == '__main__':
         export_evidence(output)
     elif sys.argv[1] == '--static':
         static_check(output)
+    elif sys.argv[1] == '--mobile':
+        capture_mobile(output)
     else:
         capture(output)
