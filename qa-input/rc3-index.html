@@ -1,0 +1,1486 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr" data-i18n-title="title" data-i18n-description="description.line1">
+<head>
+  <meta charset="UTF-8"/>
+  <script>document.documentElement.classList.add('js');</script>
+  <meta name="google-site-verification" content="1eG1L01j77M2NxyvMBdswaAxv22ujS5eBKwEgviGg40" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Purpleship은 혁신적인 아이디어로 세상에 존재하지 않는 앱을 발견하고 개발하는 단체입니다.">
+  <meta name="keywords" content="Purpleship, 앱 개발, 혁신, 스타트업, 기술 혁신, 미래 기술, 창의적 개발">
+  <meta name="author" content="Purpleship">
+  <link rel="canonical" href="https://purpleship.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Purpleship">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="Purpleship - 새로운 발견">
+  <meta property="og:description" content="세상에 존재하지 않는 앱을 발견하고 개발하는 혁신적인 단체">
+  <meta property="og:url" content="https://purpleship.io/">
+  <meta property="og:image" content="https://purpleship.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Purpleship 대표 이미지">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Purpleship">
+  <meta name="twitter:description" content="세상에 존재하지 않는 앱을 발견하고 개발하는 혁신적인 단체">
+  <meta name="twitter:image" content="https://purpleship.io/images/og-image.png">
+  <meta name="twitter:image:alt" content="Purpleship 대표 이미지">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Purpleship",
+    "description": "세상에 존재하지 않는 앱을 발견하고 개발하는 혁신적인 단체",
+    "url": "https://purpleship.io/",
+    "logo": "https://purpleship.io/images/logo.png",
+    "image": "https://purpleship.io/images/og-image.png",
+    "sameAs": [
+      "https://twitter.com/purpleship",
+      "https://github.com/purpleshiphub"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "captain@purpleship.io",
+      "contactType": "customer service"
+    }
+  }
+  </script>
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PQGB9Q3SNE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PQGB9Q3SNE');
+  </script>
+  <base href="/">
+  <title>Purpleship</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/common.css">
+  <script src="/locales/i18n-loader.js" defer></script>
+  <script src="/scripts/common.js" defer></script>
+  <script src="/pulse.js" defer></script>
+  <script src="/scripts/home-cd.js" defer></script>
+  <style>
+    :root {
+      --c-bg: #05050C;
+      --c-surface: rgba(16, 13, 34, 0.84);
+      --c-surface-hi: rgba(24, 19, 50, 0.92);
+      --c-border: rgba(167, 139, 250, 0.2);
+      --c-border-hi: rgba(196, 181, 253, 0.44);
+      --c-ink: #F8F7FF;
+      --c-muted: #B8B2D6;
+      --c-dim: #8D86B0;
+      --c-purple: #7C3AED;
+      --c-lavender: #C4B5FD;
+      --stage-accent: #A855F7;
+      --stage-glow: rgba(168, 85, 247, 0.26);
+      --header-height: 70px;
+      --font-sans: "Inter", "Noto Sans KR", "Segoe UI", "Malgun Gothic", sans-serif;
+    }
+
+    html {
+      font-size: 16px;
+      background: var(--c-bg);
+      overflow-x: clip;
+    }
+
+    body {
+      background: var(--c-bg);
+      color: var(--c-ink);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      letter-spacing: 0;
+      overflow-x: visible;
+      overflow-y: visible;
+    }
+
+    html[lang="ja"] body,
+    html[lang="zh"] body {
+      word-break: normal;
+      overflow-wrap: anywhere;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .anchor-alias {
+      display: block;
+      height: 0;
+      overflow: hidden;
+    }
+
+    #sec1 {
+      scroll-margin-top: calc(var(--header-height) + 28px);
+    }
+
+    #bgCanvas {
+      opacity: 0.14 !important;
+      pointer-events: none;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .main-nav {
+      height: var(--header-height);
+      background: rgba(5, 5, 12, 0.86);
+      border-bottom: 1px solid rgba(167, 139, 250, 0.16);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+    }
+
+    .nav-container {
+      max-width: 1320px;
+      padding: 0 24px;
+      gap: 12px;
+    }
+
+    a.nav-brand {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    a.nav-brand::before {
+      content: none !important;
+      display: none !important;
+    }
+
+    .brand-mark-svg {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: block;
+      box-shadow: 0 0 18px rgba(124, 58, 237, 0.45);
+      flex-shrink: 0;
+    }
+
+    .brand-word-svg {
+      height: 15px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-menu {
+      gap: 4px;
+    }
+
+    .nav-menu a {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 14px;
+      border-radius: 999px;
+      color: var(--c-muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .nav-menu a:hover {
+      color: var(--c-ink);
+      background: rgba(167, 139, 250, 0.12);
+    }
+
+    .nav-menu a::after {
+      display: none;
+    }
+
+    .nav-actions {
+      gap: 10px;
+    }
+
+    .lang-button {
+      min-height: 44px;
+      height: 44px;
+      padding: 0 14px;
+      border-radius: 999px;
+      border: 1px solid var(--c-border);
+      background: rgba(124, 58, 237, 0.12);
+      color: var(--c-ink);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .lang-menu button {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-burger {
+      width: 44px;
+      height: 44px;
+      min-height: 44px;
+      border-radius: 12px;
+      border: 1px solid var(--c-border);
+      background: rgba(124, 58, 237, 0.12);
+      color: var(--c-ink);
+    }
+
+    .nav-paypal-form {
+      margin: 0;
+    }
+
+    .nav-donation-btn {
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(196, 181, 253, 0.4);
+      background: linear-gradient(135deg, #7C3AED 0%, #5B21B6 100%);
+      color: #FFFFFF;
+      font-size: 0.85rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+
+    .nav-donation-btn:hover {
+      filter: brightness(1.12);
+    }
+
+    .mobile-menu {
+      background: rgba(8, 7, 18, 0.98);
+      border-bottom: 1px solid var(--c-border);
+      padding: 16px;
+      gap: 6px;
+    }
+
+    .mobile-menu a {
+      min-height: 46px;
+      display: flex;
+      align-items: center;
+      padding: 0 14px;
+      border-radius: 12px;
+      color: var(--c-ink);
+      font-weight: 600;
+    }
+
+    .mobile-donation {
+      margin: 10px 0 0;
+    }
+
+    .mobile-donation .nav-donation-btn {
+      width: 100%;
+      justify-content: center;
+    }
+
+    .c-wrap {
+      position: relative;
+      z-index: 2;
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .cinema-hero {
+      position: relative;
+      z-index: 2;
+      padding: calc(var(--header-height) + 28px) 0 48px;
+      background:
+        radial-gradient(64% 68% at 72% 42%, var(--stage-glow), transparent 68%),
+        radial-gradient(48% 54% at 18% 18%, rgba(124, 58, 237, 0.24), transparent 72%),
+        linear-gradient(180deg, #070515 0%, #05050C 100%);
+      border-bottom: 1px solid rgba(167, 139, 250, 0.14);
+      overflow: hidden;
+      transition: background 0.35s ease;
+    }
+
+    .cinema-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(1.5px 1.5px at 14% 24%, rgba(237, 233, 254, 0.55), transparent),
+        radial-gradient(1.2px 1.2px at 44% 16%, rgba(196, 181, 253, 0.45), transparent),
+        radial-gradient(1.6px 1.6px at 84% 20%, rgba(255, 255, 255, 0.6), transparent),
+        radial-gradient(1.2px 1.2px at 66% 82%, rgba(167, 139, 250, 0.45), transparent),
+        radial-gradient(1.4px 1.4px at 26% 78%, rgba(237, 233, 254, 0.4), transparent);
+      pointer-events: none;
+    }
+
+    .cinema-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.18fr);
+      gap: 36px;
+      align-items: center;
+    }
+
+    .studio-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 14px 8px 8px;
+      border-radius: 999px;
+      background: rgba(124, 58, 237, 0.14);
+      border: 1px solid rgba(196, 181, 253, 0.28);
+      margin-bottom: 18px;
+    }
+
+    .studio-lockup-badge {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      color: var(--c-lavender);
+      text-transform: uppercase;
+    }
+
+    .cinema-lead-sub {
+      font-size: 0.94rem;
+      color: var(--c-muted);
+      margin-bottom: 22px;
+      max-width: 48ch;
+    }
+
+    .stage-spotlight-card {
+      background: linear-gradient(160deg, rgba(22, 16, 48, 0.92), rgba(11, 10, 24, 0.94));
+      border: 1px solid var(--c-border-hi);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.52), 0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+    }
+
+    .stage-title-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .stage-app-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      display: block;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      flex-shrink: 0;
+    }
+
+    .stage-kicker-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .pill-accent {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--stage-glow);
+      border: 1px solid var(--stage-accent);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+
+    .pill-meta {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.07);
+      color: var(--c-muted);
+      font-size: 0.74rem;
+      font-weight: 600;
+    }
+
+    .stage-h1 {
+      font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      color: #FFFFFF;
+    }
+
+    .stage-desc {
+      font-size: 1rem;
+      color: #DEDAF2;
+      margin-bottom: 18px;
+      line-height: 1.55;
+    }
+
+    .stage-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-store {
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-store:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.16);
+      border-color: rgba(255, 255, 255, 0.36);
+    }
+
+    .btn-store--primary {
+      background: linear-gradient(135deg, #9333EA 0%, #6D28D9 100%);
+      border-color: rgba(216, 180, 254, 0.55);
+      box-shadow: 0 8px 24px rgba(124, 58, 237, 0.38);
+    }
+
+    .btn-store--primary:hover {
+      filter: brightness(1.1);
+    }
+
+    .btn-store--ghost {
+      background: rgba(16, 185, 129, 0.14);
+      border-color: rgba(52, 211, 153, 0.45);
+      color: #A7F3D0;
+    }
+
+    .stage-switcher {
+      margin-top: 18px;
+    }
+
+    .stage-switcher-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--c-dim);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .stage-tab-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .stage-tab {
+      min-height: 54px;
+      padding: 8px 10px;
+      border-radius: 14px;
+      border: 1px solid rgba(167, 139, 250, 0.2);
+      background: rgba(15, 12, 32, 0.78);
+      color: var(--c-muted);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: start;
+      transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+    }
+
+    .stage-tab:hover {
+      border-color: rgba(196, 181, 253, 0.45);
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    .stage-tab.is-active {
+      border-color: var(--stage-accent);
+      background: linear-gradient(135deg, rgba(124, 58, 237, 0.28), rgba(20, 14, 46, 0.94));
+      color: #FFFFFF;
+      box-shadow: 0 0 22px var(--stage-glow);
+    }
+
+    .stage-tab img {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .stage-tab-name {
+      font-size: 0.82rem;
+      font-weight: 700;
+      line-height: 1.2;
+      overflow-wrap: anywhere;
+    }
+
+    .cinema-triptych {
+      position: relative;
+      display: grid;
+      grid-template-columns: 0.78fr 1.08fr 0.78fr;
+      gap: 16px;
+      align-items: center;
+      padding: 16px 8px;
+    }
+
+    .cinema-triptych::before {
+      content: '';
+      position: absolute;
+      inset: 8% 12%;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--stage-glow) 0%, transparent 72%);
+      filter: blur(28px);
+      pointer-events: none;
+    }
+
+    .phone-frame {
+      position: relative;
+      z-index: 1;
+      border-radius: 22px;
+      padding: 7px;
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.22), rgba(124, 58, 237, 0.14) 45%, rgba(255, 255, 255, 0.06));
+      box-shadow: 0 26px 56px rgba(0, 0, 0, 0.62);
+    }
+
+    .phone-frame-inner {
+      border-radius: 16px;
+      overflow: hidden;
+      background: #080814;
+    }
+
+    .phone-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .phone-frame--center {
+      z-index: 3;
+      box-shadow: 0 32px 72px rgba(0, 0, 0, 0.74), 0 0 44px var(--stage-glow);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+    }
+
+    .phone-frame--left {
+      transform: perspective(900px) rotateY(8deg) translateY(10px);
+      opacity: 0.92;
+    }
+
+    .phone-frame--right {
+      transform: perspective(900px) rotateY(-8deg) translateY(10px);
+      opacity: 0.92;
+    }
+
+    .act-section {
+      position: relative;
+      z-index: 2;
+      padding: 68px 0;
+      border-bottom: 1px solid rgba(167, 139, 250, 0.12);
+    }
+
+    .act-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      margin-bottom: 32px;
+      flex-wrap: wrap;
+    }
+
+    .act-kicker {
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      color: var(--c-lavender);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .act-h2 {
+      font-size: clamp(1.7rem, 3vw, 2.4rem);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      color: #FFFFFF;
+    }
+
+    .act-sub {
+      color: var(--c-muted);
+      font-size: 0.95rem;
+      max-width: 54ch;
+    }
+
+    .cinema-feature-stack {
+      display: grid;
+      gap: 28px;
+    }
+
+    .cinema-feature,
+    .app-cinema-card,
+    .stage-spotlight-card,
+    .lab-panel {
+      min-width: 0;
+    }
+
+    .cinema-feature {
+      border-radius: 28px;
+      border: 1px solid rgba(167, 139, 250, 0.22);
+      background:
+        radial-gradient(58% 72% at 88% 20%, var(--feat-glow, rgba(168, 85, 247, 0.2)), transparent 70%),
+        linear-gradient(155deg, rgba(18, 14, 40, 0.92), rgba(9, 8, 20, 0.96));
+      padding: 28px;
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+      gap: 28px;
+      align-items: center;
+    }
+
+    .cinema-feature--reverse {
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+    }
+
+    .cinema-feature-info {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .feat-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .feat-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 14px;
+      display: block;
+      flex-shrink: 0;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .feat-title {
+      font-size: 1.65rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+    }
+
+    .feat-meta {
+      font-size: 0.82rem;
+      color: var(--c-lavender);
+      font-weight: 600;
+    }
+
+    .feat-desc {
+      color: #DDD8F2;
+      font-size: 0.98rem;
+      line-height: 1.6;
+    }
+
+    .reel-stage {
+      display: grid;
+      grid-template-columns: minmax(0, 276px) minmax(0, 290px);
+      justify-content: center;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .reel-main-box {
+      max-width: 276px;
+      margin: 0 auto;
+      border-radius: 20px;
+      padding: 8px;
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.18), rgba(124, 58, 237, 0.12));
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
+    }
+
+    .reel-main-box img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+    }
+
+    .reel-caption {
+      margin-top: 10px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--c-lavender);
+      text-align: center;
+    }
+
+    .reel-thumbs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .reel-thumb {
+      min-height: 44px;
+      padding: 5px;
+      border-radius: 14px;
+      border: 2px solid rgba(167, 139, 250, 0.22);
+      background: rgba(10, 9, 22, 0.9);
+      cursor: pointer;
+      overflow: hidden;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .reel-thumb:hover {
+      border-color: rgba(216, 180, 254, 0.65);
+      transform: translateY(-2px);
+    }
+
+    .reel-thumb.is-active {
+      border-color: #C084FC;
+      box-shadow: 0 0 18px rgba(168, 85, 247, 0.45);
+    }
+
+    .reel-thumb img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 9px;
+    }
+
+    .apps-duo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .app-cinema-card {
+      border-radius: 26px;
+      border: 1px solid rgba(167, 139, 250, 0.2);
+      background:
+        radial-gradient(70% 60% at 50% 0%, var(--feat-glow, rgba(16, 185, 129, 0.16)), transparent 70%),
+        rgba(13, 12, 28, 0.92);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .app-paired-shots {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      align-items: start;
+    }
+
+    .app-paired-shots--two {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .shot-card {
+      border-radius: 16px;
+      padding: 5px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .shot-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 11px;
+    }
+
+    .lab-panel {
+      border-radius: 24px;
+      border: 1px dashed rgba(196, 181, 253, 0.34);
+      background: rgba(15, 12, 34, 0.72);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+      gap: 24px;
+      align-items: center;
+    }
+
+    .lab-rules {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .lab-rules li {
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: rgba(124, 58, 237, 0.1);
+      border: 1px solid rgba(167, 139, 250, 0.2);
+      font-size: 0.88rem;
+      color: #E2DCF8;
+    }
+
+    footer.c-footer {
+      position: relative;
+      z-index: 2;
+      margin-top: 0;
+      padding: 52px 24px 44px;
+      border-top: 1px solid rgba(167, 139, 250, 0.18);
+      background: #04040A;
+      display: block;
+    }
+
+    footer.c-footer::before {
+      display: none;
+    }
+
+    .footer-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr) minmax(0, 0.8fr);
+      gap: 28px;
+      align-items: start;
+    }
+
+    .footer-col h3 {
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--c-lavender);
+      margin-bottom: 10px;
+      text-align: start;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+    }
+
+    footer.c-footer a {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      color: var(--c-muted);
+      font-size: 0.9rem;
+    }
+
+    footer.c-footer a:hover {
+      color: #FFFFFF;
+    }
+
+    footer.c-footer a.auto-link {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      color: var(--c-lavender);
+    }
+
+    .footer-brand-p {
+      text-align: start;
+      color: var(--c-muted);
+      font-size: 0.9rem;
+      margin-top: 12px;
+      max-width: 40ch;
+    }
+
+    .footer-meta-p {
+      text-align: start;
+      color: var(--c-dim);
+      font-size: 0.84rem;
+      margin-top: 6px;
+    }
+
+    @media (max-width: 1080px) {
+      .cinema-grid,
+      .cinema-feature,
+      .cinema-feature--reverse,
+      .apps-duo-grid,
+      .lab-panel,
+      .footer-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .cinema-feature--reverse .cinema-feature-info {
+        order: -1;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-container {
+        padding: 0 14px;
+      }
+
+      .brand-word-svg {
+        height: 12px;
+      }
+
+      .js .nav-actions .nav-paypal-form {
+        display: none;
+      }
+
+      .c-wrap {
+        padding: 0 16px;
+      }
+
+      .cinema-hero {
+        padding: calc(var(--header-height) + 14px) 0 32px;
+      }
+
+      .cinema-grid {
+        gap: 16px;
+      }
+
+      .cinema-triptych {
+        order: -1;
+        grid-template-columns: 0.74fr 1.12fr 0.74fr;
+        gap: 8px;
+        padding: 4px 0 6px;
+      }
+
+      .studio-lockup {
+        margin-bottom: 10px;
+      }
+
+      .cinema-lead-sub {
+        margin-bottom: 12px;
+        font-size: 0.86rem;
+      }
+
+      .stage-spotlight-card,
+      .cinema-feature,
+      .app-cinema-card,
+      .lab-panel {
+        padding: 16px;
+      }
+
+      .stage-title-row {
+        gap: 12px;
+        margin-bottom: 10px;
+      }
+
+      .stage-app-icon {
+        width: 52px;
+        height: 52px;
+        border-radius: 12px;
+      }
+
+      .stage-h1 {
+        font-size: 1.55rem;
+      }
+
+      .stage-desc {
+        font-size: 0.88rem;
+        margin-bottom: 12px;
+      }
+
+      .stage-tab-row {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 6px;
+      }
+
+      .stage-tab {
+        min-height: 46px;
+        padding: 6px 8px;
+        gap: 6px;
+      }
+
+      .stage-tab img {
+        width: 26px;
+        height: 26px;
+      }
+
+      .stage-tab-name {
+        font-size: 0.72rem;
+      }
+
+      .phone-frame {
+        border-radius: 16px;
+        padding: 4px;
+      }
+
+      .phone-frame--left,
+      .phone-frame--right {
+        transform: none;
+      }
+
+      .reel-stage {
+        grid-template-columns: 1fr;
+      }
+
+      .reel-thumbs {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 6px;
+      }
+
+      .app-paired-shots {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 360px) {
+      .brand-word-svg {
+        display: none;
+      }
+
+      .stage-tab-row {
+        grid-template-columns: 1fr;
+      }
+
+      .cinema-triptych {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .phone-frame--right {
+        display: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+  <nav class="main-nav">
+    <div class="nav-container">
+      <a href="/" class="nav-brand" aria-label="Purpleship Home">
+        <svg class="brand-mark-svg" viewBox="0 0 512 512" aria-hidden="true">
+          <defs>
+            <radialGradient id="cNavBg" cx="50%" cy="44%" r="68%">
+              <stop offset="0%" stop-color="#190B3A"/>
+              <stop offset="100%" stop-color="#060610"/>
+            </radialGradient>
+            <linearGradient id="cNavRib" gradientUnits="userSpaceOnUse" x1="120" y1="430" x2="320" y2="96">
+              <stop offset="0%" stop-color="#6824D1"/>
+              <stop offset="56%" stop-color="#9E5BFF"/>
+              <stop offset="100%" stop-color="#C8A2FF"/>
+            </linearGradient>
+          </defs>
+          <rect width="512" height="512" rx="112" fill="url(#cNavBg)"/>
+          <path d="M 128.5 417 L 128.5 192 C 128.5 151 154 125.5 195 125.5 L 294 125.5 C 352 125.5 381.5 155 381.5 212.5 C 381.5 270 352 299.5 294 299.5 L 183 299.5" fill="none" stroke="url(#cNavRib)" stroke-width="64" stroke-linecap="butt" stroke-linejoin="round"/>
+          <path d="M 256.3 173.5 Q 258.5 169.5 260.7 173.5 C 267 192 278 202.5 300 209.8 Q 304.5 212.5 300 215.2 C 278 222.5 267 233 260.7 251.5 Q 258.5 255.5 256.3 251.5 C 250 233 239 222.5 217 215.2 Q 212.5 212.5 217 209.8 C 239 202.5 250 192 256.3 173.5 Z" fill="#F5E8FF"/>
+        </svg>
+        <svg class="brand-word-svg" viewBox="0 0 560 56" role="img" aria-label="Purpleship">
+          <g fill="none" stroke="#F3EFFF" stroke-width="7.8" stroke-linecap="butt" stroke-linejoin="round">
+            <path d="M 17.5 49.5 L 17.5 18.5 A 8.5 8.5 0 0 1 26 10 L 46.5 10 A 10 10 0 0 1 46.5 30 L 27.5 30"/>
+            <path d="M 76.5 6.5 L 76.5 34 A 12 12 0 0 0 88.5 46 L 103.5 46 A 12 12 0 0 0 115.5 34 L 115.5 6.5"/>
+            <path d="M 135.5 49.5 L 135.5 18.5 A 8.5 8.5 0 0 1 144 10 L 164.5 10 A 10 10 0 0 1 164.5 30 L 145.5 30"/>
+            <path d="M 156 30 L 175.5 49.5"/>
+            <path d="M 194.5 49.5 L 194.5 18.5 A 8.5 8.5 0 0 1 203 10 L 223.5 10 A 10 10 0 0 1 223.5 30 L 204.5 30"/>
+            <path d="M 253.5 6.5 L 253.5 37.5 A 8.5 8.5 0 0 0 262 46 L 293 46"/>
+            <path d="M 349 10 L 317 10 A 8.5 8.5 0 0 0 308.5 18.5 L 308.5 37.5 A 8.5 8.5 0 0 0 317 46 L 349 46"/>
+            <path d="M 319 28 L 346 28"/>
+            <path d="M 407 10 L 374.5 10 A 9 9 0 0 0 374.5 28 L 395.5 28 A 9 9 0 0 1 395.5 46 L 362 46"/>
+            <path d="M 424.5 6.5 L 424.5 49.5"/>
+            <path d="M 463.5 6.5 L 463.5 49.5"/>
+            <path d="M 424.5 28 L 463.5 28"/>
+            <path d="M 483.5 6.5 L 483.5 49.5"/>
+            <path d="M 503.5 49.5 L 503.5 18.5 A 8.5 8.5 0 0 1 512 10 L 532.5 10 A 10 10 0 0 1 532.5 30 L 513.5 30"/>
+          </g>
+        </svg>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary">
+        <a href="#act-games" data-home-i18n="nav.games">게임</a>
+        <a href="#act-apps" data-home-i18n="nav.apps">앱</a>
+        <a href="/movit/" data-i18n="navMenu.movit">Movit</a>
+        <a href="/stampit/" data-i18n="navMenu.stampit">Stampit</a>
+        <a href="#lab" data-home-i18n="nav.lab">Lab</a>
+        <a href="/support/" data-i18n="navMenu.support">고객 지원</a>
+      </nav>
+
+      <button type="button" class="nav-burger" aria-label="메뉴" data-i18n-aria-label="a11y.menu" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+
+      <div class="nav-actions">
+        <div class="language-selector">
+          <button type="button" class="lang-button" id="langBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu">🌐 <span id="langLabel">Auto</span></button>
+          <div class="lang-menu" id="langMenu" role="menu" aria-labelledby="langBtn" hidden>
+            <button data-lang="auto">🌐 Auto</button>
+            <button data-lang="ko">🇰🇷 한국어</button>
+            <button data-lang="en">🇺🇸 English</button>
+            <button data-lang="zh">🇨🇳 中文</button>
+            <button data-lang="ja">🇯🇵 日本語</button>
+            <button data-lang="es">🇪🇸 Español</button>
+            <button data-lang="fr">🇫🇷 Français</button>
+            <button data-lang="de">🇩🇪 Deutsch</button>
+            <button data-lang="ru">🇷🇺 Русский</button>
+            <button data-lang="ar">🇸🇦 العربية</button>
+            <button data-lang="hi">🇮🇳 हिन्दी</button>
+            <button data-lang="vi">🇻🇳 Tiếng Việt</button>
+          </div>
+        </div>
+        <form action="https://www.paypal.com/ncp/payment/PN2WRW4NEXA2L" method="post" target="_blank" class="nav-paypal-form">
+          <button type="submit" class="nav-donation-btn">
+            <span data-i18n="donation">도네이션하기</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <nav id="mobileMenu" class="mobile-menu" hidden>
+    <a href="#act-games" data-home-i18n="nav.games">게임</a>
+    <a href="#act-apps" data-home-i18n="nav.apps">앱</a>
+    <a href="/movit/" data-i18n="navMenu.movit">Movit</a>
+    <a href="/stampit/" data-i18n="navMenu.stampit">Stampit</a>
+    <a href="#lab" data-home-i18n="nav.lab">Lab</a>
+    <a href="/support/" data-i18n="navMenu.support">고객 지원</a>
+    <a href="/privacy/" data-i18n="footer.privacy">개인정보처리방침</a>
+    <a href="/terms/" data-i18n="footer.termsConditions">이용약관</a>
+    <a href="/refund/" data-i18n="navMenu.refund">환불정책</a>
+    <form action="https://www.paypal.com/ncp/payment/PN2WRW4NEXA2L" method="post" target="_blank" class="mobile-donation">
+      <button type="submit" class="nav-donation-btn" data-i18n="donation" data-ga-label="mobile_menu_donation_button">도네이션하기</button>
+    </form>
+  </nav>
+
+  <main>
+    <section class="cinema-hero" id="cinemaHero" data-stage-theme="squadron">
+      <div class="c-wrap">
+        <span class="anchor-alias" id="sec1"></span>
+        <div class="cinema-grid">
+          <div>
+            <div class="studio-lockup">
+              <svg width="24" height="24" viewBox="0 0 512 512" aria-hidden="true">
+                <rect width="512" height="512" rx="120" fill="#13082C"/>
+                <path d="M 128.5 417 L 128.5 192 C 128.5 151 154 125.5 195 125.5 L 294 125.5 C 352 125.5 381.5 155 381.5 212.5 C 381.5 270 352 299.5 294 299.5 L 183 299.5" fill="none" stroke="#A78BFA" stroke-width="64" stroke-linecap="butt" stroke-linejoin="round"/>
+                <path d="M 256.3 173.5 Q 258.5 169.5 260.7 173.5 C 267 192 278 202.5 300 209.8 Q 304.5 212.5 300 215.2 C 278 222.5 267 233 260.7 251.5 Q 258.5 255.5 256.3 251.5 C 250 233 239 222.5 217 215.2 Q 212.5 212.5 217 209.8 C 239 202.5 250 192 256.3 173.5 Z" fill="#FFFFFF"/>
+              </svg>
+              <span class="studio-lockup-badge" data-home-i18n="c.studio_tag">INDEPENDENT GAME &amp; APP STUDIO · PURPLESHIP.IO</span>
+            </div>
+            <p class="cinema-lead-sub" data-home-i18n="c.studio_sub">실제 출시작 플레이 화면으로 보는 퍼플십 스튜디오 쇼케이스</p>
+
+            <div class="stage-spotlight-card">
+              <div class="stage-title-row">
+                <img id="stageIcon" class="stage-app-icon" src="/assets/portfolio/icons/p03_squadron_rush_android_icon.png" alt="Squadron Rush" width="68" height="68">
+                <div>
+                  <div class="stage-kicker-pills">
+                    <span class="pill-accent" id="stageKind" data-home-i18n="kind.game">게임</span>
+                    <span class="pill-meta" id="stageVersion">v1.0.6 · iOS &amp; Android</span>
+                  </div>
+                  <h1 class="stage-h1" id="stageTitle">Squadron Rush</h1>
+                </div>
+              </div>
+              <p class="stage-desc" id="stageDesc" data-home-i18n="p.squadron">좌우로 피하고 관문을 골라 드론 편대를 키우는 아케이드 슈터입니다.</p>
+              <div class="stage-cta-row">
+                <a id="stageIos" class="btn-store btn-store--primary" href="https://apps.apple.com/us/app/squadron-rush/id6833396629" target="_blank" rel="noopener noreferrer" data-home-i18n="btn.appstore">App Store</a>
+                <a id="stageAndroid" class="btn-store" href="https://play.google.com/store/apps/details?id=io.purpleship.squadronrush" target="_blank" rel="noopener noreferrer" data-home-i18n="btn.googleplay">Google Play</a>
+                <a id="stageDetail" class="btn-store btn-store--ghost" href="/movit/" hidden data-home-i18n="btn.movit_detail">Movit 상세 페이지</a>
+              </div>
+            </div>
+
+            <div class="stage-switcher">
+              <span class="stage-switcher-label" data-home-i18n="c.stage_pick">대표작 스테이지 전환</span>
+              <div class="stage-tab-row">
+                <button type="button" class="stage-tab is-active" data-stage-pick="squadron" aria-pressed="true">
+                  <img src="/assets/portfolio/icons/p03_squadron_rush_android_icon.png" alt="" width="34" height="34">
+                  <span class="stage-tab-name">Squadron Rush</span>
+                </button>
+                <button type="button" class="stage-tab" data-stage-pick="mural" aria-pressed="false">
+                  <img src="/assets/portfolio/icons/p04_mural_meow_android_icon.png" alt="" width="34" height="34">
+                  <span class="stage-tab-name">Mural Meow</span>
+                </button>
+                <button type="button" class="stage-tab" data-stage-pick="movit" aria-pressed="false">
+                  <img src="/assets/portfolio/icons/p01_movit_android_icon.png" alt="" width="34" height="34">
+                  <span class="stage-tab-name">Movit</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="cinema-triptych" aria-label="Featured gameplay screens">
+            <div class="phone-frame phone-frame--left">
+              <div class="phone-frame-inner">
+                <img id="stageShotLeft" src="/assets/portfolio/screenshots/p03_squadron_rush_android_shot1.png" alt="Squadron Rush neon gate gameplay screenshot" width="333" height="592">
+              </div>
+            </div>
+            <div class="phone-frame phone-frame--center">
+              <div class="phone-frame-inner">
+                <img id="stageShotMain" src="/assets/portfolio/screenshots/p03_squadron_rush_android_shot4.png" alt="Squadron Rush campaign boss battle screenshot" width="333" height="592" fetchpriority="high">
+              </div>
+            </div>
+            <div class="phone-frame phone-frame--right">
+              <div class="phone-frame-inner">
+                <img id="stageShotRight" src="/assets/portfolio/screenshots/p03_squadron_rush_android_shot2.png" alt="Squadron Rush growing drone swarm screenshot" width="333" height="592">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="act-section" id="act-games">
+      <div class="c-wrap">
+        <span class="anchor-alias" id="products"></span>
+        <div class="act-head">
+          <div>
+            <span class="act-kicker" data-home-i18n="c.act1_kicker">ACT 01 · GAMES · iOS &amp; ANDROID</span>
+            <h2 class="act-h2" data-home-i18n="c.act1_h2">손끝에서 펼쳐지는 오리지널 게임</h2>
+          </div>
+          <p class="act-sub" data-home-i18n="c.act1_sub">공식 스토어에 출시된 두 편의 게임 — 실제 플레이 스크린샷 필름스트립으로 확인하세요.</p>
+        </div>
+
+        <div class="cinema-feature-stack">
+          <article class="cinema-feature" style="--feat-glow: rgba(168, 85, 247, 0.25);" data-reel-group="squadron">
+            <div class="cinema-feature-info">
+              <div class="feat-header">
+                <img class="feat-icon" src="/assets/portfolio/icons/p03_squadron_rush_android_icon.png" alt="Squadron Rush" width="60" height="60" loading="lazy">
+                <div>
+                  <h3 class="feat-title">Squadron Rush</h3>
+                  <div class="feat-meta">v1.0.6 · iOS · Android</div>
+                </div>
+              </div>
+              <p class="feat-desc" data-home-i18n="p.squadron">좌우로 피하고 관문을 골라 드론 편대를 키우는 아케이드 슈터입니다.</p>
+              <div class="stage-cta-row">
+                <a class="btn-store btn-store--primary" href="https://apps.apple.com/us/app/squadron-rush/id6833396629" target="_blank" rel="noopener noreferrer" data-home-i18n="btn.appstore">App Store</a>
+                <a class="btn-store" href="https://play.google.com/store/apps/details?id=io.purpleship.squadronrush" target="_blank" rel="noopener noreferrer" data-home-i18n="btn.googleplay">Google Play</a>
+              </div>
+              <span class="stage-switcher-label" data-home-i18n="c.reel_hint">화면을 클릭해 플레이 장면 전환</span>
+            </div>
+
+            <div class="reel-stage">
+              <div>
+                <div class="reel-main-box">
+                  <img data-reel-main src="/assets/portfolio/screenshots/p03_squadron_rush_android_shot1.png" alt="Squadron Rush neon gate gameplay screenshot" width="333" height="592" loading="lazy">
+                </div>
+                <div class="reel-caption" data-reel-caption data-home-i18n="s.sr1">관문 선택 · x2 / -1 아케이드 돌파</div>
+              </div>
+              <div class="reel-thumbs">
+                <button type="button" class="reel-thumb is-active" data-reel-thumb data-shot-src="/assets/portfolio/screenshots/p03_squadron_rush_android_shot1.png" data-shot-alt="Squadron Rush neon gate gameplay screenshot" data-shot-cap="s.sr1" aria-pressed="true" aria-label="Squadron Rush scene 1">
+                  <img src="/assets/portfolio/screenshots/p03_squadron_rush_android_shot1.png" alt="Squadron Rush scene 1" width="333" height="592" loading="lazy">
+                </button>
+                <button type="button" class="reel-thumb" data-reel-thumb data-shot-src="/assets/portfolio/screenshots/p03_squadron_rush_android_shot2.png" data-shot-alt="Squadron Rush growing drone swarm screenshot" data-shot-cap="s.sr2" aria-pressed="false" aria-label="Squadron Rush scene 2">
+                  <img src="/assets/portfolio/screenshots/p03_squadron_rush_android_shot2.png" alt="Squadron Rush scene 2" width="333" height="592" loading="lazy">
+                </button>
+                <button type="button" class="reel-thumb" data-reel-thumb data-shot-src="/assets/portfolio/screenshots/p03_squadron_rush_android_shot3.png" data-shot-alt="Squadron Rush upgraded bullet barrage screenshot" data-shot-cap="s.sr3" aria-pressed="false" aria-label="Squadron Rush scene 3">
+                  <img src="/assets/portfolio/screenshots/p03_squadron_rush_android_shot3.png" alt="Squadron Rush scene 3" width="333" height="592" loading="lazy">
+                </button>
+                <button type="button" class="reel-thumb" data-reel-thumb data-shot-src="/assets/portfolio/screenshots/p03_squadron_rush_android_shot4.png" data-shot-alt="Squadron Rush campaign boss battle screenshot" data-shot-cap="s.sr4" aria-pressed="false" aria-label="Squadron Rush scene 4">
+                  <img src="/assets/portfolio/screenshots/p03_squadron_rush_android_shot4.png" alt="Squadron Rush scene 4" width="333" height="592" loading="lazy">
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="cinema-feature cinema-feature--reverse" style="--feat-glow: rgba(245, 158, 11, 0.22);" data-reel-group="mural">
+            <div class="reel-stage">
+              <div>
+                <div class="reel-main-box">
+                  <img data-reel-main src="/assets/portfolio/screenshots/p04_mural_meow_android_shot1.png" alt="Mural Meow big alley cat mural screenshot" width="333" height="592" loading="lazy">
+                </div>
+                <div class="reel-caption" data-reel-caption data-home-i18n="s.mm1">골목 벽화 복원 · 대형 고양이 픽셀 아트</div>
+              </div>
+              <div class="reel-thumbs">
+                <button type="button" class="reel-thumb is-active" data-reel-thumb data-shot-src="/assets/portfolio/screenshots/p04_mural_meow_android_shot1.png" data-shot-alt="Mural Meow big alley cat mural screenshot" data-shot-cap="s.mm1" aria-pressed="true" aria-label="Mural Meow scene 1">
+                  <img src="/assets/portfolio/screenshots/p04_mural_meow_android_shot1.png" alt="Mural Meow scene 1" width="333" height="592" loading="lazy">
+                </button>
+                <button type="button" class="reel-thumb" data-reel-thumb data-shot-src="/assets/portfolio/screenshots/p04_mural_meow_android_shot2.png" data-shot-alt="Mural Meow mid-paint puzzle screenshot" data-shot-cap="s.mm2" aria-pressed="false" aria-label="Mural Meow scene 2">
+                  <img src="/assets/portfolio/screenshots/p04_mural_meow_android_shot2.png" alt="Mural Meow scene 2" width="333" height="592" loading="lazy">
+                </button>
+                <button type="button" class="reel-thumb" data-reel-thumb data-shot-src="/assets/portfolio/screenshots/p04_mural_meow_android_shot4.png" data-shot-alt="Mural Meow boosters screenshot" data-shot-cap="s.mm4" aria-pressed="false" aria-label="Mural Meow scene 3">
+                  <img src="/assets/portfolio/screenshots/p04_mural_meow_android_shot4.png" alt="Mural Meow scene 3" width="333" height="592" loading="lazy">
+                </button>
+                <button type="button" class="reel-thumb" data-reel-thumb data-shot-src="/assets/portfolio/screenshots/p04_mural_meow_android_shot5.png" data-shot-alt="Mural Meow restored mural clear screenshot" data-shot-cap="s.mm5" aria-pressed="false" aria-label="Mural Meow scene 4">
+                  <img src="/assets/portfolio/screenshots/p04_mural_meow_android_shot5.png" alt="Mural Meow scene 4" width="333" height="592" loading="lazy">
+                </button>
+              </div>
+            </div>
+
+            <div class="cinema-feature-info">
+              <div class="feat-header">
+                <img class="feat-icon" src="/assets/portfolio/icons/p04_mural_meow_android_icon.png" alt="Mural Meow" width="60" height="60" loading="lazy">
+                <div>
+                  <h3 class="feat-title">Mural Meow</h3>
+                  <div class="feat-meta">v1.0.0 · iOS · Android</div>
+                </div>
+              </div>
+              <p class="feat-desc" data-home-i18n="p.mural">고양이가 나갈 순서를 정해 바랜 골목 벽화를 한 줄씩 복원하는 픽셀 퍼즐입니다.</p>
+              <div class="stage-cta-row">
+                <a class="btn-store btn-store--primary" href="https://apps.apple.com/us/app/mural-meow/id6839172663" target="_blank" rel="noopener noreferrer" data-home-i18n="btn.appstore">App Store</a>
+                <a class="btn-store" href="https://play.google.com/store/apps/details?id=io.purpleship.muralmeow" target="_blank" rel="noopener noreferrer" data-home-i18n="btn.googleplay">Google Play</a>
+              </div>
+              <span class="stage-switcher-label" data-home-i18n="c.reel_hint">화면을 클릭해 플레이 장면 전환</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="act-section" id="act-apps">
+      <div class="c-wrap">
+        <div class="act-head">
+          <div>
+            <span class="act-kicker" data-home-i18n="c.act2_kicker">ACT 02 · EXPLORATION &amp; DAILY APPS · iOS &amp; ANDROID</span>
+            <h2 class="act-h2" data-home-i18n="c.act2_h2">일상을 기록하는 스튜디오 앱</h2>
+          </div>
+          <p class="act-sub" data-home-i18n="c.act2_sub">Movit과 Stampit의 전용 제품 페이지(/movit/, /stampit/)와 양대 스토어 설치 경로를 유지합니다.</p>
+        </div>
+
+        <div class="apps-duo-grid">
+          <article class="app-cinema-card" style="--feat-glow: rgba(16, 185, 129, 0.22);">
+            <div class="feat-header">
+              <img class="feat-icon" src="/assets/portfolio/icons/p01_movit_android_icon.png" alt="Movit" width="60" height="60" loading="lazy">
+              <div>
+                <h3 class="feat-title">Movit</h3>
+                <div class="feat-meta">v3.0.90 · iOS · Android</div>
+              </div>
+            </div>
+            <p class="feat-desc" data-home-i18n="p.movit">걸어간 곳을 밝혀 나만의 탐험 지도를 완성하는 지도 앱입니다.</p>
+            <div class="app-paired-shots">
+              <div class="shot-card"><img src="/assets/portfolio/screenshots/p01_movit_android_shot5.png" alt="Movit glowing walk map screenshot" width="273" height="592" loading="lazy"></div>
+              <div class="shot-card"><img src="/assets/portfolio/screenshots/p01_movit_android_shot6.png" alt="Movit illuminated city map screenshot" width="273" height="592" loading="lazy"></div>
+              <div class="shot-card"><img src="/assets/portfolio/screenshots/p01_movit_android_shot1.png" alt="Movit draws your world screenshot" width="273" height="592" loading="lazy"></div>
+            </div>
+            <div class="stage-cta-row">
+              <a class="btn-store btn-store--ghost" href="/movit/" data-home-i18n="btn.movit_detail">Movit 상세 페이지</a>
+              <a class="btn-store" href="https://apps.apple.com/us/app/movit-light-your-path/id6747708096" target="_blank" rel="noopener noreferrer" data-home-i18n="btn.appstore">App Store</a>
+              <a class="btn-store" href="https://play.google.com/store/apps/details?id=com.purpleship.projectf" target="_blank" rel="noopener noreferrer" data-home-i18n="btn.googleplay">Google Play</a>
+            </div>
+          </article>
+
+          <article class="app-cinema-card" style="--feat-glow: rgba(192, 132, 252, 0.22);">
+            <div class="feat-header">
+              <img class="feat-icon" src="/assets/portfolio/icons/p02_stampit_android_icon.png" alt="Stampit" width="60" height="60" loading="lazy">
+              <div>
+                <h3 class="feat-title">Stampit</h3>
+                <div class="feat-meta">v1.0.17 · iOS · Android</div>
+              </div>
+            </div>
+            <p class="feat-desc" data-home-i18n="p.stampit">이용권을 쓸 때마다 남은 횟수를 한 번의 탭으로 기록합니다.</p>
+            <div class="app-paired-shots">
+              <div class="shot-card"><img src="/assets/portfolio/screenshots/p02_stampit_android_shot1.png" alt="Stampit track easily screenshot" width="273" height="592" loading="lazy"></div>
+              <div class="shot-card"><img src="/assets/portfolio/screenshots/p02_stampit_android_shot3.png" alt="Stampit stamp counter board screenshot" width="273" height="592" loading="lazy"></div>
+              <div class="shot-card"><img src="/assets/portfolio/screenshots/p02_stampit_android_shot4.png" alt="Stampit completed stamps screenshot" width="273" height="592" loading="lazy"></div>
+            </div>
+            <div class="stage-cta-row">
+              <a class="btn-store btn-store--ghost" href="/stampit/" data-home-i18n="btn.stampit_detail">Stampit 상세 페이지</a>
+              <a class="btn-store" href="https://apps.apple.com/us/app/stampit-easy-counts/id6753583567" target="_blank" rel="noopener noreferrer" data-home-i18n="btn.appstore">App Store</a>
+              <a class="btn-store" href="https://play.google.com/store/apps/details?id=io.purpleship.stampit" target="_blank" rel="noopener noreferrer" data-home-i18n="btn.googleplay">Google Play</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="act-section" id="act-android">
+      <div class="c-wrap">
+        <div class="act-head">
+          <div>
+            <span class="act-kicker" data-home-i18n="c.act3_kicker">ACT 03 · ANDROID ORIGINALS</span>
+            <h2 class="act-h2" data-home-i18n="c.act3_h2">Android 전용 오리지널 작품</h2>
+          </div>
+          <p class="act-sub" data-home-i18n="c.act3_sub">Google Play 공식 게시작 2종 — Android 단독 출시작입니다.</p>
+        </div>
+
+        <div class="apps-duo-grid">
+          <article class="app-cinema-card" style="--feat-glow: rgba(56, 189, 248, 0.18);">
+            <div class="feat-header">
+              <img class="feat-icon" src="/assets/portfolio/icons/p05_lifecodex_android_icon.png" alt="LifeCodex" width="60" height="60" loading="lazy">
+              <div>
+                <h3 class="feat-title">LifeCodex</h3>
+                <div class="feat-meta">v0.1.9 · Android</div>
+              </div>
+            </div>
+            <p class="feat-desc" data-home-i18n="p.lifecodex">일상의 휴대폰 사용 습관 속에서 픽셀 도감을 하나씩 채웁니다.</p>
+            <div class="app-paired-shots app-paired-shots--two">
+              <div class="shot-card"><img src="/assets/portfolio/screenshots/p05_lifecodex_android_shot1.png" alt="LifeCodex achievement unlocked screenshot" width="333" height="592" loading="lazy"></div>
+              <div class="shot-card"><img src="/assets/portfolio/screenshots/p05_lifecodex_android_shot2.png" alt="LifeCodex pixel codex grid screenshot" width="333" height="592" loading="lazy"></div>
+            </div>
+            <div class="stage-cta-row">
+              <a class="btn-store btn-store--primary" href="https://play.google.com/store/apps/details?id=io.purpleship.lifecodex" target="_blank" rel="noopener noreferrer" data-home-i18n="btn.googleplay">Google Play</a>
+            </div>
+          </article>
+
+          <article class="app-cinema-card" style="--feat-glow: rgba(232, 121, 249, 0.22);">
+            <div class="feat-header">
+              <img class="feat-icon" src="/assets/portfolio/icons/p06_im_rich_android_icon.png" alt="I'm Rich" width="60" height="60" loading="lazy">
+              <div>
+                <h3 class="feat-title">I'm Rich</h3>
+                <div class="feat-meta">v1.0.2 · Android</div>
+              </div>
+            </div>
+            <p class="feat-desc" data-home-i18n="p.imrich">가상의 Flex 기록을 쌓고 글로벌 순위를 비교합니다.</p>
+            <div class="app-paired-shots app-paired-shots--two">
+              <div class="shot-card"><img src="/assets/portfolio/screenshots/p06_im_rich_android_shot1.png" alt="I'm Rich global Flex ranking podium screenshot" width="333" height="592" loading="lazy"></div>
+              <div class="shot-card"><img src="/assets/portfolio/screenshots/p06_im_rich_android_shot3.png" alt="I'm Rich country flags grid screenshot" width="333" height="592" loading="lazy"></div>
+            </div>
+            <div class="stage-cta-row">
+              <a class="btn-store btn-store--primary" href="https://play.google.com/store/apps/details?id=io.purpleship.imrich" target="_blank" rel="noopener noreferrer" data-home-i18n="btn.googleplay">Google Play</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="act-section" id="lab">
+      <div class="c-wrap">
+        <span class="anchor-alias" id="sec2"></span>
+        <div class="lab-panel">
+          <div>
+            <span class="act-kicker" data-home-i18n="c.lab_badge">LAB · 개발 중 (IN DEVELOPMENT)</span>
+            <h2 class="act-h2" data-home-i18n="c.lab_h2">다음 항해를 준비하는 실험실</h2>
+            <p class="act-sub" style="margin-top: 12px;" data-home-i18n="c.lab_body">스토어 공식 출시작 6종과 엄격히 분리된 공간입니다. 공개 승인을 받은 실험 프로토타입만 개발 중 상태로 안내하며 미출시 작품에는 스토어 배지나 추정 출시일을 표기하지 않습니다.</p>
+          </div>
+          <ul class="lab-rules">
+            <li data-home-i18n="c.lab_r1">공식 출시작 6종 집계 및 쇼케이스와 완전 분리</li>
+            <li data-home-i18n="c.lab_r2">공개 승인된 스튜디오 실험작만 개발 중 상태로 표시</li>
+            <li data-home-i18n="c.lab_r3">미출시 프로젝트 스토어 버튼·허위 수치 표기 금지</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="c-footer">
+    <span class="anchor-alias" id="sec3"></span>
+    <div class="footer-inner">
+      <div>
+        <a href="/" class="nav-brand" aria-label="Purpleship">
+          <svg class="brand-mark-svg" viewBox="0 0 512 512" aria-hidden="true">
+            <rect width="512" height="512" rx="112" fill="#13082C"/>
+            <path d="M 128.5 417 L 128.5 192 C 128.5 151 154 125.5 195 125.5 L 294 125.5 C 352 125.5 381.5 155 381.5 212.5 C 381.5 270 352 299.5 294 299.5 L 183 299.5" fill="none" stroke="#A78BFA" stroke-width="64" stroke-linecap="butt" stroke-linejoin="round"/>
+            <path d="M 256.3 173.5 Q 258.5 169.5 260.7 173.5 C 267 192 278 202.5 300 209.8 Q 304.5 212.5 300 215.2 C 278 222.5 267 233 260.7 251.5 Q 258.5 255.5 256.3 251.5 C 250 233 239 222.5 217 215.2 Q 212.5 212.5 217 209.8 C 239 202.5 250 192 256.3 173.5 Z" fill="#FFFFFF"/>
+          </svg>
+          <span class="brand-text">Purpleship</span>
+        </a>
+        <p class="footer-brand-p" data-home-i18n="f.brand_desc">독창적인 앱과 게임을 직접 만들고 출시하는 독립 스튜디오입니다.</p>
+        <p class="footer-meta-p"><span data-i18n="footer.contact" data-linkify>문의: captain@purpleship.io</span></p>
+        <p class="footer-meta-p"><span data-i18n="footer.copyright">© 2025 Purpleship. All rights reserved.</span> · <span data-home-i18n="f.langs_note">11개 언어 지원 (Auto / RTL)</span></p>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-home-i18n="f.col_products">Products &amp; Support</h3>
+        <div class="footer-links">
+          <a href="/movit/" data-i18n="navMenu.movit">Movit</a>
+          <a href="/stampit/" data-i18n="navMenu.stampit">Stampit</a>
+          <a href="/support/" data-i18n="navMenu.support">고객 지원</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-home-i18n="f.col_legal">Legal &amp; Policy</h3>
+        <div class="footer-links">
+          <a href="/privacy/" data-i18n="footer.privacy">개인정보처리방침</a>
+          <a href="/terms/" data-i18n="footer.termsConditions">이용약관</a>
+          <a href="/refund/" data-i18n="navMenu.refund">환불정책</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

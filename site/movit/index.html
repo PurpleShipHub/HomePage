@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr" data-i18n-title="hero.title hero.subtitle" data-i18n-description="hero.description">
+<head>
+  <meta charset="UTF-8"/>
+  <!-- Google Search Console 인증 -->
+  <meta name="google-site-verification" content="1eG1L01j77M2NxyvMBdswaAxv22ujS5eBKwEgviGg40" />
+  <!-- SEO 메타 태그 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Movit - 탐험 기반 지도 앱. GPS를 통해 검은 영역을 밝혀나가며 자신만의 탐험 기록을 만드는 혁신적인 모바일 애플리케이션입니다.">
+  <meta name="keywords" content="Movit, 탐험 앱, 지도 앱, GPS 추적, 개인정보 보호, 모바일 앱, 탐험 기록, 위치 추적">
+  <meta name="author" content="Purpleship">
+  <link rel="canonical" href="https://purpleship.io/movit/">
+
+  <!-- Open Graph 태그 -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Purpleship">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="Movit - 탐험 기반 지도 앱">
+  <meta property="og:description" content="GPS를 통해 검은 영역을 밝혀나가며 자신만의 탐험 기록을 만드는 혁신적인 모바일 애플리케이션">
+  <meta property="og:url" content="https://purpleship.io/movit/">
+  <meta property="og:image" content="https://purpleship.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Purpleship 대표 이미지">
+
+  <!-- Twitter 카드 -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Movit - 탐험 기반 지도 앱">
+  <meta name="twitter:description" content="GPS를 통해 검은 영역을 밝혀나가며 자신만의 탐험 기록을 만드는 혁신적인 모바일 애플리케이션">
+  <meta name="twitter:image" content="https://purpleship.io/images/og-image.png">
+  <meta name="twitter:image:alt" content="Purpleship 대표 이미지">
+
+  <!-- 파비콘 -->
+  <link rel="icon" href="../images/ic_movit_512_alpha.png">
+
+  <!-- 구조화된 데이터 (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Movit",
+    "description": "탐험 기반 지도 생성 모바일 애플리케이션",
+    "applicationCategory": "MapApplication",
+    "operatingSystem": "Android, iOS",
+    "sameAs": [
+      "https://play.google.com/store/apps/details?id=com.purpleship.projectf",
+      "https://apps.apple.com/us/app/id6747708096"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "KRW"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Purpleship",
+      "url": "https://purpleship.io/"
+    }
+  }
+  </script>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PQGB9Q3SNE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PQGB9Q3SNE');
+  </script>
+
+  <title>Movit - 탐험 기반 지도 앱</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/common.css">
+  <script src="/locales/i18n-loader.js" defer></script>
+  <script src="/scripts/common.js" defer></script>
+  <script src="/pulse.js" defer></script>
+
+  <style>
+    body { --page-accent: var(--movit-accent); --page-accent-ink: var(--movit-accent-ink); }
+
+    /* Shimmer animation */
+    @keyframes textShimmer {
+      0% { background-position: -200% center; }
+      100% { background-position: 200% center; }
+    }
+
+    .feature-icon {
+      background: rgba(16, 185, 129, 0.1);
+      border-color: rgba(16, 185, 129, 0.15);
+      transition: var(--transition-smooth);
+    }
+
+    .feature-icon:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 24px rgba(16, 185, 129, 0.175), 0 0 48px rgba(16, 185, 129, 0.07);
+    }
+
+    /* Hero 2-column */
+    .hero-layout {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-3xl);
+      max-width: 1000px;
+      width: 100%;
+    }
+
+    .hero-icon-area {
+      flex: 0 0 auto;
+    }
+
+    .app-icon-container {
+      width: 220px;
+      height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--surface-glass);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--surface-glass-border);
+      transition: var(--transition-smooth);
+    }
+
+    .app-icon-container:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 24px rgba(139, 92, 246, 0.105), 0 0 40px rgba(139, 92, 246, 0.07);
+      border-color: rgba(16, 185, 129, 0.4);
+    }
+
+    .app-icon {
+      width: 180px;
+      height: 180px;
+      filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.3));
+    }
+
+    .hero-text {
+      flex: 1;
+      text-align: start;
+    }
+
+    .hero-text h1 {
+      font-size: clamp(3rem, 8vw, 5rem);
+      font-weight: 900;
+      background: linear-gradient(135deg, var(--text-primary) 0%, rgba(240, 240, 240, 0.6) 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      margin-bottom: var(--space-sm);
+      animation: textShimmer 8s linear infinite;
+    }
+
+    .hero-text .subtitle {
+      font-size: clamp(1.15rem, 2.5vw, 1.5rem);
+      font-weight: 400;
+      color: var(--movit-accent);
+      margin-bottom: var(--space-lg);
+      text-shadow: none;
+    }
+
+    .hero-text p {
+      font-size: clamp(1rem, 2vw, 1.15rem);
+      color: var(--text-secondary);
+      line-height: 1.8;
+      text-shadow: none;
+      text-align: start;
+      max-width: 500px;
+      margin-bottom: 0;
+    }
+
+    /* Features */
+    #features h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: var(--space-2xl);
+      letter-spacing: -0.03em;
+    }
+
+    /* Download full-width banner */
+    #download {
+      min-height: auto;
+      padding: var(--space-3xl) var(--space-lg);
+    }
+
+    #download h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: var(--space-md);
+      letter-spacing: -0.04em;
+    }
+
+    #download > p {
+      font-size: clamp(0.95rem, 2vw, 1.1rem);
+      color: var(--text-secondary);
+      text-shadow: none;
+      margin-bottom: var(--space-lg);
+      max-width: 600px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-layout {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--space-xl);
+      }
+
+      .hero-text { text-align: center; width: 100%; }
+      .hero-text p { text-align: center; max-width: 100%; }
+
+      .app-icon-container {
+        width: 160px;
+        height: 160px;
+      }
+
+      .app-icon {
+        width: 130px;
+        height: 130px;
+      }
+    }
+  </style>
+</head>
+<body data-i18n-app="movit">
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+  <!-- Navigation -->
+  <nav class="main-nav">
+    <div class="nav-container">
+      <a href="../" class="nav-brand">
+        <img src="../images/ic_movit_512_alpha.png" alt="Movit" class="brand-icon" width="32" height="32">
+        <span class="brand-text" data-i18n="title">Movit</span>
+      </a>
+      <nav class="nav-menu nav-menu--app">
+        <a href="../" class="nav-link-home" data-i18n="nav.home">홈</a>
+        <a href="#download" class="nav-install" data-i18n="nav.download">설치</a>
+      </nav>
+      <div class="language-selector">
+        <button type="button" class="lang-button" id="langBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu">🌐 <span id="langLabel">Auto</span></button>
+        <div class="lang-menu" id="langMenu" role="menu" aria-labelledby="langBtn" hidden>
+          <button data-lang="auto">🌐 Auto</button>
+          <button data-lang="ko">🇰🇷 한국어</button>
+          <button data-lang="en">🇺🇸 English</button>
+          <button data-lang="zh">🇨🇳 中文</button>
+          <button data-lang="ja">🇯🇵 日本語</button>
+          <button data-lang="es">🇪🇸 Español</button>
+          <button data-lang="fr">🇫🇷 Français</button>
+          <button data-lang="de">🇩🇪 Deutsch</button>
+          <button data-lang="ru">🇷🇺 Русский</button>
+          <button data-lang="ar">🇸🇦 العربية</button>
+          <button data-lang="hi">🇮🇳 हिन्दी</button>
+          <button data-lang="vi">🇻🇳 Tiếng Việt</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div class="section" id="hero">
+    <div class="hero-layout">
+      <div class="hero-icon-area">
+        <div class="app-icon-container sda-scale-reveal">
+          <img src="../images/ic_movit_512_alpha.png" alt="Movit App Icon" class="app-icon" width="180" height="180">
+        </div>
+      </div>
+      <div class="hero-text">
+        <h1 class="sda-fade-right sda-delay-1" data-i18n="hero.title">Movit</h1>
+        <div class="subtitle sda-fade-right sda-delay-2" data-i18n="hero.subtitle">탐험 기반 지도 앱</div>
+        <p class="sda-fade-right sda-delay-3" data-i18n="hero.description">실제 세계를 탐험하며 자신만의 지도를 만들어가는 혁신적인 모바일 애플리케이션입니다. GPS를 통해 검은 영역으로 덮인 지도를 밝혀나가며, 당신이 어디를 탐험했는지 기록합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <div class="section" id="features">
+    <h2 class="sda-text-reveal" data-i18n="features.title">주요 기능</h2>
+    <div class="features-grid">
+      <div class="feature-card sda-card-enter sda-delay-1">
+        <span class="feature-icon">🗺️</span>
+        <h3 class="feature-title" data-i18n="features.exploration.title">탐험 기반 지도 생성</h3>
+        <p class="feature-description" data-i18n="features.exploration.description">GPS를 활용하여 실제로 방문한 장소만 지도에서 밝혀집니다. 당신만의 고유한 탐험 지도를 만들어보세요.</p>
+      </div>
+      <div class="feature-card sda-card-enter sda-delay-2">
+        <span class="feature-icon">📍</span>
+        <h3 class="feature-title" data-i18n="features.tracking.title">실시간 위치 추적</h3>
+        <p class="feature-description" data-i18n="features.tracking.description">정확한 GPS 위치 추적으로 탐험한 영역을 실시간으로 해제합니다. 모든 발걸음이 기록됩니다.</p>
+      </div>
+      <div class="feature-card sda-card-enter sda-delay-3">
+        <span class="feature-icon">🔒</span>
+        <h3 class="feature-title" data-i18n="features.privacy.title">이동 기록은 내 기기에</h3>
+        <p class="feature-description" data-i18n="features.privacy.description">위치와 이동 기록은 사용자 기기에 저장되며 Purpleship 서버로 업로드되지 않습니다. Purpleship 통계 서버에는 하루 한 번 앱 사용 통계(무작위 설치 식별자, 앱 버전, 운영체제 등)만 전송됩니다. 선택적 Google Drive 백업과 지도·광고 서비스의 정보 처리는 개인정보처리방침에서 확인할 수 있습니다.</p>
+      </div>
+      <div class="feature-card sda-card-enter sda-delay-4">
+        <span class="feature-icon">📊</span>
+        <h3 class="feature-title" data-i18n="features.record.title">개인 탐험 기록</h3>
+        <p class="feature-description" data-i18n="features.record.description">탐험한 거리, 시간, 새로 발견한 영역 등을 상세히 기록하고 통계로 확인할 수 있습니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Download -->
+  <div class="section" id="download">
+    <h2 class="sda-text-reveal" data-i18n="download.title">지금 설치하세요</h2>
+    <p class="sda-fade-up sda-delay-1" data-i18n="download.description">Android와 iOS에서 지금 바로 Movit을 설치하여 탐험을 시작하세요!</p>
+    <div class="download-buttons sda-scale-reveal sda-delay-2">
+      <a class="download-btn" data-i18n="download.android" href="https://play.google.com/store/apps/details?id=com.purpleship.projectf" target="_blank" rel="noopener noreferrer">Android 설치</a>
+      <a class="download-btn" data-i18n="download.ios" href="https://apps.apple.com/us/app/id6747708096" target="_blank" rel="noopener noreferrer">iOS 설치</a>
+    </div>
+  </div>
+
+  <footer>
+    <p><span data-i18n="footer.copyright">© 2025 Purpleship. All rights reserved.</span></p>
+    <p><span data-i18n="footer.contact" data-linkify>문의: captain@purpleship.io</span></p>
+    <p><a href="/privacy/" data-i18n="footer.privacy">개인정보처리방침</a></p>
+    <p><a href="/terms/" data-i18n="footer.termsConditions">이용약관</a></p>
+  </footer>
+
+  <!-- WebGL 배경 · 내비게이션 · 언어 메뉴 · 번역 초기화: /scripts/common.js (앱 네임스페이스: body[data-i18n-app]) -->
+</body>
+</html>

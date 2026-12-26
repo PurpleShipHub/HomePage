@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr" data-i18n-title="termsPage.title" data-i18n-description="termsPage.subtitle">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Purpleship 이용약관 - 서비스 이용에 관한 약관입니다.">
+  <meta name="author" content="Purpleship">
+  <link rel="canonical" href="https://purpleship.io/terms/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Purpleship">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="Purpleship - 이용약관">
+  <meta property="og:description" content="Purpleship 서비스 이용약관">
+  <meta property="og:url" content="https://purpleship.io/terms/">
+  <meta property="og:image" content="https://purpleship.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Purpleship 대표 이미지">
+
+  <!-- Twitter 카드 -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Purpleship - 이용약관">
+  <meta name="twitter:description" content="Purpleship 서비스 이용약관">
+  <meta name="twitter:image" content="https://purpleship.io/images/og-image.png">
+  <meta name="twitter:image:alt" content="Purpleship 대표 이미지">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PQGB9Q3SNE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PQGB9Q3SNE');
+  </script>
+  <base href="/">
+  <title>이용약관 - Purpleship</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/common.css">
+  <script src="/locales/i18n-loader.js" defer></script>
+  <script src="/scripts/common.js" defer></script>
+  <style>
+    body { --page-accent: var(--brand-purple-light); }
+    main { max-width: 900px; margin: 0 auto; padding: 120px 28px 64px; position: relative; z-index: 2; }
+    .page-header { text-align: center; margin-bottom: var(--space-2xl); }
+    .page-header h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 900; background: linear-gradient(135deg, var(--text-primary) 0%, var(--brand-purple-light) 100%); background-size: 200% auto; -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: -0.05em; margin-bottom: var(--space-md); }
+    .page-header .subtitle { color: var(--text-secondary); font-size: 1rem; line-height: 1.7; max-width: 650px; margin: 0 auto var(--space-sm); }
+    .page-header .meta { color: var(--text-muted); font-size: 0.85rem; }
+    .legal-card { background: var(--surface-glass); border: 1px solid var(--surface-glass-border); border-radius: var(--radius-lg); padding: var(--space-2xl); position: relative; }
+    .legal-section { margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: 1px solid var(--surface-glass-border); }
+    .legal-section h2 { font-size: 1.1rem; color: var(--brand-purple-light); margin-bottom: var(--space-md); letter-spacing: -0.03em; }
+    .legal-section p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; margin-bottom: var(--space-sm); }
+    .legal-section ul { padding-inline-start: 20px; margin: var(--space-sm) 0; }
+    .legal-section li { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.7; margin: var(--space-xs) 0; }
+    .legal-footer { margin-top: var(--space-2xl); text-align: center; }
+    .legal-footer a { color: var(--brand-purple-light); text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: var(--transition-smooth); }
+    .legal-footer a:hover { color: var(--text-primary); }
+    @media (max-width: 768px) { main { padding: 100px 16px 40px; } .legal-card { padding: var(--space-xl) var(--space-lg); } }
+  </style>
+</head>
+<body>
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+  <!-- Navigation -->
+  <nav class="main-nav">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <span style="font-size:1.375rem;">🚀</span>
+        <span class="brand-text">Purpleship</span>
+      </div>
+      <nav class="nav-menu">
+        <a href="/privacy/" data-i18n="nav.privacy">개인정보처리방침</a>
+        <a href="/terms/" aria-current="page" data-i18n="nav.terms">이용약관</a>
+        <a href="/refund/" data-i18n="nav.refund">환불정책</a>
+        <a href="/support/" data-i18n="nav.support">고객 지원</a>
+      </nav>
+      <button type="button" class="nav-burger" aria-label="메뉴" data-i18n-aria-label="a11y.menu" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+      <div class="nav-actions">
+        <div class="language-selector">
+          <button type="button" class="lang-button" id="langBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu">🌐 <span id="langLabel">Auto</span></button>
+          <div class="lang-menu" id="langMenu" role="menu" aria-labelledby="langBtn" hidden>
+            <button data-lang="auto">🌐 Auto</button>
+            <button data-lang="ko">🇰🇷 한국어</button>
+            <button data-lang="en">🇺🇸 English</button>
+            <button data-lang="zh">🇨🇳 中文</button>
+            <button data-lang="ja">🇯🇵 日本語</button>
+            <button data-lang="es">🇪🇸 Español</button>
+            <button data-lang="fr">🇫🇷 Français</button>
+            <button data-lang="de">🇩🇪 Deutsch</button>
+            <button data-lang="ru">🇷🇺 Русский</button>
+            <button data-lang="ar">🇸🇦 العربية</button>
+            <button data-lang="hi">🇮🇳 हिन्दी</button>
+            <button data-lang="vi">🇻🇳 Tiếng Việt</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <nav id="mobileMenu" class="mobile-menu" hidden>
+    <a href="/privacy/" data-i18n="nav.privacy">개인정보처리방침</a>
+    <a href="/terms/" aria-current="page" data-i18n="nav.terms">이용약관</a>
+    <a href="/refund/" data-i18n="nav.refund">환불정책</a>
+    <a href="/support/" data-i18n="nav.support">고객 지원</a>
+  </nav>
+
+  <main data-linkify>
+    <div class="page-header">
+      <h1 data-i18n="termsPage.title">Purpleship 이용약관</h1>
+      <p class="subtitle" data-i18n="termsPage.subtitle">Purpleship 웹사이트 및 관련 서비스 이용에 관한 약관입니다.</p>
+      <p class="meta" data-i18n="termsPage.effectiveDate">시행일: 2025년 12월 15일</p>
+    </div>
+
+    <div class="legal-card">
+      <!-- 1. 사업자 정보 -->
+      <div class="legal-section" style="margin-top:0; padding-top:0; border-top:none;">
+        <h2 data-i18n="termsPage.section1.title">1. 사업자 정보</h2>
+        <ul>
+          <li data-i18n="termsPage.section1.li1">법적 상호(Legal business name): Purpleship</li>
+          <li data-i18n="termsPage.section1.li2">문의: captain@purpleship.io</li>
+          <li data-i18n="termsPage.section1.li3">웹사이트: purpleship.io</li>
+        </ul>
+      </div>
+
+      <!-- 2. 약관의 적용 -->
+      <div class="legal-section">
+        <h2 data-i18n="termsPage.section2.title">2. 약관의 적용</h2>
+        <p data-i18n="termsPage.section2.p1">본 약관은 Purpleship(이하 “회사”)가 제공하는 웹사이트 및 관련 서비스에 적용됩니다. 서비스별 결제/가상재화 등 별도의 약관이 있는 경우, 해당 약관이 우선 적용될 수 있습니다.</p>
+      </div>
+
+      <!-- 3. 이용자의 의무 -->
+      <div class="legal-section">
+        <h2 data-i18n="termsPage.section3.title">3. 이용자의 의무</h2>
+        <ul>
+          <li data-i18n="termsPage.section3.li1">관련 법령 및 본 약관을 준수해야 합니다.</li>
+          <li data-i18n="termsPage.section3.li2">서비스의 보안/안정성을 훼손하는 행위(부정접근, 리버스엔지니어링, 악용 등)를 해서는 안 됩니다.</li>
+        </ul>
+      </div>
+
+      <!-- 4. 지식재산권 -->
+      <div class="legal-section">
+        <h2 data-i18n="termsPage.section4.title">4. 지식재산권</h2>
+        <p data-i18n="termsPage.section4.p1">웹사이트 및 서비스에 포함된 콘텐츠와 소프트웨어에 대한 권리는 회사 또는 정당한 권리자에게 귀속됩니다.</p>
+      </div>
+
+      <!-- 5. 면책 및 책임 제한 -->
+      <div class="legal-section">
+        <h2 data-i18n="termsPage.section5.title">5. 면책 및 책임 제한</h2>
+        <p data-i18n="termsPage.section5.p1">회사는 관련 법령이 허용하는 범위 내에서 간접손해, 특별손해 등에 대해 책임을 제한할 수 있습니다. 서비스는 “있는 그대로” 제공될 수 있습니다.</p>
+      </div>
+
+      <!-- 6. 약관 변경 -->
+      <div class="legal-section">
+        <h2 data-i18n="termsPage.section6.title">6. 약관 변경</h2>
+        <p data-i18n="termsPage.section6.p1">회사는 법령 또는 서비스 변경에 따라 본 약관을 개정할 수 있으며, 중요한 변경은 합리적인 기간 전에 공지합니다.</p>
+      </div>
+
+      <!-- 7. 유료 서비스 및 결제 -->
+      <div class="legal-section">
+        <h2 data-i18n="termsPage.section7.title">7. 유료 서비스 및 결제</h2>
+        <p data-i18n="termsPage.section7.p1">본 섹션은 Purpleship이 제공하는 유료 서비스에 공통으로 적용되는 기본 원칙을 정합니다.</p>
+        <ul>
+          <li data-i18n="termsPage.section7.li1">결제는 신뢰할 수 있는 제3자 결제 서비스 제공업체를 통해 처리됩니다.</li>
+          <li><a href="/refund/" style="color: var(--brand-purple-light); text-decoration: underline;" data-i18n="termsPage.section7.li2">환불 정책은 별도의 환불정책 페이지를 참조하세요.</a></li>
+          <li data-i18n="termsPage.section7.li3">각 서비스의 구체적인 구매 조건, 가상재화, 제공 내용 등은 해당 서비스의 구매 약관이 본 약관에 우선하여 적용됩니다.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="legal-footer">
+      <a href="/" data-i18n="termsPage.backToHome">← 홈으로 돌아가기</a>
+    </div>
+  </main>
+
+  <!-- WebGL 배경 · 내비게이션 · 언어 메뉴 · 링크화 · 번역 초기화: /scripts/common.js -->
+</body>
+</html>

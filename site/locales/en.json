@@ -1,0 +1,503 @@
+{
+  "title": "Purpleship",
+  "a11y": {
+    "menu": "Menu"
+  },
+  "nav": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "refund": "Refund Policy",
+    "support": "Support"
+  },
+  "navMenu": {
+    "movit": "Movit",
+    "stampit": "Stampit"
+  },
+  "products": {
+    "title": "Our Products",
+    "learnMore": "Learn more",
+    "movitSummary": "Explore the real world and create your own personal map.",
+    "stampitSummary": "Manage prepaid memberships, coupons, and vouchers smartly."
+  },
+  "description": {
+    "line1": "We are an organization that discovers and develops apps that don't exist in the world.",
+    "line2": "Finding infinite ideas from the universe,",
+    "line3": "We aim to create something that doesn't exist yet."
+  },
+  "movit": {
+    "title": "Movit",
+    "nav": {
+      "home": "Home",
+      "download": "Install"
+    },
+    "hero": {
+      "title": "Movit",
+      "subtitle": "Exploration-Based Map App",
+      "description": "An innovative mobile application that lets you explore the real world and create your own personal map. Using GPS, you illuminate dark areas on the map and record where you've been on your adventures."
+    },
+    "features": {
+      "title": "Key Features",
+      "exploration": {
+        "title": "Exploration-Based Map Creation",
+        "description": "Using GPS, only the places you actually visit are revealed on the map. Create your own unique exploration map."
+      },
+      "tracking": {
+        "title": "Real-Time Location Tracking",
+        "description": "Precise GPS location tracking unlocks explored areas in real-time. Every step you take is recorded."
+      },
+      "privacy": {
+        "title": "Your Routes Stay on Your Device",
+        "description": "Your location and movement records are stored on your device and are not uploaded to Purpleship servers. Only app usage statistics (a random install identifier, the app version, the operating system, etc.) are sent to Purpleship's statistics server once a day. How the optional Google Drive backup and the map and ad services handle data is explained in the Privacy Policy."
+      },
+      "record": {
+        "title": "Personal Exploration Records",
+        "description": "Detailed records of explored distance, time, and newly discovered areas with comprehensive statistics."
+      }
+    },
+    "download": {
+      "title": "Install Now",
+      "description": "Install Movit on Android and iOS today to start your exploration!",
+      "android": "Install for Android",
+      "ios": "Install for iOS"
+    },
+    "footer": {
+      "copyright": "© 2025 Purpleship. All rights reserved.",
+      "contact": "Contact: captain@purpleship.io",
+      "privacy": "Privacy Policy",
+      "termsConditions": "Terms & Conditions"
+    }
+  },
+  "vision": {
+    "title": "Our Vision",
+    "line1": "Through innovative ideas and technology,",
+    "line2": "Purpleship aims to create services that break existing frameworks.",
+    "line3": "By implementing apps that only existed in imagination,",
+    "line4": "Our goal is to provide new experiences."
+  },
+  "join": {
+    "title": "Join Us",
+    "line1": "Our exploration is just beginning.",
+    "line2": "Contact us if you want to explore the unknown universe together.",
+    "line3": "We welcome those who are passionate about discovering new worlds.",
+    "passionate": "Send collaboration proposals or ideas to captain@purpleship.io."
+  },
+  "donation": "Make a Donation",
+  "footer": {
+    "copyright": "© 2025 Purpleship. All rights reserved.",
+    "contact": "Contact: captain@purpleship.io",
+    "privacy": "Privacy Policy",
+    "termsConditions": "Terms & Conditions"
+  },
+  "stampit": {
+    "title": "Stampit",
+    "nav": {
+      "home": "Home",
+      "download": "Install"
+    },
+    "hero": {
+      "title": "Stampit",
+      "subtitle": "Membership Management App",
+      "description": "A smart mobile application for easily managing prepaid memberships, coupons, and vouchers with limited uses. Manage your complex memberships systematically in one place and never miss tracking your remaining uses."
+    },
+    "features": {
+      "title": "Key Features",
+      "register": {
+        "title": "Register & Manage Memberships",
+        "description": "Easily register and manage prepaid memberships, vouchers, and coupons in one place."
+      },
+      "check": {
+        "title": "Usage Tracking",
+        "description": "Simply check off each visit to record usage and see your remaining count in real-time."
+      },
+      "remaining": {
+        "title": "Check Remaining Uses",
+        "description": "View remaining uses for each membership at a glance, so you never get confused."
+      },
+      "integration": {
+        "title": "Unified Management",
+        "description": "Manage various types of memberships and vouchers conveniently in one integrated app."
+      },
+      "expiry": {
+        "title": "Expiry Notifications",
+        "description": "Receive alerts as expiration dates approach, so you never miss using your memberships."
+      },
+      "history": {
+        "title": "Usage History",
+        "description": "Check records of when you used which membership and analyze your usage patterns."
+      }
+    },
+    "download": {
+      "title": "Install Now",
+      "description": "Install Stampit on Android and iOS today to start managing your memberships smarter!",
+      "android": "Install for Android",
+      "ios": "Install for iOS"
+    },
+    "footer": {
+      "copyright": "© 2025 Purpleship. All rights reserved.",
+      "contact": "Contact: captain@purpleship.io",
+      "privacy": "Privacy Policy",
+      "termsConditions": "Terms & Conditions"
+    }
+  },
+  "privacyPage": {
+    "title": "Purpleship Privacy Policy",
+    "subtitle": "Privacy policy regarding the collection, use, and management of personal information for Purpleship services.",
+    "effectiveDate": "Effective date: December 13, 2026 (last updated: December 20, 2026)",
+    "backToHome": "← Back to Home",
+    "section1": {
+      "title": "1. Scope and Basic Principles",
+      "scope": "This Privacy Policy applies in common to all mobile apps, games and web services provided by Purpleship (the “Company”), including the purpleship.io website. The services currently covered, and how this policy applies to each of them, are shown in the table in section 8.",
+      "principle": "The Company processes only the minimum information needed to provide its services. Sections 2 to 7 apply to every service. Differences between services (whether advertising, in-app purchases and usage statistics apply, and any service-specific exceptions) are stated only in the table and exceptions in section 8. Anything not stated separately in section 8 follows the common provisions.",
+      "children": "The Company does not knowingly collect personal information from children under 14. If it learns that such information has been processed, it will promptly destroy any it holds (such as inquiry emails) and explain how to delete data left on the device or with Google or other providers. Where a service has a specific intended audience, it is stated in section 8."
+    },
+    "section2": {
+      "title": "2. Information Collected and Purpose of Use (General)",
+      "lead": "The information the Company processes, and the purposes for which it is used, are set out below. Each item applies only to services that use the feature concerned; which services they are is shown in the table in section 8."
+    },
+    "common": {
+      "local": {
+        "title": "2.1 On-device storage and backups",
+        "p1": "The Company's apps and games have no Purpleship account, sign-up or login. Data you enter or that an app creates (for example, membership and stamp records, notes, movement records, game progress and settings, and purchase-confirmation data) is stored only on your device by default and is not sent to the Company's servers. It is deleted from the device when you delete the app or clear its data. Because the Company does not hold this data, it cannot access or delete it on your behalf.",
+        "p2": "If you use a backup you choose (such as Movit's Google Drive backup) or one turned on in your device (Android's Google account backup, or an iCloud or computer backup on iOS), app data may be stored in your own account or on your own computer. These backups are not sent to the Company; the backup provider's privacy policy (Google, Apple, etc.) and your backup settings apply. Backups may remain after you delete the app, so delete them in the relevant service's settings if needed. How each app is backed up is stated in section 8.",
+        "p3": "Where an app asks for a device permission such as location or notifications, the permission is used only for that feature, and you can refuse or withdraw it at any time in your device settings. Processing of location data is described in the Movit exceptions in section 8."
+      },
+      "stats": {
+        "title": "2.2 App usage statistics (Purpleship Pulse)",
+        "p1": "To understand how each version is used, apps that send usage statistics (see the table in section 8) send the following once per UTC day, on days the app is opened, to Purpleship's statistics server (run on Cloudflare Workers and D1): a fixed value identifying the app, a random install identifier created on first launch (not derived from device or account information, and not linked to your name, contact details or advertising ID), the app version, the operating system family, the platform (Android/iOS) and a data-format version. Test builds that are not production releases also send a build-environment label. Data stored in the app (membership and stamp records, movement records and GPS coordinates, notes, game progress and play records, etc.), advertising identifiers and account information are not sent.",
+        "p2": "The statistics server does not store your IP address. Instead, as a daily record for each install identifier, it stores the country code determined from the connecting IP address and a device type derived from the app's fixed identification string.",
+        "p3": "The install identifier is deleted from the device when you delete the app or clear its data. However, for apps whose data may be included in device backups (see section 8), the identifier may carry over to a new device restored from a backup. Daily records on the server are kept while the statistics purpose continues and are destroyed without delay once the purpose is achieved, such as when the service ends. For each app, these statistics apply from the version that includes this transmission."
+      },
+      "ads": {
+        "title": "2.3 Advertising (Google AdMob and UMP)",
+        "p1": "Apps that show ads (see the table in section 8) display ads through Google LLC's Google Mobile Ads SDK (AdMob) and manage ad consent through the Google User Messaging Platform (UMP), except the Movit Android app, which does not use UMP (see the Movit exceptions in section 8). The ad formats (banner, interstitial, rewarded) vary by app and are listed in section 8. Rewarded ads play only when you choose to watch them, and in apps that sell ad removal, buying it turns off banner and interstitial ads.",
+        "p2": "When an ad is requested, the following is sent to Google: app- or developer-scoped device identifiers such as the advertising ID (Android) and app set ID; device information (which may include mobile network type and carrier information); IP address (which may be used to estimate approximate location); ad interaction data such as impressions, video views and taps; and diagnostic data such as errors and performance of the app and the ad SDK. On iOS, the advertising identifier (IDFA) is added only if you allow tracking in the App Tracking Transparency (ATT) prompt; apps that do not show the ATT prompt do not provide the IDFA. The purposes are serving ads, measuring and analysing ad performance, fraud prevention, and diagnosing and improving the ad SDK. Processing of each item depends on device settings, consent status and Google's ad processing. The Company does not use this advertising data for its own marketing or to promote other apps.",
+        "p3": "The app uses UMP to check whether consent is required; where it is (for example, in the EEA or the UK), it shows a consent form and requests ads only once UMP allows ad requests (except the Movit Android app; see the Movit exceptions in section 8). When UMP requires a privacy options entry point, you can reopen it from the app's settings screen or menu to change your choices. Users who have bought ad removal may not be shown the consent form.",
+        "refuse": "How to refuse, and the effect: (1) On Android, resetting or deleting the advertising ID in the device settings limits personalized ads (after deletion the app receives a string of zeros instead of the ID). (2) On iOS, choosing ‘Ask App Not to Track’ in the ATT prompt, or turning off tracking for the app in Settings > Privacy & Security > Tracking, stops the IDFA from being provided. (3) Where consent applies, you can decline or change your choices in the privacy options. Even then, some data, such as the IP address, device information and diagnostic data, may still be sent when ads are requested, and the app remains usable. (4) Uninstalling the app stops all transmission.",
+        "sources": "Overseas transfers are described in section 4. Sources: Google, Google Mobile Ads SDK data disclosure (https://developers.google.com/admob/android/privacy/play-data-disclosure); GMA Next-Gen SDK data disclosure (https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure); How Google uses information from sites or apps that use our services (https://policies.google.com/technologies/partner-sites); Google Play, Advertising ID (https://support.google.com/googleplay/android-developer/answer/6048248). Google processes the data under the Google Privacy Policy (https://policies.google.com/privacy)."
+      },
+      "iap": {
+        "title": "2.4 In-app purchases (Apple App Store and Google Play)",
+        "p1": "Apps that sell paid items (see the table in section 8) use Apple App Store in-app purchase on iOS and Google Play billing on Android. Apple or Google processes payments and collects payment-method information directly; the Company does not receive card numbers or other payment-method information. To confirm purchases, deliver and restore items and handle refunds, the Company receives and processes the purchase-confirmation information provided by the store, such as the order or transaction ID, the item purchased, and the purchase date, time and status. The app stores the purchase status, such as whether an item is owned, on the device (the items each app stores are listed in section 8), and restoring purchases from the store re-checks this information. Payment and order records are kept by Apple or Google, and the refund procedure is described in the Refund Policy (https://purpleship.io/refund/)."
+      },
+      "web": {
+        "title": "2.5 Website usage statistics (purpleship.io)",
+        "dates": "Posted: December 13, 2026 · Google Analytics applies to the whole website; Pulse web statistics apply to the Home, Movit and Stampit pages",
+        "ga": "The website uses Google Analytics 4 (Google LLC; uses cookies) to collect access records, browser and OS information and service usage such as page views, for statistics and service improvement. Pseudonymization such as IP anonymization is applied, and individuals are not directly identified. You can refuse or delete cookies in your browser settings, or use the Google Analytics opt-out browser add-on (https://tools.google.com/dlpage/gaoptout); the website remains usable either way.",
+        "pulse": "Separately, the Home, Movit and Stampit pages use Purpleship's own statistics script (pulse.js). On your first visit it creates a random identifier (a UUID, not derived from device or account information, and not linked to your name, contact details or advertising ID) and stores it in your browser's localStorage (key: purpleship:pulse:install_id), not in a cookie, together with the date of the last send attempt (UTC) so that it sends only once a day. After that, at most once per UTC day, it sends this identifier, a fixed value identifying the website, the site version string, the operating system family detected in the browser (android/ios/windows/macos/linux/other), the platform value (web) and a data-format version to Purpleship's statistics server (pulse-api.purpleshiphub.workers.dev). If browser storage is unavailable, nothing is sent.",
+        "server": "The statistics server is operated, and records are kept, on the same basis as in 2.2. For web statistics, as a daily record for each identifier, it stores the country code determined from the IP address, together with the browser family, the device type (mobile/tablet/desktop) and whether the page was opened in an in-app webview, as inferred from the request's User-Agent header; neither the IP address nor the raw User-Agent is stored. Traffic from automated crawlers is excluded, and page contents, URLs visited, names and email addresses are not collected. Clearing your browser's site data (localStorage) removes the identifier; a new one is created if you visit again."
+      },
+      "support": {
+        "title": "2.6 Inquiries and error information",
+        "inquiry": "Customer inquiries: the name, email address and inquiry content received through inquiry channels such as email (including any app version, device information or screenshots you send with it) are used to respond to inquiries and handle disputes.",
+        "techLog": "Technical logs: information for stability analysis, such as error logs and device information (model, OS version, etc.). Apps that use a crash-reporting tool (see section 8) send the error details and time, device model, OS version, app version and a crash-reporting installation identifier to the tool's provider when the app crashes or encounters an error."
+      }
+    },
+    "section3": {
+      "title": "3. Retention and Use Period of Personal Information",
+      "li1": "Data is retained only for the minimum period required by law or internal policy and is promptly destroyed thereafter.",
+      "li2": "Information that the law requires to be kept for a set period is kept for the period required by that law and then destroyed.",
+      "inquiry": "Customer inquiry records: kept for 3 years after resolution as records of consumer complaints or dispute handling, then destroyed (Enforcement Decree of the Act on Consumer Protection in Electronic Commerce, Article 6(1)4).",
+      "purchase": "Purchase verification and refund records (2.4): records of contracts or order withdrawals and of payment and supply of goods are kept for 5 years, and records of consumer complaints or dispute resolution for 3 years, then destroyed (Enforcement Decree of the Act on Consumer Protection in Electronic Commerce, Article 6(1)2–4).",
+      "device": "Service data stored on the device: not held by the Company; it is deleted from the device when you delete the app or clear its data. Backups follow your backup settings (2.1).",
+      "stats": "Usage statistics records (2.2 and 2.5): kept while the statistics purpose continues and destroyed without delay once the purpose is achieved, such as when the service ends.",
+      "external": "Information kept by external providers: advertising data is retained by Google under its retention policy (https://policies.google.com/technologies/retention), crash reports under Firebase's policies, and payment and order records by Apple or Google under their policies."
+    },
+    "section4": {
+      "title": "4. Third-Party Provision and International Transfer",
+      "p1": "In principle, the Company does not provide users' personal information to third parties. However, it may be provided exceptionally in the following cases:",
+      "li1": "When the user has given explicit prior consent",
+      "li2": "When there is a legal basis or a lawful request from investigative authorities",
+      "transferIntro": "The Company transfers personal information overseas for processing and storage as set out below. Processing and storage outsourced because it is needed to provide the services (performance of the contract with you), namely Cloudflare, Firebase Crashlytics, Google Analytics, MapTiler and ad delivery through Google AdMob, are transferred by disclosing the transfer details in this policy (Article 28-8(1)3 of the Personal Information Protection Act). Transfers to Google AdMob for personalized advertising take place, in regions where consent is required (for example, the EEA and the UK), only if you consent in the UMP consent form; if you do not consent, only ads that are not personalized are requested (except the Movit Android app, which does not use UMP; see the Movit exceptions in section 8). On iOS, the advertising identifier (IDFA) is provided only if you allow tracking in the ATT prompt. App-specific exceptions are given in section 8. The data is sent over the network while you use the services. If you do not want a transfer, you can use the refusal method given for it; in that case you may not be able to use the feature concerned.",
+      "google": "Google LLC (United States; privacy inquiries: https://support.google.com/policies/contact/general_privacy_form) — advertising (2.3): the items are the ad-request data listed in 2.3 (device identifiers, device information, IP address, ad interaction data, diagnostic data, and the IDFA on iOS if you allow tracking); the purposes are serving, measuring and analysing ads, fraud prevention, and diagnosing and improving the ad SDK. The data is sent when ads are requested while you use an app that shows ads, and is retained under Google's policies (https://policies.google.com/technologies/retention). How to refuse, and the effect, are described in 2.3.",
+      "googleAnalytics": "Google LLC (United States; privacy inquiries: https://support.google.com/policies/contact/general_privacy_form) — website analytics (2.5, Google Analytics 4): the items are the Google Analytics cookie identifier, usage such as page views, browser and OS information, and the connecting IP address (pseudonymized); the purpose is website usage statistics and service improvement. The data is sent when you visit the website and is retained according to the Google Analytics data-retention settings and Google's policies. How to refuse is described in 2.5.",
+      "firebase": "Google LLC (United States; privacy inquiries: https://support.google.com/policies/contact/general_privacy_form) — app crash reporting (2.6, Firebase Crashlytics, for the apps indicated in section 8): the items are the error details and time, device model, OS version, app version and a crash-reporting installation identifier; the purpose is analysing app errors and improving stability. The data is sent after the app crashes or encounters an error and is retained under Firebase's policies (https://firebase.google.com/support/privacy). Uninstalling the app stops the transmission, but you can then no longer use the app.",
+      "cloudflare": "Cloudflare, Inc. (United States; privacy inquiries: privacyquestions@cloudflare.com; privacy policy: https://www.cloudflare.com/privacypolicy/) — operation of the usage statistics server (2.2 and 2.5, Cloudflare Workers and D1): the items are the statistics data listed in 2.2 and 2.5 (install identifier or web identifier, app or website identifier, app or site version, operating system family, platform, data-format version, and the build-environment label of test builds), the country code and device type stored by the server (for the website, also the browser family and whether an in-app webview was used), and the connecting IP address used to determine the country code (not stored); the purpose is operating the usage statistics server for Purpleship's apps and website. The data is sent at most once a day, on days an app is opened or the website is visited; it is processed at Cloudflare global network edge locations close to you and stored in a Cloudflare D1 database located in the Asia-Pacific (APAC) region. It is kept while the statistics purpose continues and destroyed without delay once the purpose is achieved, such as when the service ends. Uninstalling an app stops its usage statistics, but you can then no longer use the app. On the website, blocking site data storage (localStorage) in your browser stops the web statistics, and you can still use the website.",
+      "maptiler": "MapTiler AG (Zugerstrasse 22, 6314 Unterägeri, Switzerland; privacy inquiries: support@maptiler.com; privacy policy: https://www.maptiler.com/privacy-policy/) — Movit map display (Movit exceptions in section 8): the items are the tile coordinates and zoom level of the map area being displayed (which may correspond to your current location), your IP address and an app identification string; the purpose is delivering the requested map images. The data is sent when Movit displays the map and is retained under MapTiler's policies. If you do not want this transfer, you need to uninstall Movit; the map feature is then unavailable.",
+      "userBackup": "Backups you choose yourself (such as Movit's Google Drive backup) and device backups are sent to your own account; the Company does not receive or transfer that information (2.1)."
+    },
+    "section5": {
+      "title": "5. Outsourcing of Personal Information Processing",
+      "p1": "We may outsource work to external parties to maintain service quality, and we impose security, re-outsourcing restrictions, and management/supervision obligations on contractors.",
+      "li1": "Service usage analysis: Google LLC (Google Analytics)",
+      "ads": "Ad serving, ad measurement and fraud prevention (apps that show ads; see section 8): Google LLC (Google AdMob)",
+      "crash": "App crash reporting (apps indicated in section 8): Google LLC (Firebase Crashlytics)",
+      "li5": "Operation of the website and app usage statistics server: Cloudflare, Inc. (Cloudflare Workers and D1)",
+      "maptiler": "Map tile delivery for Movit: MapTiler AG (Switzerland)",
+      "transferNote": "Details of outsourced processing that takes place overseas are given in section 4."
+    },
+    "section6": {
+      "title": "6. User Rights and How to Exercise Them",
+      "p1": "Users may exercise the following rights at any time, and the Company will take action without delay.",
+      "li1": "Withdrawal of consent: You can change or withdraw permissions such as location and notifications through service or device settings at any time.",
+      "li2": "Request for access, correction, deletion, or suspension: You can request from the Company or manage directly through provided screens/settings.",
+      "li3": "Filing for remedy through personal information protection centers, dispute resolution committees, etc."
+    },
+    "section7": {
+      "title": "7. Security Measures",
+      "p1": "The Company takes the following measures to ensure the safety of personal information:",
+      "li1": "Minimizing access rights and managing access records",
+      "li2": "Encryption and key management for transmission and storage",
+      "li3": "Regular security patches and vulnerability checks",
+      "li4": "Training and inspection for personal information handlers"
+    },
+    "services": {
+      "title": "8. Service-Specific Application and Exceptions",
+      "intro": "The table below shows which of the common items in section 2 apply to each service, together with service-specific exceptions. Anything not stated in the table or the exceptions follows the common provisions in sections 2 to 7. New services will be added to this table.",
+      "caption": "What applies to each service",
+      "col": {
+        "service": "Service",
+        "platform": "Platform",
+        "ads": "Ads (AdMob/UMP, 2.3)",
+        "iap": "In-app purchases (2.4)",
+        "stats": "Usage statistics (Pulse, 2.2)",
+        "notes": "Stored data and exceptions"
+      },
+      "value": {
+        "none": "None",
+        "applied": "Yes",
+        "androidIos": "Android, iOS",
+        "android": "Android",
+        "mobile": "Mobile app",
+        "web": "Web",
+        "stores": "App Store, Google Play",
+        "googlePlay": "Google Play"
+      },
+      "stampit": {
+        "name": "Stampit (membership management)",
+        "notes": "On the device: store and membership names, stamp and visit records, notification settings. Backups: may be included in your device backup (Android Google account backup, iOS iCloud backup, etc.). Crash reporting: Firebase Crashlytics (2.6)."
+      },
+      "movit": {
+        "name": "Movit (movement records)",
+        "ads": "Yes (banner, rewarded · no UMP on Android)",
+        "notes": "Location data, optional Google Drive backup, MapTiler maps and ads: see ‘Movit exceptions’ below. Android automatic backup is not used. On iOS, app data may be included in iCloud or computer backups. Crash reporting: Firebase Crashlytics (2.6)."
+      },
+      "qnote": {
+        "name": "Qnote (notes/checklists)",
+        "notes": "On the device: notes, checklists, tags, attachments, etc. Backups: saved to your personal cloud or exported as files if you choose."
+      },
+      "roboescape": {
+        "name": "RoboEscape (stealth escape game)",
+        "ads": "Yes (interstitial, rewarded)",
+        "notes": "For users aged 16 and over. On the device: game progress, settings and purchase-confirmation data (product ID, time granted and a SHA-256 hash of the purchase token). Android automatic backup is not used, so data is deleted with the app. Through the basic phone state permission (READ_BASIC_PHONE_STATE) declared by the ad SDK, the mobile network type and carrier information may be read (phone numbers and call content are not read)."
+      },
+      "squadronrush": {
+        "name": "Squadron Rush (shooting game)",
+        "ads": "Yes (banner, interstitial, rewarded)",
+        "notes": "For a general audience (not directed at children). On the device: stage progress and stars, coins, best score, skins, purchase flags, sound settings. May be included in your Android Google account backup. On iOS the app does not show the ATT prompt, so the IDFA is not provided."
+      },
+      "muralmeow": {
+        "name": "Mural Meow (puzzle game)",
+        "ads": "Yes (interstitial, rewarded; non-personalized only)",
+        "notes": "For a general audience (not directed at children). Every ad request is sent as non-personalized (npa=1). On the device: stage progress, sound and language settings, ad-removal purchase status. May be included in your Android Google account backup or your iOS iCloud or computer backup. On iOS the app does not show the ATT prompt, so the IDFA is not provided."
+      },
+      "wordwithceo": {
+        "name": "WordWithCEO (A Word with the CEO, game)",
+        "notes": "Paid app (one-time purchase). App purchase and payment are processed by Apple/Google; store order info may be checked for refund requests (Sections 2.4 and 3 apply). No ads, in-app purchases or third-party analytics SDKs. For a general audience (not directed at children). On the device: game progress, cleared floors and achievements, sound, haptics and language settings. May be included in your Android Google account backup or your iOS iCloud or computer backup. On iOS the app does not show the ATT prompt, so the IDFA is not provided."
+      },
+      "web": {
+        "name": "purpleship.io website",
+        "stats": "Web statistics (2.5)",
+        "notes": "Google Analytics 4 (cookies) and Pulse web statistics (localStorage): see 2.5."
+      },
+      "others": "For Stampit, Qnote, RoboEscape, Squadron Rush, Mural Meow and WordWithCEO, only the common provisions in sections 2 to 7 apply beyond what is stated in the table.",
+      "movitDetail": {
+        "title": "Movit exceptions",
+        "location": "Location data: When you enable route recording, Movit accesses precise location data, including while the app is closed or not in use, and collects and uses it on your device to create movement routes and exploration records. Location data is stored only on your device and is not sent to or collected on the Company's servers. Location (including background) and notification permissions are used only for route recording and notifications; collection stops when you stop recording from the app menu or withdraw the permissions in your device settings.",
+        "backup": "Optional Google Drive backup: Only when you explicitly request it, a backup file of your movement records is sent to your own Google Drive account. The app requests only the scopes for Google Drive's app-specific folder (drive.appdata) and for files the app creates or opens (drive.file); the backup file is not sent to the Company.",
+        "map": "Map display — MapTiler: Movit displays the map with map tiles fetched from MapTiler's servers. For this, the tile coordinates and zoom level of the map area being displayed, your IP address and an app identification string are sent to MapTiler (section 4); the map area may correspond to your current location. The app does not upload your stored movement record files to MapTiler. Any other third-party SDKs used for map or location features are also subject to their providers' policies.",
+        "ads": "Ads: Movit shows banner ads and rewarded ads that play only when you choose to watch them (Android and iOS). The Android app does not show a UMP consent form, so you can limit personalized ads with refusal method (1) in 2.3 (resetting or deleting the advertising ID). Consent management on iOS follows the additional notice for iOS below. The app does not put GPS coordinates or stored movement records directly into ad requests.",
+        "ios": "Additional notice for iOS: On iOS the app requests “While Using the App” location permission; while recording, it uses background location updates and the system location indicator. Ads are Google AdMob banner ads and optional rewarded ads. If you allow tracking when the app first asks, the advertising identifier (IDFA) is provided to Google; choosing ‘Ask App Not to Track’, or turning off tracking for Movit in iOS Settings > Privacy & Security > Tracking, stops the IDFA from being provided. If UMP requires privacy options, you can reopen them from the app menu."
+      }
+    },
+    "section9": {
+      "title": "9. Privacy Officer",
+      "officer": "Privacy Officer: 김현우 (Representative)",
+      "contact": "Contact: captain@purpleship.io",
+      "report": "For reports or advice about infringement of personal information, contact:",
+      "agency1": "Personal Information Infringement Report Center (KISA): 118 (no area code) / privacy.kisa.or.kr",
+      "agency2": "Personal Information Dispute Mediation Committee: 1833-6972 (no area code) / www.kopico.go.kr",
+      "agency3": "Supreme Prosecutors' Office: 1301 (no area code) / www.spo.go.kr",
+      "agency4": "Korean National Police Agency, Cyber Crime Reporting System: 182 (no area code) / ecrm.police.go.kr"
+    },
+    "section10": {
+      "title": "10. Privacy Policy Changes and Notices",
+      "p1": "When laws, service content, or internal policies change, we will notify you of the changes 7 days before implementation through website notice or in-service notification.",
+      "p2": "After this policy takes effect, any change that significantly affects users' rights (such as new items collected, a change of purpose, or a new third-party provision or overseas transfer) will be announced 30 days before that change takes effect.",
+      "correction": "Notwithstanding the first and second paragraphs of this section, a revision that adds no new processing items or purposes and no new third-party provision or overseas transfer, but only supplements or corrects the description of processing already taking place or reorganizes this policy, takes effect on the date it is posted, and its content is recorded in the revision history."
+    },
+    "history": {
+      "title": "11. Revision History",
+      "li1": "Effective February 7, 2025: common privacy policy",
+      "li2": "Effective October 14, 2026: revised Additional notice for Movit on iOS (location history, map display, advertising and consent management)",
+      "li3": "Posted October 15, 2026: additional notice on Movit app usage statistics (Android and iOS)",
+      "li4": "Posted October 26 and 29, 2026: RoboEscape section added",
+      "li5": "Effective November 10, 2026: policy revision",
+      "li6": "Posted November 14, 2026: Squadron Rush section added",
+      "li7": "Posted November 27, 2026: Mural Meow section added",
+      "li8": "Posted December 11, 2026: additional notice on Mural Meow, Squadron Rush and RoboEscape app usage statistics",
+      "li9": "Posted December 11, 2026: additional notice on Stampit app usage statistics",
+      "li10": "Posted December 13, 2026: website usage statistics (purpleship.io) notice added; scope paragraph updated",
+      "li11": "Effective December 13, 2026: consolidated revision. Service-by-service notices were reorganized into the common provisions in section 2 and the table in section 8, and the disclosure of processing that was already taking place was supplemented and corrected (no new items collected, purposes or overseas transfers were added): crash reporting (Firebase Crashlytics) stated for Stampit and Movit; Cloudflare, Google Analytics, Firebase Crashlytics and MapTiler, with their contact details, listed as overseas transfers in section 4; MapTiler added to the processors in section 5; Movit's advertising and backup descriptions corrected; usage-statistics items corrected; in-app purchase processing information supplemented",
+      "li12": "Posted December 20, 2026: WordWithCEO section added, with notice of its app usage statistics (Purpleship Pulse, 2.2)"
+    }
+  },
+  "termsPage": {
+    "title": "Purpleship Terms & Conditions",
+    "subtitle": "These terms govern the use of the Purpleship website and related services.",
+    "effectiveDate": "Effective date: Dec 15, 2025",
+    "backToHome": "← Back to Home",
+    "section1": {
+      "title": "1. Business Information",
+      "li1": "Legal business name: Purpleship",
+      "li2": "Contact: captain@purpleship.io",
+      "li3": "Website: purpleship.io"
+    },
+    "section2": {
+      "title": "2. Scope",
+      "p1": "These terms apply to the Purpleship website and related services. If service-specific terms (e.g., payments/virtual currency) exist, those terms may take precedence."
+    },
+    "section3": {
+      "title": "3. User Responsibilities",
+      "li1": "You must comply with applicable laws and these terms.",
+      "li2": "You must not harm the security or stability of the service (unauthorized access, reverse engineering, abuse, etc.)."
+    },
+    "section4": {
+      "title": "4. Intellectual Property",
+      "p1": "Rights to the website, content, and software belong to Purpleship or the rightful owners."
+    },
+    "section5": {
+      "title": "5. Disclaimer and Limitation of Liability",
+      "p1": "To the extent permitted by law, we may limit liability for indirect or consequential damages. The service may be provided “as is”."
+    },
+    "section6": {
+      "title": "6. Changes to These Terms",
+      "p1": "We may revise these terms due to legal or service changes and will provide reasonable prior notice for material updates."
+    },
+    "section7": {
+      "title": "7. Paid Services and Payment",
+      "p1": "This section sets forth the basic principles that apply commonly to paid services provided by Purpleship.",
+      "li1": "Payments are processed through trusted third-party payment service providers.",
+      "li2": "For refund policies, please refer to the separate Refund Policy page.",
+      "li3": "Specific purchase terms, virtual currency, and provision details for each service are governed by that service's purchase terms, which take precedence over these terms."
+    }
+  },
+  "refundPage": {
+    "title": "Purpleship Refund Policy",
+    "subtitle": "Refund rules for paid items (in-app purchases) in Purpleship apps, and how to request a refund.",
+    "effectiveDate": "Effective date: December 13, 2026 (also the date last updated)",
+    "backToHome": "← Back to Home",
+    "section1": {
+      "title": "1. Scope and Refunds by Purchase Channel",
+      "scope": "This policy applies to paid items (in-app purchases) in the apps and games provided by Purpleship. The Company does not currently take payments directly on its website; paid items are sold only through the Apple App Store or Google Play. The store where you made the purchase processes the payment, and the refund procedure differs by store, as set out below.",
+      "li1": "Apple App Store purchases (in-app purchases on iOS): only Apple can refund App Store purchases; the Company cannot issue these refunds itself. Please request a refund through Apple's Report a Problem page (https://reportaproblem.apple.com). Whether a refund is granted, and how long it takes, follows Apple's policies.",
+      "li2": "Google Play purchases (in-app purchases on Android): please first request a refund through Google Play Help (https://support.google.com/googleplay/answer/2479637) in accordance with Google Play's refund policy. The Company can also refund Google Play purchases through the Google Play Console, so if you send your request to the Company directly, it will check your order information and review and process the request.",
+      "note": "We recommend requesting a refund from the store where you made the purchase first. If the store's process does not resolve the issue, or if you want to ask the Company directly to refund a Google Play purchase, please contact captain@purpleship.io with your order information. The Company does not have access to card numbers or other payment-method information.",
+      "transition": "Purchases paid for on the website before December 13, 2026 are subject to the refund policy in effect at the time of purchase (including the right to request a refund within 14 days of purchase without giving a reason); for details, please contact captain@purpleship.io."
+    },
+    "criteria": {
+      "title": "2. Refund Criteria",
+      "p1": "Whether a refund is available, the time limit for requesting it and how long it takes are governed by the refund policy of the store where you bought the item (Apple or Google) and by applicable law. When the Company reviews a refund request for a Google Play purchase directly, it also decides on the basis of Google Play's policies and applicable law."
+    },
+    "section3": {
+      "title": "3. When to Let Us Know as Well",
+      "lead": "In the following cases, if you let the Company know alongside the store's process, it will help to check and resolve the issue:",
+      "li1": "Non-delivery or mis-delivery due to our fault",
+      "li2": "Valid reasons such as duplicate charges or payment errors",
+      "li3": "When refunds are required by applicable law"
+    },
+    "limits": {
+      "title": "4. Limitations for Digital Content",
+      "li1": "Digital content such as ad removal is delivered and applied as soon as it is purchased, so withdrawal may be limited to the extent permitted by applicable law. Whether a refund is given is governed by the store's policy."
+    },
+    "section5": {
+      "title": "5. How to Request a Refund",
+      "intro": "Please request a refund using the method for your purchase channel:",
+      "li3": "App Store and Google Play purchases: Please use the refund process of the respective store described in section 1 above.",
+      "contact": "If the store's process does not resolve the issue, or if you want to ask the Company directly to refund a Google Play purchase, email captain@purpleship.io with the app name, the store you bought from, the order number (the order ID on your Apple receipt or your Google Play order number), the purchase date and a description of the problem. Do not send card numbers or other payment-method information.",
+      "response": "We will let you know the outcome within a reasonable period after receiving your request. Store refund processing times may vary by store and payment method."
+    },
+    "history": {
+      "title": "6. Revision History",
+      "li1": "Effective January 10, 2026: refund policy",
+      "li2": "Effective December 13, 2026: reorganized around Apple App Store and Google Play in-app purchases following the end of payments on the website"
+    }
+  },
+  "supportPage": {
+    "title": "Purpleship Support",
+    "subtitle": "Questions, bug reports, deletion requests and refund information for Purpleship apps, all in one place.",
+    "lastUpdated": "Last updated: Dec 13, 2026",
+    "backToHome": "← Back to Home",
+    "contact": {
+      "title": "1. Contact Us",
+      "p1": "If you have a question or run into a problem while using one of our apps, please email us at the address below.",
+      "emailLabel": "Email",
+      "subject": "Please include the app name in the subject line (for example, “[Squadron Rush] Question”).",
+      "reply": "We will review your message and reply by email within a reasonable time."
+    },
+    "bug": {
+      "title": "2. What to Include in a Bug Report",
+      "intro": "Including the following information with your bug report helps us look into the problem.",
+      "li1": "App name",
+      "li2": "App version (shown on the app's store listing, and also on the app's settings screen if the app displays it there)",
+      "li3": "Device model",
+      "li4": "Operating system version (Android or iOS)",
+      "li5": "The language and country you use",
+      "li6": "What you did before the problem occurred, step by step",
+      "li7": "What you expected to happen and what actually happened",
+      "li8": "The date and time the problem occurred",
+      "li9": "A screenshot or screen recording, if possible",
+      "warning": "Please do not send passwords or other sensitive personal information."
+    },
+    "deletion": {
+      "title": "3. Data Deletion Requests",
+      "intro": "How data is deleted depends on where it is stored. Deleting an app removes the data stored on the device, but personal cloud and device backups, information processed by the ad provider, records on Purpleship's statistics server, inquiry emails and payment records are handled separately, as described below.",
+      "p1": "Data stored on your device: Movit's location and movement records, Stampit's membership and stamp records, Qnote's notes, and game progress in RoboEscape, Squadron Rush and Mural Meow are stored only on your device and are not sent to Purpleship servers. They are deleted from the device when you delete the app or clear its data. Because the Company does not hold this data, we cannot delete it on your behalf.",
+      "backup": "Personal cloud and device backups: Backups you choose to make (Movit's Google Drive backup, Qnote's personal cloud storage or file export) and backups turned on in your device (the Android Google account backup for Stampit, Squadron Rush and Mural Meow, and the iCloud or computer backup for Stampit, Mural Meow and Movit) are stored in your own account or on your own computer and are not sent to Purpleship. Stampit has no file backup feature of its own; its app data may be included in your device backup. Backups may remain after you delete the app, so please delete them yourself in Google Drive, iCloud or your device's backup settings. RoboEscape and Movit do not use Android automatic backup. How each app is backed up is shown in the service-by-service table in section 8 of the Privacy Policy.",
+      "p2": "Ad provider (Google) information: Information that Google processes through ad requests in Movit, RoboEscape, Squadron Rush and Mural Meow is kept and managed by Google. On Android you can reset or delete the advertising ID in the device settings; for Movit on iOS you can turn off tracking in Settings > Privacy & Security > Tracking. Other information can be managed with the Google tools described in the Google Privacy Policy (https://policies.google.com/privacy). Deleting the app stops any further transfers.",
+      "stats": "Purpleship statistics: The random identifiers used for app usage statistics and website usage statistics are deleted from your device when you delete the app or clear its data (for the website, when you clear the browser's site data). However, an app's identifier may carry over to a new device if the device is restored from a backup. Daily records on the statistics server contain no names, email addresses or location coordinates; they are kept while the statistics purpose continues and destroyed without delay once the purpose is achieved, such as when the service ends.",
+      "p3": "Inquiry emails: To have us delete inquiry emails we hold, send a request to captain@purpleship.io with the subject “Data deletion request” (데이터 삭제 요청). We will handle it without delay in accordance with our Privacy Policy. However, records that must be kept by law, such as records of consumer complaints or dispute handling (3 years), are destroyed after that period.",
+      "payment": "Payment records: Payment and order records for in-app purchases are kept by Google Play or Apple, so please check them or request deletion with the respective store.",
+      "privacyLink": "View the Privacy Policy"
+    },
+    "refund": {
+      "title": "4. Refunds",
+      "p1": "Purchases made inside our apps are charged by the store you bought them from. Please first request a refund from that store using the links below.",
+      "apple": "Apple App Store: Report a Problem (reportaproblem.apple.com)",
+      "google": "Google Play: How to request a refund (Google Play Help)",
+      "policy": "Purpleship Refund Policy",
+      "p2": "Only Apple can refund Apple App Store purchases. The Company can also review and process refunds for Google Play purchases, so if the store route does not resolve the issue or you want to ask us directly, email captain@purpleship.io with your order information (such as the order number)."
+    },
+    "faq": {
+      "title": "5. Frequently Asked Questions",
+      "q1": {
+        "q": "There are too many ads. Can I remove them?",
+        "a": "Ad removal is sold only in apps that list it in their shop or settings screen. If you have already bought it, use the app's RESTORE PURCHASES button to apply it again."
+      },
+      "q2": {
+        "q": "I made a purchase, but it hasn't been applied.",
+        "a": "First, try RESTORE PURCHASES in the app. If that doesn't work, contact the store you bought it from (Apple App Store or Google Play). If the problem continues after that, email captain@purpleship.io with your order information."
+      },
+      "q3": {
+        "q": "What happens to my game progress if I change devices?",
+        "a": "In Mural Meow, stage progress and the ad-removal purchase status are saved on the device. On Android they may be included in your Google account backup and moved to a new device (or restored when you reinstall), following your Google backup settings. On iOS they may be included in your iCloud or computer backup and restored from that backup; they are not synced live to a new device. On both platforms you can also recover the ad-removal purchase with RESTORE PURCHASES in the app's settings."
+      },
+      "q4": {
+        "q": "I have a question about my personal information.",
+        "a": "For details on how we handle personal information, see our Privacy Policy. How it differs from service to service is summarized in the service-by-service table in section 8 of the policy, and links to each app's place in that table are listed in section 6 below.",
+        "link": "View the Privacy Policy"
+      }
+    },
+    "appPrivacy": {
+      "title": "6. Privacy Information by App",
+      "intro": "You can find how each app and the website handle personal information in the service-by-service table in section 8 of the Privacy Policy. Each link below takes you to that service's row in the table (for Movit, the ‘Movit exceptions’ below the table; for the website, 2.5 Website usage statistics).",
+      "website": "purpleship.io website (usage statistics)",
+      "stampit": "Stampit",
+      "movit": "Movit",
+      "qnote": "Qnote",
+      "roboescape": "RoboEscape",
+      "squadronrush": "Squadron Rush",
+      "muralmeow": "Mural Meow",
+      "contact": "For questions or deletion requests about any of these apps or the website, email captain@purpleship.io with the app name in the subject line."
+    }
+  }
+}

@@ -1,0 +1,49 @@
+name: PurpleShip F remote QA
+
+on:
+  push:
+    branches: [review/f-remote-qa]
+
+permissions:
+  contents: read
+
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify source and run state suites
+        run: |
+          mkdir -p evidence
+          (
+            set -e
+            sha256sum -c SHA256SUMS.txt
+            sha256sum -c qa-input/original.sha256
+            python tools/f_remote_release.py --static evidence
+            node test_f_state.cjs
+            node test_f_dom.cjs
+            node test_f_v2_interactions.cjs
+            for path in site/scripts/home-cd.js site/scripts/home-f-state.js; do node --check "$path"; done
+          ) 2>&1 | tee evidence/cpu.txt
+      - name: Install Playwright Chromium
+        run: |
+          python -m pip install playwright==1.55.0
+          python -m playwright install --with-deps chromium
+      - name: Capture F-1735 and F-v2 galleries
+        run: |
+          mkdir -p "$RUNNER_TEMP/f-original"
+          cp -a site "$RUNNER_TEMP/f-original/"
+          cp -a qa-input/original/. "$RUNNER_TEMP/f-original/site/"
+          python tools/qa_browser_f_v2.py --ci-runner --compare-baseline "$RUNNER_TEMP/f-original" --out-dir evidence/gallery
+      - name: Capture operating baseline and verify existing journeys
+        if: success() || failure()
+        run: python tools/f_remote_release.py evidence
+      - name: Transfer QA files in job log
+        if: always()
+        run: python tools/f_remote_release.py --export evidence
