@@ -1,0 +1,21 @@
+/* Product details reuse the F-v2.4 studio header and common navigation controller. */
+body.f-product-detail{--header-height:96px}
+body.f-product-detail .main-nav{height:auto}
+body.f-product-detail .nav-menu{gap:6px}
+body.f-product-detail .nav-menu a{padding:8px 12px}
+body.f-product-detail .nav-menu a::after{display:none}
+body.f-product-detail .nav-brand::before{display:none}
+body.f-product-detail .nav-menu a[aria-current="page"],body.f-product-detail #mobileMenu a[aria-current="page"]{color:#c5dda8}
+body.f-product-detail .nav-menu .nav-install{border:1px solid #657367;border-radius:999px}
+body.f-product-detail .section#hero{min-height:calc(100svh - var(--header-height))}
+body.f-product-detail .detail-install{display:inline-flex;align-items:center;justify-content:center;margin-top:24px;padding:12px 26px;border:1px solid #657367;border-radius:999px;color:#e7e9df;text-decoration:none;font-weight:700;min-height:44px}
+body.f-product-detail .detail-install:hover{border-color:#c5dda8;color:white}
+body.f-product-detail #mobileMenu{position:absolute;top:var(--header-height);background:#101517;z-index:49}
+@media(max-width:768px){
+ body.f-product-detail{--header-height:62px}
+ body.f-product-detail .main-nav{padding:0 20px}
+ body.f-product-detail .nav-container{min-height:62px;gap:10px}
+ body.f-product-detail .f-wordmark{font-size:23px}
+ body.f-product-detail .f-wordmark small{display:none}
+ body.f-product-detail .section#hero{min-height:unset;padding-top:44px}
+}

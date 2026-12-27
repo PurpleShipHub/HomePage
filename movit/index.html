@@ -73,6 +73,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles/common.css">
+  <link rel="stylesheet" href="/styles/home-f.css">
+  <link rel="stylesheet" href="/styles/product-nav.css">
   <script src="/locales/i18n-loader.js" defer></script>
   <script src="/scripts/common.js" defer></script>
   <script src="/pulse.js" defer></script>
@@ -225,19 +227,22 @@
     }
   </style>
 </head>
-<body data-i18n-app="movit">
+<body class="f-home f-product-detail" data-i18n-app="movit">
   <canvas id="bgCanvas" aria-hidden="true"></canvas>
-  <!-- Navigation -->
+  <!-- Studio navigation: F-v2.4 shared style, existing product and support routes -->
   <nav class="main-nav">
     <div class="nav-container">
-      <a href="../" class="nav-brand">
-        <img src="../images/ic_movit_512_alpha.png" alt="Movit" class="brand-icon" width="32" height="32">
-        <span class="brand-text" data-i18n="title">Movit</span>
-      </a>
-      <nav class="nav-menu nav-menu--app">
-        <a href="../" class="nav-link-home" data-i18n="nav.home">홈</a>
+      <a href="/" class="nav-brand" aria-label="Purpleship Home"><span class="f-wordmark" dir="ltr">PURPLESHIP<small>INDEPENDENT STUDIO</small></span></a>
+      <nav class="nav-menu" aria-label="Primary">
+        <a href="/" data-i18n="nav.home">홈</a>
+        <a href="/#products" data-i18n="products.title">제품</a>
+        <a href="/movit/" data-i18n="navMenu.movit" aria-current="page">Movit</a>
+        <a href="/stampit/" data-i18n="navMenu.stampit">Stampit</a>
+        <a href="/support/" data-i18n="nav.support">고객 지원</a>
         <a href="#download" class="nav-install" data-i18n="nav.download">설치</a>
       </nav>
+      <button type="button" class="nav-burger" aria-label="메뉴" data-i18n-aria-label="a11y.menu" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+      <div class="nav-actions">
       <div class="language-selector">
         <button type="button" class="lang-button" id="langBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu">🌐 <span id="langLabel">Auto</span></button>
         <div class="lang-menu" id="langMenu" role="menu" aria-labelledby="langBtn" hidden>
@@ -255,7 +260,19 @@
           <button data-lang="vi">🇻🇳 Tiếng Việt</button>
         </div>
       </div>
+      </div>
     </div>
+  </nav>
+  <nav id="mobileMenu" class="mobile-menu" hidden>
+        <a href="/" data-i18n="nav.home">홈</a>
+        <a href="/#products" data-i18n="products.title">제품</a>
+        <a href="/movit/" data-i18n="navMenu.movit" aria-current="page">Movit</a>
+        <a href="/stampit/" data-i18n="navMenu.stampit">Stampit</a>
+        <a href="/support/" data-i18n="nav.support">고객 지원</a>
+        <a href="#download" class="nav-install" data-i18n="nav.download">설치</a>
+      <a href="/privacy/" data-i18n="footer.privacy">개인정보처리방침</a>
+      <a href="/terms/" data-i18n="footer.termsConditions">이용약관</a>
+      <a href="/refund/" data-i18n="nav.refund">환불정책</a>
   </nav>
 
   <!-- Hero -->
@@ -270,6 +287,7 @@
         <h1 class="sda-fade-right sda-delay-1" data-i18n="hero.title">Movit</h1>
         <div class="subtitle sda-fade-right sda-delay-2" data-i18n="hero.subtitle">탐험 기반 지도 앱</div>
         <p class="sda-fade-right sda-delay-3" data-i18n="hero.description">실제 세계를 탐험하며 자신만의 지도를 만들어가는 혁신적인 모바일 애플리케이션입니다. GPS를 통해 검은 영역으로 덮인 지도를 밝혀나가며, 당신이 어디를 탐험했는지 기록합니다.</p>
+        <a class="detail-install" href="#download" data-i18n="nav.download">설치</a>
       </div>
     </div>
   </div>
@@ -316,6 +334,8 @@
     <p><span data-i18n="footer.contact" data-linkify>문의: captain@purpleship.io</span></p>
     <p><a href="/privacy/" data-i18n="footer.privacy">개인정보처리방침</a></p>
     <p><a href="/terms/" data-i18n="footer.termsConditions">이용약관</a></p>
+    <p><a href="/refund/" data-i18n="nav.refund">환불정책</a></p>
+    <p><a href="/support/" data-i18n="nav.support">고객 지원</a></p>
   </footer>
 
   <!-- WebGL 배경 · 내비게이션 · 언어 메뉴 · 번역 초기화: /scripts/common.js (앱 네임스페이스: body[data-i18n-app]) -->
