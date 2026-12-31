@@ -142,7 +142,7 @@
   "privacyPage": {
     "title": "Purpleship 隐私政策",
     "subtitle": "关于Purpleship服务个人信息收集、使用和管理的政策。",
-    "effectiveDate": "生效日期：2026年12月13日（最后更新日期：2026年12月20日）",
+    "effectiveDate": "生效日期：2026年12月31日（最后更新日期：2026年12月31日）",
     "backToHome": "← 返回首页",
     "section1": {
       "title": "1. 适用范围和基本原则",
@@ -169,9 +169,9 @@
       },
       "ads": {
         "title": "2.3 广告（Google AdMob 和 UMP）",
-        "p1": "显示广告的应用（见第8条的表格）通过Google LLC的Google Mobile Ads SDK（AdMob）显示广告，并通过Google User Messaging Platform（UMP）管理广告同意（不使用UMP的Movit Android应用除外，见第8条的Movit例外事项）。广告形式（横幅、插页式、激励式）因应用而异，列于第8条。激励广告仅在用户选择观看时播放；在销售移除广告商品的应用中，购买后将不再显示横幅广告和插页式广告。",
+        "p1": "显示广告的应用（见第8条的表格）通过Google LLC的Google Mobile Ads SDK（AdMob）显示广告，并通过Google User Messaging Platform（UMP）管理广告同意。广告形式（横幅、插页式、激励式）因应用而异，列于第8条。激励广告仅在用户选择观看时播放；在销售移除广告商品的应用中，购买后将不再显示横幅广告和插页式广告。",
         "p2": "请求广告时，以下信息会发送给Google：广告ID（Android）、应用集ID等应用或开发者范围的设备标识符；设备信息（可能包括移动网络类型和运营商信息）；IP地址（可能用于估算大致位置）；广告展示、视频观看和点按等广告互动信息；以及应用和广告SDK的错误、性能等诊断信息。在iOS上，仅当您在App Tracking Transparency（ATT）提示中允许跟踪时，才会额外提供广告标识符（IDFA）；不显示ATT提示的应用不会提供IDFA。处理目的为广告投放、广告效果的衡量和分析、防止欺诈，以及广告SDK的诊断和改进。各项目的处理取决于设备设置、同意状态以及Google的广告处理方式。公司不会将这些广告数据用于自身营销或推广其他应用。",
-        "p3": "应用通过UMP确认是否需要同意；在需要同意的地区（例如欧洲经济区或英国），会显示同意表单，并仅在UMP允许请求广告后才请求广告（Movit Android应用除外，见第8条的Movit例外事项）。当UMP要求提供隐私选项入口时，您可以在应用的设置画面或菜单中重新打开该入口来更改选择。已购买移除广告的用户可能不会看到同意表单。",
+        "p3": "应用通过UMP确认是否需要同意；在需要同意的地区（例如欧洲经济区或英国），会显示同意表单，并仅在UMP允许请求广告后才请求广告。当UMP要求提供隐私选项入口时，您可以在应用的设置画面或菜单中重新打开该入口来更改选择。已购买移除广告的用户可能不会看到同意表单。",
         "refuse": "拒绝方法及影响：①在Android上，在设备设置中重置或删除广告ID，个性化广告将受到限制（删除后，应用将收到全为0的值代替广告ID）。②在iOS上，在ATT提示中选择“要求App不跟踪”，或在设置＞隐私与安全性＞跟踪中关闭该应用的跟踪许可，将不再提供IDFA。③在适用同意的地区，您可以拒绝同意，或在隐私选项中更改选择。即便如此，IP地址、设备信息、诊断信息等部分信息在请求广告时仍可能继续传输，应用仍可正常使用。④删除应用后，所有传输都将停止。",
         "sources": "跨境传输见第4条。依据文件：Google Mobile Ads SDK数据披露（https://developers.google.com/admob/android/privacy/play-data-disclosure）；GMA Next-Gen SDK数据披露（https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure）；Google如何使用来自使用其服务的网站或应用的信息（https://policies.google.com/technologies/partner-sites）；Google Play广告ID说明（https://support.google.com/googleplay/android-developer/answer/6048248）。Google的数据处理遵循Google隐私权政策（https://policies.google.com/privacy）。"
       },
@@ -207,7 +207,7 @@
       "p1": "原则上，公司不向第三方提供用户的个人信息。但在以下情况下可能例外提供：",
       "li1": "用户事先明确同意时",
       "li2": "有法律依据或执法机关合法要求时",
-      "transferIntro": "公司按下列方式将个人信息传输至境外进行处理和保存。因提供服务所必需（履行与您之间的合同）而委托的处理和保存，即Cloudflare、Firebase Crashlytics、Google Analytics、MapTiler以及通过Google AdMob投放广告，通过在本政策中公开传输详情的方式进行传输（「개인정보 보호법」（个人信息保护法）第28条之8第1款第3项）。向Google AdMob传输信息以投放个性化广告，在需要同意的地区（例如欧洲经济区和英国），仅在您于UMP同意表单中表示同意时进行；如您不同意，则仅请求非个性化广告（不使用UMP的Movit Android应用除外，见第8条的Movit例外事项）。在iOS上，仅当您在ATT提示中允许跟踪时，才会提供广告标识符（IDFA）。各应用的例外事项见第8条。数据在您使用服务期间通过网络传输。如不希望传输，可使用各项所列的拒绝方法；此时可能无法使用相应功能。",
+      "transferIntro": "公司按下列方式将个人信息传输至境外进行处理和保存。因提供服务所必需（履行与您之间的合同）而委托的处理和保存，即Cloudflare、Firebase Crashlytics、Google Analytics、MapTiler以及通过Google AdMob投放广告，通过在本政策中公开传输详情的方式进行传输（「개인정보 보호법」（个人信息保护法）第28条之8第1款第3项）。向Google AdMob传输信息以投放个性化广告，在需要同意的地区（例如欧洲经济区和英国），仅在您于UMP同意表单中表示同意时进行；如您不同意，则仅请求非个性化广告。在iOS上，仅当您在ATT提示中允许跟踪时，才会提供广告标识符（IDFA）。各应用的例外事项见第8条。数据在您使用服务期间通过网络传输。如不希望传输，可使用各项所列的拒绝方法；此时可能无法使用相应功能。",
       "google": "Google LLC（美国，隐私咨询：https://support.google.com/policies/contact/general_privacy_form）——广告（2.3）：传输项目为2.3所列的广告请求数据（设备标识符、设备信息、IP地址、广告互动信息、诊断信息，以及iOS上在用户允许跟踪时的IDFA）；目的为广告投放、衡量和分析、防止欺诈，以及广告SDK的诊断和改进。在使用显示广告的应用期间请求广告时传输，保存期限遵循Google的政策（https://policies.google.com/technologies/retention）。拒绝方法及影响见2.3。",
       "googleAnalytics": "Google LLC（美国，隐私咨询：https://support.google.com/policies/contact/general_privacy_form）——网站分析（2.5，Google Analytics 4）：传输项目为Google Analytics的Cookie标识符、页面浏览等使用情况、浏览器和操作系统信息，以及连接IP地址（已做假名化处理）；目的为网站使用统计和服务改进。在访问网站时传输，保存期限遵循Google Analytics的数据保存设置及Google的政策。拒绝方法见2.5。",
       "firebase": "Google LLC（美国，隐私咨询：https://support.google.com/policies/contact/general_privacy_form）——应用崩溃报告（2.6，Firebase Crashlytics，适用于第8条中标明的应用）：传输项目为错误详情和时间、设备型号、操作系统版本、应用版本以及崩溃报告安装标识符；目的为分析应用错误并提高稳定性。在应用崩溃或发生错误后传输，保存期限遵循Firebase的政策（https://firebase.google.com/support/privacy）。删除应用后，传输即停止，但此后您将无法再使用该应用。",
@@ -268,7 +268,7 @@
       },
       "movit": {
         "name": "Movit（移动记录）",
-        "ads": "是（横幅、激励式 · Android不使用UMP）",
+        "ads": "是（横幅、激励式）",
         "notes": "位置信息、可选的Google Drive备份、MapTiler地图和广告：见下方“Movit例外事项”。不使用Android自动备份。在iOS上，应用数据可能包含在iCloud或电脑备份中。崩溃报告：Firebase Crashlytics（2.6）。"
       },
       "qnote": {
@@ -305,7 +305,7 @@
         "location": "位置信息：当您启用移动记录功能时，即使应用已关闭或未在使用，Movit也会访问精确位置信息，并在您的设备上收集和使用，用于生成移动路线和探索记录。位置信息仅存储在您的设备上，不会发送到公司服务器，也不会在公司服务器上收集。位置（包括后台）和通知权限仅用于记录移动路线和发送通知；当您在应用菜单中停止记录，或在设备设置中撤回权限后，收集即停止。",
         "backup": "可选的Google Drive备份：仅在您明确请求时，才会将您的移动记录备份文件发送到您自己的Google Drive账号。应用仅请求Google Drive应用专用文件夹（drive.appdata）以及应用创建或打开的文件（drive.file）的权限范围；备份文件不会发送给公司。",
         "map": "地图显示——MapTiler：Movit使用从MapTiler服务器获取的地图瓦片来显示地图。为此，所显示地图区域的瓦片坐标和缩放级别、您的IP地址以及应用识别字符串会被发送给MapTiler（第4条）；所显示的地图区域可能与您当前的位置对应。应用不会将您保存的移动记录文件上传到MapTiler。用于地图或位置功能的其他第三方SDK，也适用其提供方的政策。",
-        "ads": "广告：Movit显示横幅广告，以及仅在您选择观看时才播放的激励广告（Android和iOS）。Android应用不显示UMP同意表单，因此您可以通过2.3中的拒绝方法①（重置或删除广告ID）限制个性化广告。iOS上的同意管理遵循下方的iOS补充说明。应用不会将GPS坐标或保存的移动记录直接放入广告请求。",
+        "ads": "广告：Movit显示横幅广告，以及仅在您选择观看时才播放的激励广告（Android和iOS）。广告同意按2.3所述通过UMP管理；如果UMP要求提供隐私选项，您可以在Android应用的设置＞隐私与应用信息＞隐私选项中重新打开。在Android上，您还可以通过2.3中的拒绝方法①（重置或删除广告ID）限制个性化广告。iOS上的跟踪许可和隐私选项遵循下方的iOS补充说明。应用不会将GPS坐标或保存的移动记录直接放入广告请求。",
         "ios": "iOS补充说明：在iOS上，应用会请求“使用App期间”的位置权限；记录期间会使用后台位置更新和系统位置指示。广告为Google AdMob横幅广告和可选的激励广告。如果您在应用首次询问时允许跟踪，广告标识符（IDFA）将提供给Google；选择“要求App不跟踪”，或在iOS设置＞隐私与安全性＞跟踪中关闭Movit的跟踪许可，将不再提供IDFA。如果UMP要求提供隐私选项，您可以在应用菜单中重新打开。"
       }
     },
@@ -338,7 +338,8 @@
       "li9": "2026年12月11日发布：Stampit应用使用统计补充说明",
       "li10": "2026年12月13日发布：新增网站使用统计（purpleship.io）说明，并更新适用范围段落",
       "li11": "2026年12月13日生效：整合修订。将各服务单独的说明整理为第2条的通用条款和第8条的表格，并补充、更正了对已在进行的处理的披露（未新增任何收集项目、目的或跨境传输）：标明Stampit和Movit的崩溃报告（Firebase Crashlytics）；在第4条中将Cloudflare、Google Analytics、Firebase Crashlytics和MapTiler连同其联系方式列为跨境传输；在第5条的受托方中新增MapTiler；更正Movit的广告和备份说明；更正使用统计项目；补充应用内购买处理信息",
-      "li12": "2026年12月20日发布：新增WordWithCEO栏，并说明其应用使用统计（Purpleship Pulse，2.2）"
+      "li12": "2026年12月20日发布：新增WordWithCEO栏，并说明其应用使用统计（Purpleship Pulse，2.2）",
+      "li13": "2026年12月31日发布，自发布之日起生效：Movit Android应用现与iOS一样，通过Google UMP管理广告同意"
     }
   },
   "termsPage": {
