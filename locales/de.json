@@ -142,7 +142,7 @@
   "privacyPage": {
     "title": "Purpleship Datenschutzrichtlinie",
     "subtitle": "Richtlinie zur Erhebung, Verwendung und Verwaltung personenbezogener Daten für Purpleship-Dienste.",
-    "effectiveDate": "Gültig ab: 13. Dezember 2026 (letzte Aktualisierung: 20. Dezember 2026)",
+    "effectiveDate": "Gültig ab: 31. Dezember 2026 (letzte Aktualisierung: 31. Dezember 2026)",
     "backToHome": "← Zurück zur Startseite",
     "section1": {
       "title": "1. Geltungsbereich und Grundprinzipien",
@@ -338,7 +338,8 @@
       "li9": "Veröffentlicht am 11. Dezember 2026: Zusatzhinweis zu Nutzungsstatistiken der App Stampit",
       "li10": "Veröffentlicht am 13. Dezember 2026: Hinweis zur Website-Nutzungsstatistik (purpleship.io) hinzugefügt; Absatz zum Geltungsbereich aktualisiert",
       "li11": "Gültig ab 13. Dezember 2026: zusammengeführte Überarbeitung. Dienstbezogene Hinweise wurden in die gemeinsamen Bestimmungen in Abschnitt 2 und die Tabelle in Abschnitt 8 überführt, und die Angaben zu bereits erfolgenden Verarbeitungen wurden ergänzt und berichtigt (es wurden keine neuen Verarbeitungsposten, Zwecke oder Übermittlungen ins Ausland hinzugefügt): Absturzberichte (Firebase Crashlytics) für Stampit und Movit angegeben; Cloudflare, Google Analytics, Firebase Crashlytics und MapTiler mit ihren Kontaktdaten als Übermittlungen ins Ausland in Abschnitt 4 aufgeführt; MapTiler zu den Auftragsverarbeitern in Abschnitt 5 hinzugefügt; Angaben zu Werbung und Sicherung bei Movit berichtigt; Angaben zur Nutzungsstatistik berichtigt; Angaben zur Verarbeitung von In-App-Käufen ergänzt",
-      "li12": "Veröffentlicht am 20. Dezember 2026: Abschnitt WordWithCEO hinzugefügt, mit Hinweis auf die App-Nutzungsstatistik (Purpleship Pulse, 2.2)"
+      "li12": "Veröffentlicht am 20. Dezember 2026: Abschnitt WordWithCEO hinzugefügt, mit Hinweis auf die App-Nutzungsstatistik (Purpleship Pulse, 2.2)",
+      "li13": "Veröffentlicht am 31. Dezember 2026, gültig ab Veröffentlichung: Movit für Android verwaltet die Einwilligung zu Werbung nun wie unter iOS über Google UMP"
     }
   },
   "termsPage": {

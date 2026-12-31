@@ -142,7 +142,7 @@
   "privacyPage": {
     "title": "Purpleship Privacy Policy",
     "subtitle": "Privacy policy regarding the collection, use, and management of personal information for Purpleship services.",
-    "effectiveDate": "Effective date: December 13, 2026 (last updated: December 20, 2026)",
+    "effectiveDate": "Effective date: December 31, 2026 (last updated: December 31, 2026)",
     "backToHome": "← Back to Home",
     "section1": {
       "title": "1. Scope and Basic Principles",
@@ -338,7 +338,8 @@
       "li9": "Posted December 11, 2026: additional notice on Stampit app usage statistics",
       "li10": "Posted December 13, 2026: website usage statistics (purpleship.io) notice added; scope paragraph updated",
       "li11": "Effective December 13, 2026: consolidated revision. Service-by-service notices were reorganized into the common provisions in section 2 and the table in section 8, and the disclosure of processing that was already taking place was supplemented and corrected (no new items collected, purposes or overseas transfers were added): crash reporting (Firebase Crashlytics) stated for Stampit and Movit; Cloudflare, Google Analytics, Firebase Crashlytics and MapTiler, with their contact details, listed as overseas transfers in section 4; MapTiler added to the processors in section 5; Movit's advertising and backup descriptions corrected; usage-statistics items corrected; in-app purchase processing information supplemented",
-      "li12": "Posted December 20, 2026: WordWithCEO section added, with notice of its app usage statistics (Purpleship Pulse, 2.2)"
+      "li12": "Posted December 20, 2026: WordWithCEO section added, with notice of its app usage statistics (Purpleship Pulse, 2.2)",
+      "li13": "Posted December 31, 2026, effective on posting: Movit for Android now manages ad consent through Google UMP, as on iOS"
     }
   },
   "termsPage": {

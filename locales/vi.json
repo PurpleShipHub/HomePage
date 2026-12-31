@@ -142,7 +142,7 @@
   "privacyPage": {
     "title": "Chính Sách Bảo Mật Purpleship",
     "subtitle": "Chính sách về việc thu thập, sử dụng và quản lý thông tin cá nhân cho các dịch vụ Purpleship.",
-    "effectiveDate": "Ngày có hiệu lực: ngày 13 tháng 12 năm 2026 (cập nhật gần nhất: ngày 20 tháng 12 năm 2026)",
+    "effectiveDate": "Ngày có hiệu lực: ngày 31 tháng 12 năm 2026 (cập nhật gần nhất: ngày 31 tháng 12 năm 2026)",
     "backToHome": "← Quay lại Trang chủ",
     "section1": {
       "title": "1. Phạm Vi và Nguyên Tắc Cơ Bản",
@@ -338,7 +338,8 @@
       "li9": "Đăng ngày 11 tháng 12 năm 2026: thông báo bổ sung về thống kê sử dụng ứng dụng Stampit",
       "li10": "Đăng ngày 13 tháng 12 năm 2026: bổ sung thông báo về thống kê sử dụng trang web (purpleship.io); cập nhật đoạn về phạm vi áp dụng",
       "li11": "Có hiệu lực từ ngày 13 tháng 12 năm 2026: sửa đổi tổng hợp. Các thông báo theo từng dịch vụ được sắp xếp lại thành các quy định chung ở mục 2 và bảng ở mục 8, đồng thời phần công bố về việc xử lý đã và đang diễn ra được bổ sung và chỉnh sửa (không bổ sung mục thu thập, mục đích hay việc chuyển dữ liệu ra nước ngoài mới): nêu báo cáo sự cố (Firebase Crashlytics) cho Stampit và Movit; Cloudflare, Google Analytics, Firebase Crashlytics và MapTiler, kèm thông tin liên hệ, được nêu là bên nhận dữ liệu chuyển ra nước ngoài ở mục 4; MapTiler được bổ sung vào các bên xử lý ở mục 5; chỉnh sửa phần mô tả quảng cáo và sao lưu của Movit; chỉnh sửa các mục thống kê sử dụng; bổ sung thông tin xử lý mua trong ứng dụng",
-      "li12": "Đăng ngày 20 tháng 12 năm 2026: thêm mục WordWithCEO và thông báo về thống kê sử dụng ứng dụng (Purpleship Pulse, 2.2)"
+      "li12": "Đăng ngày 20 tháng 12 năm 2026: thêm mục WordWithCEO và thông báo về thống kê sử dụng ứng dụng (Purpleship Pulse, 2.2)",
+      "li13": "Đăng ngày 31 tháng 12 năm 2026, có hiệu lực từ ngày đăng: Movit trên Android nay quản lý sự đồng ý về quảng cáo qua Google UMP, giống như trên iOS"
     }
   },
   "termsPage": {

@@ -142,7 +142,7 @@
   "privacyPage": {
     "title": "Purpleship プライバシーポリシー",
     "subtitle": "Purpleshipサービスの個人情報の収集、利用、管理に関するポリシーです。",
-    "effectiveDate": "施行日：2026年12月13日（最終更新日：2026年12月20日）",
+    "effectiveDate": "施行日：2026年12月31日（最終更新日：2026年12月31日）",
     "backToHome": "← ホームに戻る",
     "section1": {
       "title": "1. 適用範囲と基本原則",
@@ -338,7 +338,8 @@
       "li9": "2026年12月11日掲載：Stampitアプリ利用統計の追加告知",
       "li10": "2026年12月13日掲載：ウェブサイト利用統計（purpleship.io）の告知を追加、適用範囲の段落を更新",
       "li11": "2026年12月13日施行：統合改定。サービス別の告知を第2条の共通条項と第8条の表に再編し、すでに行われていた処理に関する開示を補足・訂正しました（新たな収集項目、目的、国外移転は追加していません）：StampitとMovitのクラッシュレポート（Firebase Crashlytics）を明記、Cloudflare、Google Analytics、Firebase Crashlytics、MapTilerを連絡先とともに第4条の国外移転に記載、MapTilerを第5条の委託先に追加、Movitの広告とバックアップの説明を訂正、利用統計の項目を訂正、アプリ内購入の処理に関する情報を補足",
-      "li12": "2026年12月20日掲載：WordWithCEO欄を追加、アプリ利用統計（Purpleship Pulse、2.2）の適用を告知"
+      "li12": "2026年12月20日掲載：WordWithCEO欄を追加、アプリ利用統計（Purpleship Pulse、2.2）の適用を告知",
+      "li13": "2026年12月31日掲載、掲載日から施行：Movit Androidアプリでも、iOSと同様にGoogle UMPで広告に関する同意を管理するよう変更"
     }
   },
   "termsPage": {

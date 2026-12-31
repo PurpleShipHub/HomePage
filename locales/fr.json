@@ -142,7 +142,7 @@
   "privacyPage": {
     "title": "Politique de Confidentialité Purpleship",
     "subtitle": "Politique concernant la collecte, l'utilisation et la gestion des informations personnelles pour les services Purpleship.",
-    "effectiveDate": "Date d'effet : 13 décembre 2026 (dernière mise à jour : 20 décembre 2026)",
+    "effectiveDate": "Date d'effet : 31 décembre 2026 (dernière mise à jour : 31 décembre 2026)",
     "backToHome": "← Retour à l'accueil",
     "section1": {
       "title": "1. Portée et Principes de Base",
@@ -338,7 +338,8 @@
       "li9": "Publié le 11 décembre 2026 : avis complémentaire sur les statistiques d'utilisation de l'application Stampit",
       "li10": "Publié le 13 décembre 2026 : ajout de l'avis sur les statistiques d'utilisation du site web (purpleship.io) ; mise à jour du paragraphe sur le champ d'application",
       "li11": "En vigueur le 13 décembre 2026 : révision consolidée. Les avis propres à chaque service ont été réorganisés en dispositions communes à la section 2 et en tableau à la section 8, et la description de traitements déjà en cours a été complétée et corrigée (aucune nouvelle donnée collectée, finalité ou transfert à l'étranger n'a été ajouté) : rapports de plantage (Firebase Crashlytics) indiqués pour Stampit et Movit ; Cloudflare, Google Analytics, Firebase Crashlytics et MapTiler, avec leurs coordonnées, indiqués comme transferts à l'étranger à la section 4 ; MapTiler ajouté aux sous-traitants de la section 5 ; descriptions de la publicité et de la sauvegarde de Movit corrigées ; éléments des statistiques d'utilisation corrigés ; informations sur le traitement des achats intégrés complétées",
-      "li12": "Publié le 20 décembre 2026 : ajout de la section WordWithCEO et avis sur les statistiques d'utilisation de l'application (Purpleship Pulse, 2.2)"
+      "li12": "Publié le 20 décembre 2026 : ajout de la section WordWithCEO et avis sur les statistiques d'utilisation de l'application (Purpleship Pulse, 2.2)",
+      "li13": "Publié le 31 décembre 2026, en vigueur dès sa publication : Movit pour Android gère désormais le consentement publicitaire via Google UMP, comme sur iOS"
     }
   },
   "termsPage": {
