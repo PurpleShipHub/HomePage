@@ -825,7 +825,6 @@
       name: 'Squadron Rush',
       category: 'game',
       platforms: ['ios', 'android'],
-      version: 'v1.0.6 · iOS & Android',
       accent: '#A855F7',
       accentSoft: 'rgba(168, 85, 247, 0.24)',
       icon: '/assets/portfolio/icons/p03_squadron_rush_android_icon.png',
@@ -847,7 +846,6 @@
       name: 'Mural Meow',
       category: 'game',
       platforms: ['ios', 'android'],
-      version: 'v1.0.0 · iOS & Android',
       accent: '#F59E0B',
       accentSoft: 'rgba(245, 158, 11, 0.24)',
       icon: '/assets/portfolio/icons/p04_mural_meow_android_icon.png',
@@ -869,7 +867,6 @@
       name: 'Movit',
       category: 'app',
       platforms: ['ios', 'android'],
-      version: 'v3.0.90 · iOS & Android',
       accent: '#10B981',
       accentSoft: 'rgba(16, 185, 129, 0.22)',
       icon: '/assets/portfolio/icons/p01_movit_android_icon.png',
@@ -890,7 +887,6 @@
       name: 'Stampit',
       category: 'app',
       platforms: ['ios', 'android'],
-      version: 'v1.0.17 · iOS & Android',
       accent: '#C084FC',
       accentSoft: 'rgba(192, 132, 252, 0.22)',
       icon: '/assets/portfolio/icons/p02_stampit_android_icon.png',
@@ -911,7 +907,6 @@
       name: 'LifeCodex',
       category: 'app',
       platforms: ['android'],
-      version: 'v0.1.9 · Android',
       accent: '#38BDF8',
       accentSoft: 'rgba(56, 189, 248, 0.22)',
       icon: '/assets/portfolio/icons/p05_lifecodex_android_icon.png',
@@ -932,7 +927,6 @@
       name: "I'm Rich",
       category: 'app',
       platforms: ['android'],
-      version: 'v1.0.2 · Android',
       accent: '#E879F9',
       accentSoft: 'rgba(232, 121, 249, 0.24)',
       icon: '/assets/portfolio/icons/p06_im_rich_android_icon.png',
@@ -950,8 +944,28 @@
     }
   ];
 
+  // 버전 번호는 /scripts/app-versions.js에서만 관리합니다.
+  function versionLabel(id, separator) {
+    const versions = (window.PurpleshipAppVersions || {})[id];
+    if (!versions) return '';
+    const { ios, android } = versions;
+    if (ios && android && ios !== android) return `iOS v${ios} · Android v${android}`;
+    const platforms = [ios && 'iOS', android && 'Android'].filter(Boolean).join(separator);
+    return `v${ios || android} · ${platforms}`;
+  }
+
   const TITLE_BY_ID = {};
-  TITLES.forEach((t) => { TITLE_BY_ID[t.id] = t; });
+  TITLES.forEach((t) => {
+    t.version = versionLabel(t.id, ' & ');
+    TITLE_BY_ID[t.id] = t;
+  });
+
+  function applyCardVersions() {
+    document.querySelectorAll('[data-app-version]').forEach((el) => {
+      const label = versionLabel(el.getAttribute('data-app-version'), ' · ');
+      if (label) el.textContent = label;
+    });
+  }
 
   let currentLang = 'ko';
   let onLangChangedHooks = [];
@@ -1501,6 +1515,7 @@
   }
 
   function boot() {
+    applyCardVersions();
     initCinemaStage();
     initGalleryDeck();
     const current = window.i18n && window.i18n.getCurrentLanguage ? window.i18n.getCurrentLanguage() : null;

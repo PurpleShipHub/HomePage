@@ -61,7 +61,7 @@
       "ios": "Descargar para iOS"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. Todos los derechos reservados.",
+      "copyright": "© {year} Purpleship. Todos los derechos reservados.",
       "contact": "Contacto: captain@purpleship.io",
       "privacy": "Política de Privacidad",
       "termsConditions": "Términos y Condiciones"
@@ -83,7 +83,7 @@
   },
   "donation": "Hacer una Donación",
   "footer": {
-    "copyright": "© 2025 Purpleship. Todos los derechos reservados.",
+    "copyright": "© {year} Purpleship. Todos los derechos reservados.",
     "contact": "Contacto: captain@purpleship.io",
     "privacy": "Política de Privacidad",
     "termsConditions": "Términos y Condiciones"
@@ -133,7 +133,7 @@
       "ios": "Descargar para iOS"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. Todos los derechos reservados.",
+      "copyright": "© {year} Purpleship. Todos los derechos reservados.",
       "contact": "Contacto: captain@purpleship.io",
       "privacy": "Política de Privacidad",
       "termsConditions": "Términos y Condiciones"

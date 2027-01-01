@@ -3,7 +3,7 @@
  *
  * 초기화 순서 — 각 단계는 서로 독립적으로 예외 처리됩니다.
  *   1) 언어 메뉴 · 모바일 메뉴 · 헤더 스크롤 상태 · 헤더 넘침 감지
- *   2) 페이지 UI: URL/이메일 링크화, 후원 클릭 추적
+ *   2) 페이지 UI: URL/이메일 링크화, 후원 클릭 추적, 푸터 저작권 연도
  *   3) 번역 로드(i18n) → 완료(성공/실패 무관) 후 스크롤 표시 효과 활성화
  *   4) WebGL 배경 (마지막. WebGL이 없거나 셰이더가 실패해도 나머지 기능은 그대로 동작)
  *
@@ -387,6 +387,19 @@
   }
 
   /* =================================================================
+   * 2-d) 푸터 저작권 연도
+   *      HTML의 고정 연도(JS가 꺼졌을 때의 기본값)를 현재 연도로 바꿉니다.
+   *      번역 파일을 불러오지 못해도 올바른 연도가 남도록 번역 로드 전에 실행합니다.
+   *      번역 문구의 연도는 i18n-loader.js가 {year}를 바꿔 넣습니다.
+   * ================================================================= */
+  function initFooterYear() {
+    const year = String(new Date().getFullYear());
+    doc.querySelectorAll('[data-i18n="footer.copyright"]').forEach((element) => {
+      element.textContent = element.textContent.replace(/\d{4}/, year);
+    });
+  }
+
+  /* =================================================================
    * 3) 스크롤 표시 효과
    *    기본 CSS는 항상 콘텐츠를 보여 줍니다. CSS 스크롤 애니메이션을 지원하지 않는
    *    브라우저에서만, 초기화가 끝난 뒤 <html class="reveal-ready">를 붙여 페이드 효과를 켭니다.
@@ -600,6 +613,7 @@
     // 2) 페이지 UI
     safely('linkify', initLinkify);
     safely('donation tracking', initDonationTracking);
+    safely('footer year', initFooterYear);
 
     // 3) 번역 → 완료 후 표시 효과
     const i18nReady = safely('i18n', initI18n) || Promise.resolve(null);

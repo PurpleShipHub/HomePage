@@ -61,7 +61,7 @@
       "ios": "iOS 下载"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. 版权所有。",
+      "copyright": "© {year} Purpleship. 版权所有。",
       "contact": "联系方式：captain@purpleship.io",
       "privacy": "隐私政策",
       "termsConditions": "服务条款"
@@ -83,7 +83,7 @@
   },
   "donation": "捐赠支持",
   "footer": {
-    "copyright": "© 2025 Purpleship. 版权所有。",
+    "copyright": "© {year} Purpleship. 版权所有。",
     "contact": "联系方式：captain@purpleship.io",
     "privacy": "隐私政策",
     "termsConditions": "服务条款"
@@ -133,7 +133,7 @@
       "ios": "安装 iOS 版"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. 版权所有。",
+      "copyright": "© {year} Purpleship. 版权所有。",
       "contact": "联系方式：captain@purpleship.io",
       "privacy": "隐私政策",
       "termsConditions": "服务条款"

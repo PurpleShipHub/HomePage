@@ -61,7 +61,7 @@
       "ios": "Für iOS herunterladen"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. Alle Rechte vorbehalten.",
+      "copyright": "© {year} Purpleship. Alle Rechte vorbehalten.",
       "contact": "Kontakt: captain@purpleship.io",
       "privacy": "Datenschutzerklärung",
       "termsConditions": "Nutzungsbedingungen"
@@ -83,7 +83,7 @@
   },
   "donation": "Spenden",
   "footer": {
-    "copyright": "© 2025 Purpleship. Alle Rechte vorbehalten.",
+    "copyright": "© {year} Purpleship. Alle Rechte vorbehalten.",
     "contact": "Kontakt: captain@purpleship.io",
     "privacy": "Datenschutzerklärung",
     "termsConditions": "Nutzungsbedingungen"
@@ -133,7 +133,7 @@
       "ios": "Für iOS installieren"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. Alle Rechte vorbehalten.",
+      "copyright": "© {year} Purpleship. Alle Rechte vorbehalten.",
       "contact": "Kontakt: captain@purpleship.io",
       "privacy": "Datenschutzerklärung",
       "termsConditions": "Nutzungsbedingungen"

@@ -61,7 +61,7 @@
       "ios": "iOS के लिए इंस्टॉल करें"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. सर्वाधिकार सुरक्षित।",
+      "copyright": "© {year} Purpleship. सर्वाधिकार सुरक्षित।",
       "contact": "संपर्क: captain@purpleship.io",
       "privacy": "गोपनीयता नीति",
       "termsConditions": "नियम एवं शर्तें"
@@ -83,7 +83,7 @@
   },
   "donation": "दान करें",
   "footer": {
-    "copyright": "© 2025 Purpleship. सर्वाधिकार सुरक्षित।",
+    "copyright": "© {year} Purpleship. सर्वाधिकार सुरक्षित।",
     "contact": "संपर्क: captain@purpleship.io",
     "privacy": "गोपनीयता नीति",
     "termsConditions": "नियम एवं शर्तें"
@@ -133,7 +133,7 @@
       "ios": "iOS के लिए इंस्टॉल करें"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. सर्वाधिकार सुरक्षित।",
+      "copyright": "© {year} Purpleship. सर्वाधिकार सुरक्षित।",
       "contact": "संपर्क: captain@purpleship.io",
       "privacy": "गोपनीयता नीति",
       "termsConditions": "नियम एवं शर्तें"

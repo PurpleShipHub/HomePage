@@ -61,7 +61,7 @@
       "ios": "iOS 설치"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. All rights reserved.",
+      "copyright": "© {year} Purpleship. All rights reserved.",
       "contact": "문의: captain@purpleship.io",
       "privacy": "개인정보처리방침",
       "termsConditions": "이용약관"
@@ -83,7 +83,7 @@
   },
   "donation": "도네이션하기",
   "footer": {
-    "copyright": "© 2025 Purpleship. All rights reserved.",
+    "copyright": "© {year} Purpleship. All rights reserved.",
     "contact": "문의: captain@purpleship.io",
     "privacy": "개인정보처리방침",
     "termsConditions": "이용약관"
@@ -133,7 +133,7 @@
       "ios": "iOS 설치"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. All rights reserved.",
+      "copyright": "© {year} Purpleship. All rights reserved.",
       "contact": "문의: captain@purpleship.io",
       "privacy": "개인정보처리방침",
       "termsConditions": "이용약관"

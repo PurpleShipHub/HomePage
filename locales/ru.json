@@ -61,7 +61,7 @@
       "ios": "Скачать для iOS"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. Все права защищены.",
+      "copyright": "© {year} Purpleship. Все права защищены.",
       "contact": "Контакт: captain@purpleship.io",
       "privacy": "Политика конфиденциальности",
       "termsConditions": "Условия использования"
@@ -83,7 +83,7 @@
   },
   "donation": "Сделать Пожертвование",
   "footer": {
-    "copyright": "© 2025 Purpleship. Все права защищены.",
+    "copyright": "© {year} Purpleship. Все права защищены.",
     "contact": "Контакт: captain@purpleship.io",
     "privacy": "Политика конфиденциальности",
     "termsConditions": "Условия использования"
@@ -133,7 +133,7 @@
       "ios": "Скачать для iOS"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. Все права защищены.",
+      "copyright": "© {year} Purpleship. Все права защищены.",
       "contact": "Контакт: captain@purpleship.io",
       "privacy": "Политика конфиденциальности",
       "termsConditions": "Условия использования"
