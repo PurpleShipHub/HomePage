@@ -11,7 +11,7 @@
 window.PurpleshipAppVersions = {
   squadron: { ios: '1.0.6', android: '1.0.6' },
   mural: { ios: '1.0.0', android: '1.0.0' },
-  movit: { ios: '3.0.91', android: '3.0.92' },
+  movit: { ios: '3.0.92', android: '3.0.92' },
   stampit: { ios: '1.0.17', android: '1.0.17' },
   lifecodex: { android: '0.1.9' },
   imrich: { android: '1.0.2' }
