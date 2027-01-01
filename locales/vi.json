@@ -61,7 +61,7 @@
       "ios": "Tải cho iOS"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. Bảo lưu mọi quyền.",
+      "copyright": "© {year} Purpleship. Bảo lưu mọi quyền.",
       "contact": "Liên hệ: captain@purpleship.io",
       "privacy": "Chính sách bảo mật",
       "termsConditions": "Điều khoản dịch vụ"
@@ -83,7 +83,7 @@
   },
   "donation": "Ủng Hộ",
   "footer": {
-    "copyright": "© 2025 Purpleship. Bảo lưu mọi quyền.",
+    "copyright": "© {year} Purpleship. Bảo lưu mọi quyền.",
     "contact": "Liên hệ: captain@purpleship.io",
     "privacy": "Chính sách bảo mật",
     "termsConditions": "Điều khoản dịch vụ"
@@ -133,7 +133,7 @@
       "ios": "Tải cho iOS"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. Bảo lưu mọi quyền.",
+      "copyright": "© {year} Purpleship. Bảo lưu mọi quyền.",
       "contact": "Liên hệ: captain@purpleship.io",
       "privacy": "Chính sách bảo mật",
       "termsConditions": "Điều khoản dịch vụ"

@@ -699,6 +699,13 @@ footer a:hover::after {
   box-shadow: 0 0 8px var(--page-accent);
 }
 
+/* 정책·지원 페이지 푸터의 저작권 문구 */
+.legal-footer p {
+  margin-top: var(--space-md);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
 /* --- Scrollbar (thinner) --- */
 ::-webkit-scrollbar { width: 3px; }
 ::-webkit-scrollbar-track { background: transparent; }

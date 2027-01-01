@@ -61,7 +61,7 @@
       "ios": "iOSでインストール"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. 全著作権所有。",
+      "copyright": "© {year} Purpleship. 全著作権所有。",
       "contact": "連絡先：captain@purpleship.io",
       "privacy": "プライバシーポリシー",
       "termsConditions": "利用規約"
@@ -83,7 +83,7 @@
   },
   "donation": "寄付する",
   "footer": {
-    "copyright": "© 2025 Purpleship. 全著作権所有。",
+    "copyright": "© {year} Purpleship. 全著作権所有。",
     "contact": "連絡先：captain@purpleship.io",
     "privacy": "プライバシーポリシー",
     "termsConditions": "利用規約"
@@ -133,7 +133,7 @@
       "ios": "iOSでインストール"
     },
     "footer": {
-      "copyright": "© 2025 Purpleship. 全著作権所有。",
+      "copyright": "© {year} Purpleship. 全著作権所有。",
       "contact": "連絡先：captain@purpleship.io",
       "privacy": "プライバシーポリシー",
       "termsConditions": "利用規約"

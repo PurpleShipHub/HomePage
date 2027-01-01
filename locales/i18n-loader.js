@@ -159,6 +159,11 @@
     );
   }
 
+  /** 번역 문자열의 {year}(푸터 저작권 표기)를 현재 연도로 바꿉니다. */
+  function fillYear(text) {
+    return text.replace('{year}', String(new Date().getFullYear()));
+  }
+
   /** 앱 네임스페이스를 먼저 찾고, 없으면 루트에서 찾습니다. 없으면 null */
   function resolveKey(key, app) {
     if (!currentTranslations || !key) return null;
@@ -168,11 +173,11 @@
       if (scope && typeof scope === 'object') {
         const scopedKey = key.indexOf(scopeName + '.') === 0 ? key.slice(scopeName.length + 1) : key;
         const scoped = getNestedValue(scope, scopedKey);
-        if (typeof scoped === 'string' && scoped) return scoped;
+        if (typeof scoped === 'string' && scoped) return fillYear(scoped);
       }
     }
     const value = getNestedValue(currentTranslations, key);
-    return typeof value === 'string' && value ? value : null;
+    return typeof value === 'string' && value ? fillYear(value) : null;
   }
 
   /** 하위 호환용: 값이 없으면 키를 그대로 반환 */
